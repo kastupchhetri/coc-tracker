@@ -51,6 +51,10 @@ Each village (account) has its own name, player tag, notes, Town Hall, upgrade p
 
 No verified Clash of Clans upgrade data is bundled yet, by design: nothing is estimated or recalled from memory. The format supports costs, durations, unlock Town Halls, building copies, sources and last-verified dates; anything unknown shows as "Not available". Policy and checklist: [`data/SOURCES.md`](data/SOURCES.md). Status per Town Hall: `npm run check-data`.
 
+## Raw Clash of Clans export
+
+**Import village** also accepts the raw game export (numeric IDs). It is detected automatically, previewed (player tag, Town Hall, items by type, Builder Base, upgrades in progress, unsupported items, warnings) and the original file is kept. Item names need a verified ID map, which is not bundled yet, so today a raw upload is previewed but not imported. Details: [`docs/clash-export.md`](docs/clash-export.md), [`data/ids/README.md`](data/ids/README.md).
+
 ## Villages
 
 Import/export village JSON is documented in [`docs/village-format.md`](docs/village-format.md) (custom format, not the official game API format). New source formats are modules in `js/village/formats/` registered in `formats/index.js`.

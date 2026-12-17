@@ -80,3 +80,10 @@ textarea.input--plain { font-family: inherit; font-size: 14px; min-height: 80px;
 .quality__grid dd.is-na { font-weight: 400; }
 .quality__h { font-size: 14px; margin: 4px 0 0; }
 .quality__list { margin: 0; padding-left: 18px; color: var(--text-2); font-size: 14px; }
+
+/* ---- raw export preview */
+.dialog__feedback--warn { color: var(--orange-2); border-color: rgba(255, 122, 26, 0.4); }
+.clash-report { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; color: var(--text); }
+.clash-report .village-grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+.th-picker select { max-width: 240px; }
+.th-picker p { margin: 6px 0; }

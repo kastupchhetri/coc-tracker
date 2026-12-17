@@ -4,6 +4,17 @@ import { icon } from './icons.js';
 import { timeAgo } from './format.js';
 import { countItems } from '../village/model.js';
 
+function clashLine(village) {
+  const cx = village.extra?.clashExport;
+  if (!cx) return null;
+  const parts = [];
+  if (cx.upgrading?.length) parts.push(`${cx.upgrading.length} item${cx.upgrading.length === 1 ? ' was' : 's were'} upgrading when exported`);
+  if (cx.builderBase) parts.push('Builder Base saved separately');
+  if (cx.unsupported?.length) parts.push(`${cx.unsupported.reduce((n, u) => n + u.copies, 0)} unsupported entries kept`);
+  if (village.extra.original) parts.push('original file kept');
+  return parts.length ? h('p', { class: 'village__note' }, `From a raw Clash of Clans export: ${parts.join(' · ')}.`) : null;
+}
+
 export function createVillageCard({ onImport, onExport, onUndo, onImportDataset, onSelectTH }) {
   const body = h('div');
   const actions = h('div', { class: 'village__actions' });
@@ -35,6 +46,7 @@ export function createVillageCard({ onImport, onExport, onUndo, onImportDataset,
             h('div', { class: `village-stat${c.entries ? '' : ' is-zero'}` },
               h('div', { class: 'village-stat__n' }, c.entries),
               h('div', { class: 'village-stat__l' }, c.label)))),
+          clashLine(village),
           village.townHall !== selectedTH
             ? h('p', { class: 'village__note' }, `This village is Town Hall ${village.townHall}; you are viewing Town Hall ${selectedTH}. `,
               h('button', { class: 'link link--btn', type: 'button', onClick: () => onSelectTH(village.townHall) }, `View Town Hall ${village.townHall}`))

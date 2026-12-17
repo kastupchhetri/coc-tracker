@@ -6,7 +6,8 @@
 //     townHall: number,
 //     player:   { name, tag, experienceLevel, clanName },
 //     sections: { buildings: Entry[], traps: Entry[], … },
-//     meta:     { source, importedAt, sample }
+//     meta:     { source, importedAt, sample },
+//     extra?:   opaque importer data (see formats/clashExport.js), kept as-is
 //   }
 //   Entry = { id, name, levels: number[] (descending, one per instance), hero? }
 
@@ -26,6 +27,7 @@ export const SECTIONS = Object.freeze([
 export const HERO_LINKED = Object.freeze(['pets', 'equipment']);
 
 export const MAX_LEVEL = 999;
+export const EXTRA_MAX_CHARS = 1_000_000;
 export const PLAYER_FIELDS = Object.freeze(['name', 'tag', 'experienceLevel', 'clanName']);
 
 export const isLevel = (n) => Number.isInteger(n) && n >= 1 && n <= MAX_LEVEL;
@@ -70,6 +72,15 @@ export function normalizeVillage(raw) {
       if (HERO_LINKED.includes(s.key) && str(e.hero)) entry.hero = str(e.hero);
       v.sections[s.key].push(entry);
     }
+  }
+
+  // Importer-specific data that must survive a reload and a backup (e.g. the raw export and its
+  // unsupported entries). Opaque to the rest of the app; size-capped so storage cannot be flooded.
+  if (raw.extra && typeof raw.extra === 'object' && !Array.isArray(raw.extra)) {
+    try {
+      const json = JSON.stringify(raw.extra);
+      if (json.length <= EXTRA_MAX_CHARS) v.extra = JSON.parse(json);
+    } catch { /* not serialisable: dropped */ }
   }
 
   const m = raw.meta && typeof raw.meta === 'object' ? raw.meta : {};

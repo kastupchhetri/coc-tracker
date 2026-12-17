@@ -1,6 +1,6 @@
 // Offline app shell. Strategy: network-first (always fresh when online, cached when offline).
 // Bump VERSION when adding files to SHELL.
-const VERSION = 'v6';
+const VERSION = 'v7';
 const CACHE = `coc-tracker-${VERSION}`;
 
 const SHELL = [
@@ -43,6 +43,10 @@ const SHELL = [
   'js/data/townhalls.js',
   'js/services/catalog.js',
   'js/services/completeness.js',
+  'js/village/formats/clashExport.js',
+  'js/village/formats/idMap.js',
+  'js/ui/clashReport.js',
+  'data/ids/clash-export.json',
   'js/ui/dataQuality.js',
   'js/services/progress.js',
   'js/ui/bars.js',

@@ -74,6 +74,10 @@ export function planImport(existing, incoming, mode, now = Date.now()) {
     },
   };
 
+  // Importer data (raw export, builder base, timers, unsupported entries) follows the newest import.
+  const extra = incoming.extra ?? (merge ? existing?.extra : undefined);
+  if (extra) result.extra = extra;
+
   // Player
   if (!hasExisting || !merge) {
     result.player = { ...incoming.player };
@@ -151,7 +155,8 @@ export function planImport(existing, incoming, mode, now = Date.now()) {
 
   const t = plan.totals;
   plan.hasChanges = !hasExisting || t.added + t.upgraded + t.lowered + t.removed > 0
-    || plan.player.changes.length > 0 || !!plan.thChange;
+    || plan.player.changes.length > 0 || !!plan.thChange
+    || (!!incoming.extra && JSON.stringify(incoming.extra) !== JSON.stringify(existing?.extra));
   plan.result = result;
   return plan;
 }

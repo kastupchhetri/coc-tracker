@@ -7,8 +7,9 @@
 // canonical village model.
 
 import { trackerJson, FORMAT_ID } from './trackerJson.js';
+import { clashExport } from './clashExport.js';
 
-const formats = [trackerJson];
+const formats = [trackerJson, clashExport];
 
 export const DEFAULT_EXPORT_FORMAT = FORMAT_ID;
 
@@ -18,9 +19,10 @@ export const listFormats = () => formats.map(({ id, label, serialize }) => ({ id
 /**
  * Detect the format of already-parsed JSON and convert it to a canonical village.
  * loadMaxLevels(townHall) -> Promise<Map|null> is optional and supplies max-level data
- * so the importer can range-check levels.
+ * so the importer can range-check levels. loadIdMap() -> Promise<{map, meta}|null> supplies the
+ * numeric-ID mapping; options (e.g. { townHall }) carries choices the user made in the dialog.
  */
-export async function parseVillage(raw, { registry, loadMaxLevels } = {}) {
+export async function parseVillage(raw, { registry, loadMaxLevels, loadIdMap, options } = {}) {
   const format = formats.find((f) => f.detect(raw));
   if (!format) {
     return {
@@ -29,13 +31,19 @@ export async function parseVillage(raw, { registry, loadMaxLevels } = {}) {
     };
   }
 
-  const th = format.townHallOf?.(raw);
+  // Formats that identify items by numeric ID get the (optional) ID map; they report it missing themselves.
+  let idMap = null;
+  if (format.needsIdMap && loadIdMap) {
+    try { idMap = await loadIdMap(); } catch { idMap = null; }
+  }
+
+  const th = format.townHallOf?.(raw, options);
   let maxLevels = null;
   if (loadMaxLevels && Number.isInteger(th) && registry?.has(th)) {
     try { maxLevels = await loadMaxLevels(th); } catch { maxLevels = null; }
   }
 
-  const res = format.parse(raw, { registry, maxLevels });
+  const res = format.parse(raw, { registry, maxLevels, idMap, options });
   return { ...res, importer: { id: format.id, label: format.label } };
 }
 

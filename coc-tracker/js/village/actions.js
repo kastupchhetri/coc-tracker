@@ -11,7 +11,7 @@ export function exportVillage({ store, toast }, accountId = store.getState().act
   }
   const name = villageFileName(village);
   downloadJSON(name, serializeVillage(village));
-  toast(`Exported ${name}`);
+  toast(village.extra ? `Exported ${name}. Builder Base data and the original export are not part of this format; a full backup keeps them.` : `Exported ${name}`);
   return true;
 }
 

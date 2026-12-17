@@ -5,7 +5,9 @@ import { h } from './dom.js';
 import { parseVillage, listFormats } from '../village/formats/index.js';
 import { planImport, MODE } from '../village/diff.js';
 import { maxLevelIndex } from '../village/derive.js';
+import { loadIdMap } from '../village/formats/idMap.js';
 import { downloadTemplate } from '../village/actions.js';
+import { clashReport } from './clashReport.js';
 import { messageList, incomingSummary, planView } from './villagePreview.js';
 
 const MODE_INFO = {
@@ -66,7 +68,7 @@ export function createVillageImportDialog({ store, repository, registry, toast }
     feedback.replaceChildren(...[].concat(nodes));
   }
 
-  async function validate(raw) {
+  async function validate(raw, options) {
     const my = ++token;
     parsed = null;
     reviewBtn.disabled = true;
@@ -76,11 +78,14 @@ export function createVillageImportDialog({ store, repository, registry, toast }
     let json;
     try { json = JSON.parse(t); } catch (e) { return say('err', `Not valid JSON: ${e.message}`); }
 
-    const res = await parseVillage(json, { registry, loadMaxLevels });
+    const res = await parseVillage(json, { registry, loadMaxLevels, loadIdMap, options });
     if (my !== token) return; // a newer edit superseded this check
     parsed = res;
     reviewBtn.disabled = !res.ok;
-    say(res.ok ? 'ok' : 'err', messageList(res));
+    say(res.ok ? 'ok' : res.needsTownHall ? 'warn' : 'err', messageList(res, {
+      levels: registry.levels,
+      onPickTownHall: (townHall) => validate(raw, { townHall }),
+    }));
   }
 
   async function onFile() {
@@ -111,7 +116,7 @@ export function createVillageImportDialog({ store, repository, registry, toast }
     // Safest sensible default: merge when possible. Replacing is always an explicit choice.
     mode = !existing ? MODE.REPLACE : existing.townHall === parsed.village.townHall ? MODE.MERGE : null;
 
-    incomingHost.replaceChildren(incomingSummary(parsed.village, parsed.importer.label));
+    incomingHost.replaceChildren(incomingSummary(parsed.village, parsed.importer.label), parsed.report ? clashReport(parsed.report) : null);
     modeHost.replaceChildren();
     modeHost.hidden = !existing;
     if (existing) {

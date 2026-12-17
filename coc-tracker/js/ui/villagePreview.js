@@ -2,20 +2,25 @@
 import { h } from './dom.js';
 import { icon } from './icons.js';
 import { countItems, formatLevels } from '../village/model.js';
+import { clashReport, townHallPicker } from './clashReport.js';
 
 const MAX_ROWS = 40;
 const FIELD_LABEL = { name: 'Player name', tag: 'Player tag', experienceLevel: 'Experience level', clanName: 'Clan' };
 const show = (v) => (v == null || v === '' ? 'none' : String(v));
 
 /** Validation result: blocking errors, or a success line, plus any warnings. */
-export function messageList(res) {
+export function messageList(res, { levels, onPickTownHall } = {}) {
   if (!res) return [];
   const nodes = [];
-  if (!res.ok) {
+  if (res.needsTownHall) {
+    nodes.push(h('span', null, icon('check', 15), ` Recognised ${res.importer.label}.`));
+  } else if (!res.ok) {
     nodes.push(h('strong', null, 'Cannot import this file:'), h('ul', null, res.errors.map((m) => h('li', null, m))));
   } else {
     nodes.push(h('span', null, icon('check', 15), ` Valid ${res.importer.label}.`));
   }
+  if (res.report) nodes.push(clashReport(res.report));
+  if (res.needsTownHall && onPickTownHall) nodes.push(townHallPicker({ levels, onPick: onPickTownHall }));
   if (res.warnings?.length) {
     nodes.push(h('div', { class: 'msg-warn' }, h('strong', null, 'Notes'), h('ul', null, res.warnings.map((m) => h('li', null, m)))));
   }

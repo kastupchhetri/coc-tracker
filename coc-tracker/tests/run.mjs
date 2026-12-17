@@ -1082,6 +1082,270 @@ atest('imported village only counts toward the dataset of its own Town Hall, per
   assert.equal(villageDoneIds(d, null).size, 0);
 });
 
+
+// ---- Raw Clash of Clans export importer (synthetic fixture: IDs/names below are TEST DATA, not game data)
+const { validateIdMap, loadIdMap, resetIdMapCache } = await import('../js/village/formats/idMap.js');
+const { clashExport, normalizeTag, TRACKED } = await import('../js/village/formats/clashExport.js');
+const shippedIdMap = JSON.parse(readFileSync(new URL('../data/ids/clash-export.json', import.meta.url)));
+const fixtureMapJson = () => ({
+  schemaVersion: 1, name: 'TEST FIXTURE ID MAP (not game data)', verifiedAt: '2026-12-17',
+  sources: [{ id: 'fx', name: 'Synthetic test fixture' }],
+  entries: [
+    { gameId: 90000001, section: 'buildings', base: 'home', id: 'fx-hall', name: 'Fixture Hall', role: 'townHall', source: 'fx' },
+    { gameId: 90000002, section: 'buildings', base: 'home', id: 'fx-wall', name: 'Fixture Wall', source: 'fx' },
+    { gameId: 90000003, section: 'traps', base: 'home', id: 'fx-trap', name: 'Fixture Trap', source: 'fx' },
+    { gameId: 90000004, section: 'troops', base: 'home', id: 'fx-troop', name: 'Fixture Troop', source: 'fx' },
+    { gameId: 90000005, section: 'heroes', base: 'home', id: 'fx-hero', name: 'Fixture Hero', source: 'fx' },
+    { gameId: 90000006, section: 'spells', base: 'home', id: 'fx-spell', name: 'Fixture Spell', source: 'fx' },
+    { gameId: 90000007, section: 'pets', base: 'home', id: 'fx-pet', name: 'Fixture Pet', source: 'fx' },
+    { gameId: 90000008, section: 'equipment', base: 'home', id: 'fx-gear', name: 'Fixture Gear', source: 'fx' },
+    { gameId: 90000009, section: 'siegeMachines', base: 'home', id: 'fx-siege', name: 'Fixture Siege', source: 'fx' },
+    { gameId: 90000010, section: 'buildings', base: 'builder', id: 'fx-bb-hall', name: 'Fixture Builder Hall', source: 'fx' },
+    { gameId: 90000011, section: 'troops', base: 'builder', id: 'fx-bb-troop', name: 'Fixture BB Troop', source: 'fx' },
+  ],
+});
+const fxMap = () => { const v = validateIdMap(fixtureMapJson()); assert.ok(v.ok, v.errors.join()); return { map: v.map, meta: v.meta }; };
+const rawFixture = () => ({
+  tag: '#9abc12', timestamp: 1765000000, helpers: [{ data: 93000000, lvl: 4 }],
+  buildings: [
+    { data: 90000001, lvl: 12 },
+    { data: 90000002, lvl: 5, cnt: 2 }, { data: 90000002, lvl: 7 }, { data: 90000002, lvl: 5, timer: 3600 },
+    { data: 99999999, lvl: 3, cnt: 4 },
+  ],
+  traps: [{ data: 90000003, lvl: 2 }],
+  units: [{ data: 90000004, lvl: 8 }, { data: 90000005, lvl: 3 }],               // 90000005 is a hero: wrong list
+  siege_machines: [{ data: 90000009, lvl: 2 }],
+  heroes: [{ data: 90000005, lvl: 71, timer: 91916 }, { data: 90000005, lvl: 10 }],
+  spells: [{ data: 90000006, lvl: 6 }], pets: [{ data: 90000007, lvl: 3 }],
+  equipment: [{ data: 90000008, lvl: 14, extra: 'x' }, { data: 90000008 }],
+  buildings2: [{ data: 90000010, lvl: 9 }], units2: [{ data: 90000011, lvl: 4 }], traps2: [{ data: 98000000, lvl: 2 }], heroes2: [],
+  decos: [{ data: 18000000, cnt: 3 }], obstacles: [{ data: 8000000, cnt: 2 }], house_parts: [], skins: [], building_variants: [], sceneries: [], boosts: { x: 1 },
+  mystery_field: [1, 2, 3],
+});
+const parseRaw = (raw, idMap = fxMap(), options) => clashExport.parse(raw, { registry: reg, idMap, options });
+
+test('raw export is detected by structure and never confused with our own format', () => {
+  assert.equal(clashExport.detect(rawFixture()), true);
+  assert.equal(clashExport.detect({ tag: '#A', timestamp: 1, heroes: [{ data: 28000000, lvl: 71, timer: 91916 }] }), true);   // the supplied snippet shape
+  assert.equal(clashExport.detect(sampleVillageJson), false);
+  assert.equal(clashExport.detect({ tag: '#A', timestamp: 1 }), false);              // no item lists
+  assert.equal(clashExport.detect({ timestamp: 1, buildings: [] }), false);          // no tag
+  assert.equal(clashExport.detect({ ...sampleVillageJson, tag: '#A', timestamp: 1 }), false);
+  for (const junk of [null, 5, 'x', [], {}]) assert.equal(clashExport.detect(junk), false);
+  assert.ok(TRACKED.some((t) => t.raw === 'buildings2' && t.base === 'builder'));
+});
+test('id map: shipped file is valid, empty, and unsourced entries are refused', () => {
+  const v = validateIdMap(shippedIdMap);
+  assert.equal(v.ok, true);
+  assert.equal(v.map.size, 0);                                                        // no invented mappings are shipped
+  const bad = (mut) => { const j = fixtureMapJson(); mut(j); const r = validateIdMap(j); assert.equal(r.ok, false); return r.errors[0]; };
+  assert.match(bad((j) => { j.entries[0].source = 'nope'; }), /declared source/);
+  assert.match(bad((j) => { j.sources = []; }), /at least one source/);
+  assert.match(bad((j) => { delete j.verifiedAt; }), /verifiedAt/);
+  assert.match(bad((j) => { j.entries[1].gameId = 90000001; }), /duplicate/);
+  assert.match(bad((j) => { j.entries[1].section = 'dragons'; }), /unknown section/);
+  assert.match(bad((j) => { j.entries[1].base = 'moon'; }), /"base"/);
+  assert.match(bad((j) => { j.entries[2].role = 'townHall'; }), /role/);             // role only on buildings
+  assert.match(bad((j) => { j.entries[1].gameId = -4; }), /gameId/);
+  assert.match(bad((j) => { delete j.entries[1].name; }), /"id" and "name"/);
+  assert.equal(validateIdMap(null).ok, false);
+  assert.equal(validateIdMap({ entries: 5 }).ok, false);
+});
+test('raw export with the shipped (empty) map: nothing is named, everything is reported and kept', () => {
+  const snippet = { tag: '#ABC123', timestamp: 1765000000, heroes: [{ data: 28000000, lvl: 71, timer: 91916 }] };
+  const r = clashExport.parse(snippet, { registry: reg, idMap: { map: validateIdMap(shippedIdMap).map, meta: validateIdMap(shippedIdMap).meta } });
+  assert.equal(r.ok, false);
+  assert.match(r.errors[0], /None of the 1 tracked entries/);
+  assert.equal(r.report.mappedItems, 0);
+  assert.equal(r.report.unsupported.length, 1);
+  const u = r.report.unsupported[0];
+  assert.deepEqual([u.raw, u.gameId, u.reason, u.levels, u.timers, u.copies], ['heroes', 28000000, 'No verified name for this ID', [71], [91916], 1]);
+  assert.deepEqual(u.entries[0], snippet.heroes[0]);                                 // original entry kept verbatim
+  assert.equal(r.report.tag, '#ABC123');
+  const none = clashExport.parse(snippet, { registry: reg, idMap: null });
+  assert.ok(none.warnings.some((w) => /No ID map is installed/.test(w)));
+});
+test('raw export: mapped items become the canonical model, copies keep their own levels', () => {
+  const r = parseRaw(rawFixture());
+  assert.equal(r.ok, true, r.errors.join());
+  const v = r.village;
+  assert.equal(v.townHall, 12);                                                      // from the mapped Town Hall building, not guessed
+  assert.equal(v.player.tag, '#9ABC12');
+  assert.equal(r.report.townHall.how, 'detected');
+  const wall = v.sections.buildings.find((e) => e.id === 'fx-wall');
+  assert.deepEqual(wall.levels, [7, 5, 5, 5]);                                       // cnt:2 + two single entries, highest first
+  assert.equal(wall.name, 'Fixture Wall');
+  assert.deepEqual(v.sections.traps[0], { id: 'fx-trap', name: 'Fixture Trap', levels: [2] });
+  assert.deepEqual(v.sections.troops.map((e) => e.id), ['fx-troop']);                // the hero listed under units was NOT taken
+  assert.deepEqual(v.sections.siegeMachines[0].levels, [2]);
+  assert.deepEqual(v.sections.spells[0].levels, [6]);
+  assert.deepEqual(v.sections.pets[0].levels, [3]);
+  assert.deepEqual(v.sections.equipment[0].levels, [14]);                            // the entry with no level was refused
+  assert.deepEqual(v.sections.heroes[0].levels, [71, 10]);
+  assert.equal(v.meta.source, 'coc-export.raw');
+  assert.deepEqual(normalizeVillage(v), v);                                          // it is a valid canonical village
+});
+test('raw export: Home Village and Builder Base stay separate', () => {
+  const r = parseRaw(rawFixture());
+  assert.equal(r.village.sections.buildings.some((e) => e.id === 'fx-bb-hall'), false);
+  assert.equal(r.village.sections.troops.some((e) => e.id === 'fx-bb-troop'), false);
+  const bb = r.village.extra.clashExport.builderBase.sections;
+  assert.deepEqual(bb.buildings, [{ id: 'fx-bb-hall', name: 'Fixture Builder Hall', levels: [9] }]);
+  assert.deepEqual(bb.troops[0].levels, [4]);
+  assert.equal(r.report.builder.buildings.items, 1);
+  assert.equal(r.report.home.buildings.items, 2);                                    // hall + wall
+  assert.equal(r.report.home.buildings.copies, 5);
+  const noBB = parseRaw({ ...rawFixture(), buildings2: [], units2: [], traps2: [] });
+  assert.equal(noBB.village.extra.clashExport.builderBase, undefined);
+});
+test('raw export: nothing is silently dropped', () => {
+  const raw = rawFixture();
+  const r = parseRaw(raw);
+  const why = (reason) => r.report.unsupported.filter((u) => u.reason.startsWith(reason));
+  assert.equal(why('No verified name').length, 2);                                  // 99999999 (buildings) and 98000000 (traps2)
+  assert.deepEqual(why('No verified name').find((u) => u.gameId === 99999999).copies, 4);
+  assert.equal(why('ID is mapped as').length, 1);                                    // hero ID in the units list
+  assert.match(why('ID is mapped as')[0].reason, /home heroes.*"units"/);
+  assert.equal(why('Missing or invalid level').length, 1);
+  assert.deepEqual(r.report.untracked.map((u) => [u.key, u.entries]).sort(), [['building_variants', 0], ['decos', 1], ['helpers', 1], ['house_parts', 0], ['obstacles', 1], ['sceneries', 0], ['skins', 0]]);
+  assert.deepEqual(r.report.unknownKeys, ['mystery_field']);
+  assert.ok(r.warnings.some((w) => /mystery_field/.test(w)));
+  assert.ok(r.warnings.some((w) => /extra/.test(w)));                                // unrecognised entry field named
+  assert.deepEqual(r.village.extra.original, raw);                                   // the whole original file travels with the village
+  assert.equal(r.village.extra.clashExport.unsupported.length, r.report.unsupported.length);
+  const counted = r.report.mappedItems;
+  assert.equal(r.report.tracked, 18);
+  assert.ok(counted > 0);
+});
+test('raw export: duplicates of one-per-village items are flagged, not merged away', () => {
+  const r = parseRaw(rawFixture());
+  assert.ok(r.warnings.some((w) => /Fixture Hero appears 2 times/.test(w)));
+  assert.deepEqual(r.village.sections.heroes[0].levels, [71, 10]);                   // both kept
+  assert.ok(!r.warnings.some((w) => /Fixture Wall appears/.test(w)));                // walls repeating is normal
+});
+test('raw export: upgrading items keep their current level and are never marked completed', () => {
+  const r = parseRaw(rawFixture());
+  const up = r.village.extra.clashExport.upgrading;
+  assert.deepEqual(up.map((u) => [u.name, u.level, u.timer, u.base]).sort(), [['Fixture Hero', 71, 91916, 'home'], ['Fixture Wall', 5, 3600, 'home']]);
+  assert.ok(r.village.sections.heroes[0].levels.includes(71));                       // current level, not level+1
+  assert.equal(Math.max(...r.village.sections.heroes[0].levels), 71);
+  const ds = validateDataset({ townHall: 12, maxLevels: [{ id: 'fx-hero', name: 'H', type: 'hero', maxLevel: 80 }],
+    upgrades: [71, 72].map((lv) => ({ id: `h${lv}`, name: 'H', category: 'c', item: 'fx-hero', level: lv })) }, { registry: reg }).dataset;
+  assert.deepEqual([...villageDoneIds(ds, r.village)], ['h71']);                     // level 72 (being built) is not done
+  const unmappedTimer = clashExport.parse({ tag: '#A1B', timestamp: 1, buildings: [{ data: 90000001, lvl: 3 }, { data: 77, lvl: 1, timer: 50 }] }, { registry: reg, idMap: fxMap() });
+  assert.deepEqual(unmappedTimer.report.unsupported[0].timers, [50]);                // timers on unnamed items are kept too
+});
+test('raw export: Town Hall is only detected from a mapped building, otherwise the user must choose', () => {
+  const noHall = { ...rawFixture(), buildings: rawFixture().buildings.filter((b) => b.data !== 90000001) };
+  const r = parseRaw(noHall);
+  assert.equal(r.ok, false);
+  assert.equal(r.needsTownHall, true);
+  assert.deepEqual(r.errors, []);
+  assert.equal(r.report.townHall.value, null);
+  const chosen = parseRaw(noHall, fxMap(), { townHall: 9 });
+  assert.equal(chosen.ok, true);
+  assert.deepEqual([chosen.village.townHall, chosen.report.townHall.how], [9, 'chosen']);
+  assert.equal(parseRaw(noHall, fxMap(), { townHall: 99 }).needsTownHall, true);     // unknown Town Hall is refused
+  const two = parseRaw({ ...rawFixture(), buildings: [...rawFixture().buildings, { data: 90000001, lvl: 11 }] });
+  assert.equal(two.needsTownHall, true);                                             // ambiguous: ask
+  assert.ok(two.warnings.some((w) => /several Town Hall/.test(w)));
+  const future = parseRaw({ ...rawFixture(), buildings: [{ data: 90000001, lvl: 40 }, { data: 90000002, lvl: 1 }] });
+  assert.equal(future.needsTownHall, true);                                          // a level this app does not list
+  assert.ok(future.warnings.some((w) => /not one this app lists/.test(w)));
+  const detectedWins = parseRaw(rawFixture(), fxMap(), { townHall: 3 });
+  assert.equal(detectedWins.village.townHall, 12);                                   // a user choice never overrides a verified detection
+});
+test('raw export: tags and malformed input never crash the importer', () => {
+  assert.equal(normalizeTag('abc123'), '#ABC123');
+  assert.equal(normalizeTag('#abc123'), '#ABC123');
+  assert.equal(normalizeTag('!!'), null);
+  assert.equal(normalizeTag(5), null);
+  const odd = parseRaw({ tag: 'not a tag!!', timestamp: 5, buildings: [null, 'x', 7, {}, { data: 'a', lvl: 1 }, { data: 90000001, lvl: 2, cnt: -3 }, { data: 90000002, lvl: 1, cnt: 1e9 }], traps: 'oops', units: { a: 1 } });
+  assert.equal(odd.ok, true);
+  assert.equal(odd.village.player.tag, null);
+  assert.ok(odd.warnings.some((w) => /does not look like a player tag/.test(w)));
+  assert.ok(odd.warnings.some((w) => /"traps" is not a list/.test(w)));
+  assert.ok(odd.warnings.some((w) => /"cnt"/.test(w)));
+  assert.equal(odd.village.sections.buildings.find((e) => e.id === 'fx-wall').levels.length, 200);   // copy count is capped
+  assert.equal(odd.report.unsupported.length, 1);                                    // one group for all the unreadable entries
+  assert.equal(odd.report.unsupported[0].copies, 5);
+  assert.equal(odd.report.unsupported[0].entries.length, 5);                         // each kept verbatim
+  const big = parseRaw({ ...rawFixture(), padding: 'x'.repeat(900000) });
+  assert.equal(big.village.extra.original, undefined);                               // too large to store: said so, not dropped silently
+  assert.ok(big.warnings.some((w) => /too large/.test(w)));
+});
+atest('parseVillage routes raw exports to the new importer and still reads our own format', async () => {
+  const raw = await parseVillage(rawFixture(), { registry: reg, loadIdMap: async () => fxMap() });
+  assert.equal(raw.ok, true);
+  assert.equal(raw.importer.id, 'coc-export.raw');
+  const ours = await parseV(sampleVillageJson);
+  assert.equal(ours.ok, true);
+  assert.equal(ours.importer.id, 'coc-tracker.village');
+  const picked = await parseVillage({ ...rawFixture(), buildings: [{ data: 90000002, lvl: 1 }] }, { registry: reg, loadIdMap: async () => fxMap(), options: { townHall: 5 } });
+  assert.equal(picked.village.townHall, 5);
+  const throwing = await parseVillage(rawFixture(), { registry: reg, loadIdMap: async () => { throw new Error('x'); } });
+  assert.equal(throwing.ok, false);                                                   // a broken map loader degrades to "unsupported", not a crash
+  assert.ok(throwing.report.unsupported.length > 0);
+  const unknown = await parseVillage({ hello: 1 }, { registry: reg });
+  assert.equal(unknown.ok, false);
+  assert.match(unknown.errors[0], /Clash of Clans village export \(raw\)/);           // the error names the new format too
+});
+atest('loadIdMap: missing file, invalid file and valid file', async () => {
+  const mkFetch = (res) => async () => res;
+  resetIdMapCache();
+  assert.equal(await loadIdMap('x', mkFetch({ ok: false })), null);
+  resetIdMapCache();
+  assert.equal(await loadIdMap('x', async () => { throw new Error('offline'); }), null);
+  resetIdMapCache();
+  const bad = await loadIdMap('x', mkFetch({ ok: true, json: async () => ({ entries: [{ gameId: 1 }] }) }));
+  assert.equal(bad.map.size, 0); assert.ok(bad.error);
+  resetIdMapCache();
+  const good = await loadIdMap('x', mkFetch({ ok: true, json: async () => fixtureMapJson() }));
+  assert.equal(good.map.size, 11); assert.equal(good.meta.verifiedAt, '2026-12-17');
+  const again = await loadIdMap('x', async () => { throw new Error('cached, so never called'); });
+  assert.equal(again, good);
+  resetIdMapCache();
+});
+atest('raw import is saved, survives reload and backup, and never breaks merge/replace/undo', async () => {
+  const r = parseRaw(rawFixture());
+  const store = mk('test:raw1');
+  const base = (await parseV(sampleVillageJson)).village;
+  const plan = planImport(null, r.village, MODE.REPLACE, 5);
+  assert.equal(plan.hasChanges, true);
+  assert.deepEqual(plan.result.extra.clashExport.upgrading.length, 2);
+  store.actions.applyVillage(plan.result);
+  store.flush();
+  const again = mk('test:raw1');
+  assert.deepEqual(again.getState().village.extra.original, rawFixture());           // survives a reload
+  assert.equal(again.getState().village.extra.clashExport.builderBase.sections.buildings[0].levels[0], 9);
+  assert.equal(again.getState().account.tag, '#9ABC12');                              // tag fills the village's tag
+  const bk = parseBackup(buildBackup({ core: again.getCore(), datasets: {} }), reg);
+  assert.equal(bk.ok, true);
+  assert.deepEqual(Object.values(bk.backup.core.accounts)[0].village.extra.original, rawFixture());   // and a backup
+  // our own format merged into a raw-imported village keeps its raw data; replace follows the new file
+  const sameTH = { ...base, townHall: 12 };
+  const merged = planImport(again.getState().village, sameTH, MODE.MERGE);
+  assert.ok(merged.result.extra.original);
+  const replaced = planImport(again.getState().village, sameTH, MODE.REPLACE);
+  assert.equal(replaced.result.extra, undefined);
+  // a newer raw export counts as a change even when levels are identical (timers moved)
+  const newer = parseRaw({ ...rawFixture(), timestamp: 1765009999 });
+  assert.equal(planImport(again.getState().village, newer.village, MODE.MERGE).hasChanges, true);
+  const same = parseRaw(rawFixture());
+  assert.equal(planImport(again.getState().village, same.village, MODE.MERGE).hasChanges, false);
+  store.actions.applyVillage(base);
+  assert.equal(store.actions.undoVillage(), true);
+  assert.ok(store.getState().village.extra.original);
+});
+test('model: opaque importer data is kept when small and dropped when oversized', () => {
+  const v = normalizeVillage({ townHall: 5, extra: { a: { b: [1, 2] } } });
+  assert.deepEqual(v.extra, { a: { b: [1, 2] } });
+  assert.equal(normalizeVillage({ townHall: 5, extra: 'x' }).extra, undefined);
+  assert.equal(normalizeVillage({ townHall: 5, extra: [1] }).extra, undefined);
+  assert.equal(normalizeVillage({ townHall: 5, extra: { big: 'x'.repeat(1_100_000) } }).extra, undefined);
+  assert.equal(normalizeVillage({ townHall: 5 }).extra, undefined);
+});
+
 for (const [name, fn] of asyncTests) { await fn(); passed++; console.log('  ok  ' + name); }
 
 console.log(`\n${passed} tests passed`);
