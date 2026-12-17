@@ -26,19 +26,21 @@ export function datasetReport(dataset) {
   const steps = dataset.upgrades.length;
   const count = (fn) => dataset.upgrades.filter(fn).length;
   const items = dataset.maxLevels ?? [];
+  const copyTracked = items.filter((m) => m.type === 'building' || m.type === 'trap');
   const r = {
     steps, items: items.length,
     withCost: count((u) => u.cost != null), withDuration: count((u) => u.duration != null),
     withUnlock: count((u) => u.unlockTH != null), withSource: count((u) => u.source != null),
     itemsWithMax: items.length, itemsWithUnlock: items.filter((m) => m.unlockTH != null).length,
-    itemsWithCopies: items.filter((m) => m.copies != null).length,
+    itemsWithCopies: copyTracked.filter((m) => m.copies != null).length,
+    itemsRequiringCopies: copyTracked.length,
     sources: dataset.sources ?? [], verifiedAt: dataset.verifiedAt ?? null,
     missing: [],
   };
   if (!r.items) r.missing.push('maximum levels per item');
   else {
     if (r.itemsWithUnlock < r.items) r.missing.push(`unlock Town Hall for ${r.items - r.itemsWithUnlock} of ${r.items} items`);
-    if (r.itemsWithCopies < r.items) r.missing.push(`number of copies for ${r.items - r.itemsWithCopies} of ${r.items} items`);
+    if (r.itemsWithCopies < r.itemsRequiringCopies) r.missing.push(`number of copies for ${r.itemsRequiringCopies - r.itemsWithCopies} of ${r.itemsRequiringCopies} buildings/traps`);
   }
   if (r.withCost < steps) r.missing.push(`cost for ${steps - r.withCost} of ${steps} upgrades`);
   if (r.withDuration < steps) r.missing.push(`duration for ${steps - r.withDuration} of ${steps} upgrades`);

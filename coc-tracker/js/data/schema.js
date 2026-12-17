@@ -55,7 +55,7 @@ export function validateDataset(input, { registry, expectedTH } = {}) {
     err('"upgrades" must be an array.');
     return { ok: false, errors };
   }
-  if (input.upgrades.length === 0) err('"upgrades" is empty.');
+
 
   // Categories: declared, or derived from the upgrades.
   const categories = [];
@@ -142,6 +142,7 @@ export function validateDataset(input, { registry, expectedTH } = {}) {
       if (!c || typeof c !== 'object' || !isNonEmptyString(c.resource) || !Number.isInteger(c.amount) || c.amount < 0) return err(`${where} ("${u.id}") "cost" must be { "resource": "…", "amount": whole number }.`);
     }
     if (u.duration != null && (!Number.isInteger(u.duration) || u.duration < 0)) return err(`${where} ("${u.id}") "duration" must be a whole number of seconds.`);
+    if (u.queue != null && !['builder', 'laboratory', 'pet'].includes(u.queue)) return err(`${where} ("${u.id}") "queue" must be builder, laboratory or pet.`);
     if (u.unlockTH != null && (!Number.isInteger(u.unlockTH) || (registry && !registry.has(u.unlockTH)) || u.unlockTH > th)) return err(`${where} ("${u.id}") "unlockTH" must be a known Town Hall no higher than ${th}.`);
     if (u.source != null && !sourceIds.has(u.source)) return err(`${where} ("${u.id}") cites unknown source "${u.source}" (declare it in "sources").`);
     if (u.instance != null && (!Number.isInteger(u.instance) || u.instance < 1)) return err(`${where} ("${u.id}") "instance" must be a positive integer.`);

@@ -1,0 +1,9873 @@
+{
+ "collection": "heroes",
+ "game_build": "19.32.5",
+ "read_on": "2026-11-27",
+ "wiki": "https://goblinsfarm.com/wiki/heroes/",
+ "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
+ "entries": [
+  {
+   "name": "Barbarian King",
+   "slug": "barbarian-king",
+   "url": "https://goblinsfarm.com/wiki/heroes/barbarian-king.html",
+   "facts": {
+    "Levels": "115",
+    "Unlocked at": "Town Hall 4",
+    "Upgrade resource": "Dark Elixir",
+    "Targets": "Ground only",
+    "Equipment slots": "2",
+    "Role": "Ground hero, durable brawler",
+    "Upgraded with": "Dark elixir",
+    "While upgrading": "Unavailable for attack and defence"
+   },
+   "tables": [
+    {
+     "caption": "Barbarian King stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,445",
+       "102",
+       "—",
+       "—",
+       "4"
+      ],
+      [
+       "2",
+       "1,481",
+       "104",
+       "5,000 Dark Elixir",
+       "2 h",
+       "7"
+      ],
+      [
+       "3",
+       "1,518",
+       "105",
+       "5,500 Dark Elixir",
+       "4 h",
+       "7"
+      ],
+      [
+       "4",
+       "1,556",
+       "108",
+       "6,000 Dark Elixir",
+       "8 h",
+       "7"
+      ],
+      [
+       "5",
+       "1,595",
+       "110",
+       "6,500 Dark Elixir",
+       "10 h",
+       "7"
+      ],
+      [
+       "6",
+       "1,635",
+       "112",
+       "7,000 Dark Elixir",
+       "12 h",
+       "7"
+      ],
+      [
+       "7",
+       "1,675",
+       "115",
+       "7,500 Dark Elixir",
+       "14 h",
+       "7"
+      ],
+      [
+       "8",
+       "1,717",
+       "116",
+       "8,000 Dark Elixir",
+       "16 h",
+       "7"
+      ],
+      [
+       "9",
+       "1,760",
+       "119",
+       "8,500 Dark Elixir",
+       "18 h",
+       "7"
+      ],
+      [
+       "10",
+       "1,805",
+       "122",
+       "10,000 Dark Elixir",
+       "20 h",
+       "7"
+      ],
+      [
+       "11",
+       "1,850",
+       "124",
+       "10,500 Dark Elixir",
+       "22 h",
+       "8"
+      ],
+      [
+       "12",
+       "1,896",
+       "127",
+       "11,000 Dark Elixir",
+       "1 d",
+       "8"
+      ],
+      [
+       "13",
+       "1,943",
+       "129",
+       "11,500 Dark Elixir",
+       "1 d",
+       "8"
+      ],
+      [
+       "14",
+       "1,992",
+       "132",
+       "12,000 Dark Elixir",
+       "1 d",
+       "8"
+      ],
+      [
+       "15",
+       "2,042",
+       "134",
+       "12,500 Dark Elixir",
+       "1 d",
+       "8"
+      ],
+      [
+       "16",
+       "2,093",
+       "137",
+       "13,000 Dark Elixir",
+       "1 d",
+       "8"
+      ],
+      [
+       "17",
+       "2,145",
+       "139",
+       "13,500 Dark Elixir",
+       "1 d",
+       "8"
+      ],
+      [
+       "18",
+       "2,198",
+       "143",
+       "14,000 Dark Elixir",
+       "1 d",
+       "8"
+      ],
+      [
+       "19",
+       "2,253",
+       "145",
+       "14,500 Dark Elixir",
+       "1 d",
+       "8"
+      ],
+      [
+       "20",
+       "2,309",
+       "148",
+       "15,000 Dark Elixir",
+       "1 d",
+       "8"
+      ],
+      [
+       "21",
+       "2,367",
+       "151",
+       "17,000 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "22",
+       "2,427",
+       "154",
+       "19,000 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "23",
+       "2,487",
+       "157",
+       "21,000 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "24",
+       "2,549",
+       "161",
+       "23,000 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "25",
+       "2,613",
+       "164",
+       "25,000 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "26",
+       "2,678",
+       "167",
+       "27,000 Dark Elixir",
+       "2 d",
+       "9"
+      ],
+      [
+       "27",
+       "2,746",
+       "170",
+       "29,000 Dark Elixir",
+       "2 d",
+       "9"
+      ],
+      [
+       "28",
+       "2,814",
+       "173",
+       "31,000 Dark Elixir",
+       "2 d",
+       "9"
+      ],
+      [
+       "29",
+       "2,885",
+       "177",
+       "33,000 Dark Elixir",
+       "2 d",
+       "9"
+      ],
+      [
+       "30",
+       "2,956",
+       "181",
+       "35,000 Dark Elixir",
+       "2 d",
+       "9"
+      ],
+      [
+       "31",
+       "3,030",
+       "184",
+       "37,000 Dark Elixir",
+       "2 d 6 h",
+       "10"
+      ],
+      [
+       "32",
+       "3,107",
+       "188",
+       "39,000 Dark Elixir",
+       "2 d 6 h",
+       "10"
+      ],
+      [
+       "33",
+       "3,184",
+       "192",
+       "41,000 Dark Elixir",
+       "2 d 6 h",
+       "10"
+      ],
+      [
+       "34",
+       "3,264",
+       "196",
+       "43,000 Dark Elixir",
+       "2 d 6 h",
+       "10"
+      ],
+      [
+       "35",
+       "3,346",
+       "200",
+       "45,000 Dark Elixir",
+       "2 d 6 h",
+       "10"
+      ],
+      [
+       "36",
+       "3,429",
+       "203",
+       "47,000 Dark Elixir",
+       "2 d 12 h",
+       "10"
+      ],
+      [
+       "37",
+       "3,515",
+       "207",
+       "49,000 Dark Elixir",
+       "2 d 12 h",
+       "10"
+      ],
+      [
+       "38",
+       "3,602",
+       "212",
+       "51,000 Dark Elixir",
+       "2 d 12 h",
+       "10"
+      ],
+      [
+       "39",
+       "3,692",
+       "216",
+       "53,000 Dark Elixir",
+       "2 d 12 h",
+       "10"
+      ],
+      [
+       "40",
+       "3,785",
+       "220",
+       "55,000 Dark Elixir",
+       "2 d 12 h",
+       "10"
+      ],
+      [
+       "41",
+       "3,879",
+       "234",
+       "58,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "42",
+       "3,976",
+       "239",
+       "61,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "43",
+       "4,076",
+       "244",
+       "64,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "44",
+       "4,178",
+       "249",
+       "67,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "45",
+       "4,282",
+       "254",
+       "70,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "46",
+       "4,389",
+       "259",
+       "73,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "47",
+       "4,499",
+       "265",
+       "76,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "48",
+       "4,611",
+       "270",
+       "79,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "49",
+       "4,727",
+       "276",
+       "82,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "50",
+       "4,845",
+       "282",
+       "85,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "51",
+       "4,967",
+       "288",
+       "86,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "52",
+       "5,092",
+       "294",
+       "87,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "53",
+       "5,219",
+       "300",
+       "88,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "54",
+       "5,350",
+       "307",
+       "89,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "55",
+       "5,484",
+       "314",
+       "90,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "56",
+       "5,622",
+       "320",
+       "93,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "57",
+       "5,763",
+       "327",
+       "96,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "58",
+       "5,908",
+       "334",
+       "99,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "59",
+       "6,055",
+       "341",
+       "102,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "60",
+       "6,208",
+       "349",
+       "105,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "61",
+       "6,363",
+       "355",
+       "107,000 Dark Elixir",
+       "4 d",
+       "12"
+      ],
+      [
+       "62",
+       "6,522",
+       "362",
+       "109,000 Dark Elixir",
+       "4 d",
+       "12"
+      ],
+      [
+       "63",
+       "6,685",
+       "370",
+       "111,000 Dark Elixir",
+       "4 d",
+       "12"
+      ],
+      [
+       "64",
+       "6,853",
+       "377",
+       "113,000 Dark Elixir",
+       "4 d",
+       "12"
+      ],
+      [
+       "65",
+       "7,024",
+       "385",
+       "115,000 Dark Elixir",
+       "4 d",
+       "12"
+      ],
+      [
+       "66",
+       "7,200",
+       "393",
+       "117,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "67",
+       "7,378",
+       "400",
+       "119,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "68",
+       "7,557",
+       "408",
+       "121,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "69",
+       "7,735",
+       "417",
+       "123,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "70",
+       "7,905",
+       "425",
+       "125,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "71",
+       "8,075",
+       "434",
+       "130,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "72",
+       "8,245",
+       "442",
+       "135,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "73",
+       "8,415",
+       "451",
+       "140,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "74",
+       "8,585",
+       "459",
+       "145,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "75",
+       "8,755",
+       "468",
+       "150,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "76",
+       "8,917",
+       "475",
+       "155,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "77",
+       "9,078",
+       "483",
+       "160,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "78",
+       "9,240",
+       "490",
+       "165,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "79",
+       "9,401",
+       "498",
+       "170,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "80",
+       "9,563",
+       "506",
+       "175,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "81",
+       "9,690",
+       "513",
+       "180,000 Dark Elixir",
+       "5 d",
+       "14"
+      ],
+      [
+       "82",
+       "9,818",
+       "519",
+       "185,000 Dark Elixir",
+       "5 d",
+       "14"
+      ],
+      [
+       "83",
+       "9,945",
+       "526",
+       "190,000 Dark Elixir",
+       "5 d",
+       "14"
+      ],
+      [
+       "84",
+       "10,073",
+       "533",
+       "195,000 Dark Elixir",
+       "5 d",
+       "14"
+      ],
+      [
+       "85",
+       "10,200",
+       "540",
+       "200,000 Dark Elixir",
+       "5 d",
+       "14"
+      ],
+      [
+       "86",
+       "10,328",
+       "547",
+       "215,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "87",
+       "10,455",
+       "553",
+       "225,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "88",
+       "10,583",
+       "560",
+       "235,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "89",
+       "10,710",
+       "567",
+       "245,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "90",
+       "10,838",
+       "574",
+       "255,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "91",
+       "10,965",
+       "581",
+       "280,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "92",
+       "11,093",
+       "587",
+       "290,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "93",
+       "11,220",
+       "594",
+       "300,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "94",
+       "11,348",
+       "601",
+       "310,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "95",
+       "11,475",
+       "608",
+       "320,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "96",
+       "11,600",
+       "615",
+       "340,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "97",
+       "11,725",
+       "622",
+       "350,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "98",
+       "11,850",
+       "629",
+       "360,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "99",
+       "11,975",
+       "636",
+       "370,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "100",
+       "12,100",
+       "643",
+       "380,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "101",
+       "12,225",
+       "650",
+       "400,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "102",
+       "12,350",
+       "657",
+       "410,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "103",
+       "12,475",
+       "664",
+       "420,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "104",
+       "12,600",
+       "671",
+       "430,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "105",
+       "12,725",
+       "678",
+       "440,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "106",
+       "12,850",
+       "685",
+       "445,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "107",
+       "12,975",
+       "692",
+       "450,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "108",
+       "13,100",
+       "699",
+       "455,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "109",
+       "13,225",
+       "706",
+       "460,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "110",
+       "13,350",
+       "713",
+       "465,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "111",
+       "13,475",
+       "720",
+       "500,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "112",
+       "13,600",
+       "727",
+       "505,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "113",
+       "13,725",
+       "734",
+       "510,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "114",
+       "13,850",
+       "741",
+       "515,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "115",
+       "13,975",
+       "748",
+       "520,000 Dark Elixir",
+       "8 d",
+       "19"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1445,
+       "dps": 102,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 4
+      },
+      {
+       "level": 2,
+       "hitpoints": 1481,
+       "dps": 104,
+       "upgrade_cost": {
+        "amount": 5000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 7200,
+       "town_hall": 7
+      },
+      {
+       "level": 3,
+       "hitpoints": 1518,
+       "dps": 105,
+       "upgrade_cost": {
+        "amount": 5500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 14400,
+       "town_hall": 7
+      },
+      {
+       "level": 4,
+       "hitpoints": 1556,
+       "dps": 108,
+       "upgrade_cost": {
+        "amount": 6000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 28800,
+       "town_hall": 7
+      },
+      {
+       "level": 5,
+       "hitpoints": 1595,
+       "dps": 110,
+       "upgrade_cost": {
+        "amount": 6500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 36000,
+       "town_hall": 7
+      },
+      {
+       "level": 6,
+       "hitpoints": 1635,
+       "dps": 112,
+       "upgrade_cost": {
+        "amount": 7000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 43200,
+       "town_hall": 7
+      },
+      {
+       "level": 7,
+       "hitpoints": 1675,
+       "dps": 115,
+       "upgrade_cost": {
+        "amount": 7500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 50400,
+       "town_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 1717,
+       "dps": 116,
+       "upgrade_cost": {
+        "amount": 8000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 57600,
+       "town_hall": 7
+      },
+      {
+       "level": 9,
+       "hitpoints": 1760,
+       "dps": 119,
+       "upgrade_cost": {
+        "amount": 8500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 64800,
+       "town_hall": 7
+      },
+      {
+       "level": 10,
+       "hitpoints": 1805,
+       "dps": 122,
+       "upgrade_cost": {
+        "amount": 10000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 72000,
+       "town_hall": 7
+      },
+      {
+       "level": 11,
+       "hitpoints": 1850,
+       "dps": 124,
+       "upgrade_cost": {
+        "amount": 10500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 79200,
+       "town_hall": 8
+      },
+      {
+       "level": 12,
+       "hitpoints": 1896,
+       "dps": 127,
+       "upgrade_cost": {
+        "amount": 11000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 8
+      },
+      {
+       "level": 13,
+       "hitpoints": 1943,
+       "dps": 129,
+       "upgrade_cost": {
+        "amount": 11500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 8
+      },
+      {
+       "level": 14,
+       "hitpoints": 1992,
+       "dps": 132,
+       "upgrade_cost": {
+        "amount": 12000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 8
+      },
+      {
+       "level": 15,
+       "hitpoints": 2042,
+       "dps": 134,
+       "upgrade_cost": {
+        "amount": 12500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 8
+      },
+      {
+       "level": 16,
+       "hitpoints": 2093,
+       "dps": 137,
+       "upgrade_cost": {
+        "amount": 13000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 8
+      },
+      {
+       "level": 17,
+       "hitpoints": 2145,
+       "dps": 139,
+       "upgrade_cost": {
+        "amount": 13500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 8
+      },
+      {
+       "level": 18,
+       "hitpoints": 2198,
+       "dps": 143,
+       "upgrade_cost": {
+        "amount": 14000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 8
+      },
+      {
+       "level": 19,
+       "hitpoints": 2253,
+       "dps": 145,
+       "upgrade_cost": {
+        "amount": 14500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 8
+      },
+      {
+       "level": 20,
+       "hitpoints": 2309,
+       "dps": 148,
+       "upgrade_cost": {
+        "amount": 15000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 8
+      },
+      {
+       "level": 21,
+       "hitpoints": 2367,
+       "dps": 151,
+       "upgrade_cost": {
+        "amount": 17000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 22,
+       "hitpoints": 2427,
+       "dps": 154,
+       "upgrade_cost": {
+        "amount": 19000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 23,
+       "hitpoints": 2487,
+       "dps": 157,
+       "upgrade_cost": {
+        "amount": 21000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 24,
+       "hitpoints": 2549,
+       "dps": 161,
+       "upgrade_cost": {
+        "amount": 23000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 25,
+       "hitpoints": 2613,
+       "dps": 164,
+       "upgrade_cost": {
+        "amount": 25000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 26,
+       "hitpoints": 2678,
+       "dps": 167,
+       "upgrade_cost": {
+        "amount": 27000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 9
+      },
+      {
+       "level": 27,
+       "hitpoints": 2746,
+       "dps": 170,
+       "upgrade_cost": {
+        "amount": 29000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 9
+      },
+      {
+       "level": 28,
+       "hitpoints": 2814,
+       "dps": 173,
+       "upgrade_cost": {
+        "amount": 31000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 9
+      },
+      {
+       "level": 29,
+       "hitpoints": 2885,
+       "dps": 177,
+       "upgrade_cost": {
+        "amount": 33000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 9
+      },
+      {
+       "level": 30,
+       "hitpoints": 2956,
+       "dps": 181,
+       "upgrade_cost": {
+        "amount": 35000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 9
+      },
+      {
+       "level": 31,
+       "hitpoints": 3030,
+       "dps": 184,
+       "upgrade_cost": {
+        "amount": 37000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 194400,
+       "town_hall": 10
+      },
+      {
+       "level": 32,
+       "hitpoints": 3107,
+       "dps": 188,
+       "upgrade_cost": {
+        "amount": 39000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 194400,
+       "town_hall": 10
+      },
+      {
+       "level": 33,
+       "hitpoints": 3184,
+       "dps": 192,
+       "upgrade_cost": {
+        "amount": 41000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 194400,
+       "town_hall": 10
+      },
+      {
+       "level": 34,
+       "hitpoints": 3264,
+       "dps": 196,
+       "upgrade_cost": {
+        "amount": 43000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 194400,
+       "town_hall": 10
+      },
+      {
+       "level": 35,
+       "hitpoints": 3346,
+       "dps": 200,
+       "upgrade_cost": {
+        "amount": 45000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 194400,
+       "town_hall": 10
+      },
+      {
+       "level": 36,
+       "hitpoints": 3429,
+       "dps": 203,
+       "upgrade_cost": {
+        "amount": 47000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "town_hall": 10
+      },
+      {
+       "level": 37,
+       "hitpoints": 3515,
+       "dps": 207,
+       "upgrade_cost": {
+        "amount": 49000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "town_hall": 10
+      },
+      {
+       "level": 38,
+       "hitpoints": 3602,
+       "dps": 212,
+       "upgrade_cost": {
+        "amount": 51000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "town_hall": 10
+      },
+      {
+       "level": 39,
+       "hitpoints": 3692,
+       "dps": 216,
+       "upgrade_cost": {
+        "amount": 53000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "town_hall": 10
+      },
+      {
+       "level": 40,
+       "hitpoints": 3785,
+       "dps": 220,
+       "upgrade_cost": {
+        "amount": 55000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "town_hall": 10
+      },
+      {
+       "level": 41,
+       "hitpoints": 3879,
+       "dps": 234,
+       "upgrade_cost": {
+        "amount": 58000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 42,
+       "hitpoints": 3976,
+       "dps": 239,
+       "upgrade_cost": {
+        "amount": 61000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 43,
+       "hitpoints": 4076,
+       "dps": 244,
+       "upgrade_cost": {
+        "amount": 64000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 44,
+       "hitpoints": 4178,
+       "dps": 249,
+       "upgrade_cost": {
+        "amount": 67000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 45,
+       "hitpoints": 4282,
+       "dps": 254,
+       "upgrade_cost": {
+        "amount": 70000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 46,
+       "hitpoints": 4389,
+       "dps": 259,
+       "upgrade_cost": {
+        "amount": 73000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 47,
+       "hitpoints": 4499,
+       "dps": 265,
+       "upgrade_cost": {
+        "amount": 76000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 48,
+       "hitpoints": 4611,
+       "dps": 270,
+       "upgrade_cost": {
+        "amount": 79000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 49,
+       "hitpoints": 4727,
+       "dps": 276,
+       "upgrade_cost": {
+        "amount": 82000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 50,
+       "hitpoints": 4845,
+       "dps": 282,
+       "upgrade_cost": {
+        "amount": 85000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 51,
+       "hitpoints": 4967,
+       "dps": 288,
+       "upgrade_cost": {
+        "amount": 86000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 52,
+       "hitpoints": 5092,
+       "dps": 294,
+       "upgrade_cost": {
+        "amount": 87000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 53,
+       "hitpoints": 5219,
+       "dps": 300,
+       "upgrade_cost": {
+        "amount": 88000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 54,
+       "hitpoints": 5350,
+       "dps": 307,
+       "upgrade_cost": {
+        "amount": 89000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 55,
+       "hitpoints": 5484,
+       "dps": 314,
+       "upgrade_cost": {
+        "amount": 90000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 56,
+       "hitpoints": 5622,
+       "dps": 320,
+       "upgrade_cost": {
+        "amount": 93000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 57,
+       "hitpoints": 5763,
+       "dps": 327,
+       "upgrade_cost": {
+        "amount": 96000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 58,
+       "hitpoints": 5908,
+       "dps": 334,
+       "upgrade_cost": {
+        "amount": 99000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 59,
+       "hitpoints": 6055,
+       "dps": 341,
+       "upgrade_cost": {
+        "amount": 102000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 60,
+       "hitpoints": 6208,
+       "dps": 349,
+       "upgrade_cost": {
+        "amount": 105000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 61,
+       "hitpoints": 6363,
+       "dps": 355,
+       "upgrade_cost": {
+        "amount": 107000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 12
+      },
+      {
+       "level": 62,
+       "hitpoints": 6522,
+       "dps": 362,
+       "upgrade_cost": {
+        "amount": 109000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 12
+      },
+      {
+       "level": 63,
+       "hitpoints": 6685,
+       "dps": 370,
+       "upgrade_cost": {
+        "amount": 111000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 12
+      },
+      {
+       "level": 64,
+       "hitpoints": 6853,
+       "dps": 377,
+       "upgrade_cost": {
+        "amount": 113000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 12
+      },
+      {
+       "level": 65,
+       "hitpoints": 7024,
+       "dps": 385,
+       "upgrade_cost": {
+        "amount": 115000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 12
+      },
+      {
+       "level": 66,
+       "hitpoints": 7200,
+       "dps": 393,
+       "upgrade_cost": {
+        "amount": 117000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 67,
+       "hitpoints": 7378,
+       "dps": 400,
+       "upgrade_cost": {
+        "amount": 119000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 68,
+       "hitpoints": 7557,
+       "dps": 408,
+       "upgrade_cost": {
+        "amount": 121000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 69,
+       "hitpoints": 7735,
+       "dps": 417,
+       "upgrade_cost": {
+        "amount": 123000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 70,
+       "hitpoints": 7905,
+       "dps": 425,
+       "upgrade_cost": {
+        "amount": 125000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 71,
+       "hitpoints": 8075,
+       "dps": 434,
+       "upgrade_cost": {
+        "amount": 130000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 72,
+       "hitpoints": 8245,
+       "dps": 442,
+       "upgrade_cost": {
+        "amount": 135000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 73,
+       "hitpoints": 8415,
+       "dps": 451,
+       "upgrade_cost": {
+        "amount": 140000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 74,
+       "hitpoints": 8585,
+       "dps": 459,
+       "upgrade_cost": {
+        "amount": 145000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 75,
+       "hitpoints": 8755,
+       "dps": 468,
+       "upgrade_cost": {
+        "amount": 150000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 76,
+       "hitpoints": 8917,
+       "dps": 475,
+       "upgrade_cost": {
+        "amount": 155000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 77,
+       "hitpoints": 9078,
+       "dps": 483,
+       "upgrade_cost": {
+        "amount": 160000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 78,
+       "hitpoints": 9240,
+       "dps": 490,
+       "upgrade_cost": {
+        "amount": 165000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 79,
+       "hitpoints": 9401,
+       "dps": 498,
+       "upgrade_cost": {
+        "amount": 170000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 80,
+       "hitpoints": 9563,
+       "dps": 506,
+       "upgrade_cost": {
+        "amount": 175000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 81,
+       "hitpoints": 9690,
+       "dps": 513,
+       "upgrade_cost": {
+        "amount": 180000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 14
+      },
+      {
+       "level": 82,
+       "hitpoints": 9818,
+       "dps": 519,
+       "upgrade_cost": {
+        "amount": 185000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 14
+      },
+      {
+       "level": 83,
+       "hitpoints": 9945,
+       "dps": 526,
+       "upgrade_cost": {
+        "amount": 190000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 14
+      },
+      {
+       "level": 84,
+       "hitpoints": 10073,
+       "dps": 533,
+       "upgrade_cost": {
+        "amount": 195000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 14
+      },
+      {
+       "level": 85,
+       "hitpoints": 10200,
+       "dps": 540,
+       "upgrade_cost": {
+        "amount": 200000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 14
+      },
+      {
+       "level": 86,
+       "hitpoints": 10328,
+       "dps": 547,
+       "upgrade_cost": {
+        "amount": 215000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 87,
+       "hitpoints": 10455,
+       "dps": 553,
+       "upgrade_cost": {
+        "amount": 225000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 88,
+       "hitpoints": 10583,
+       "dps": 560,
+       "upgrade_cost": {
+        "amount": 235000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 89,
+       "hitpoints": 10710,
+       "dps": 567,
+       "upgrade_cost": {
+        "amount": 245000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 90,
+       "hitpoints": 10838,
+       "dps": 574,
+       "upgrade_cost": {
+        "amount": 255000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 91,
+       "hitpoints": 10965,
+       "dps": 581,
+       "upgrade_cost": {
+        "amount": 280000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 92,
+       "hitpoints": 11093,
+       "dps": 587,
+       "upgrade_cost": {
+        "amount": 290000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 93,
+       "hitpoints": 11220,
+       "dps": 594,
+       "upgrade_cost": {
+        "amount": 300000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 94,
+       "hitpoints": 11348,
+       "dps": 601,
+       "upgrade_cost": {
+        "amount": 310000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 95,
+       "hitpoints": 11475,
+       "dps": 608,
+       "upgrade_cost": {
+        "amount": 320000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 96,
+       "hitpoints": 11600,
+       "dps": 615,
+       "upgrade_cost": {
+        "amount": 340000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 97,
+       "hitpoints": 11725,
+       "dps": 622,
+       "upgrade_cost": {
+        "amount": 350000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 98,
+       "hitpoints": 11850,
+       "dps": 629,
+       "upgrade_cost": {
+        "amount": 360000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 99,
+       "hitpoints": 11975,
+       "dps": 636,
+       "upgrade_cost": {
+        "amount": 370000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 100,
+       "hitpoints": 12100,
+       "dps": 643,
+       "upgrade_cost": {
+        "amount": 380000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 101,
+       "hitpoints": 12225,
+       "dps": 650,
+       "upgrade_cost": {
+        "amount": 400000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 102,
+       "hitpoints": 12350,
+       "dps": 657,
+       "upgrade_cost": {
+        "amount": 410000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 103,
+       "hitpoints": 12475,
+       "dps": 664,
+       "upgrade_cost": {
+        "amount": 420000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 104,
+       "hitpoints": 12600,
+       "dps": 671,
+       "upgrade_cost": {
+        "amount": 430000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 105,
+       "hitpoints": 12725,
+       "dps": 678,
+       "upgrade_cost": {
+        "amount": 440000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 106,
+       "hitpoints": 12850,
+       "dps": 685,
+       "upgrade_cost": {
+        "amount": 445000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 107,
+       "hitpoints": 12975,
+       "dps": 692,
+       "upgrade_cost": {
+        "amount": 450000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 108,
+       "hitpoints": 13100,
+       "dps": 699,
+       "upgrade_cost": {
+        "amount": 455000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 109,
+       "hitpoints": 13225,
+       "dps": 706,
+       "upgrade_cost": {
+        "amount": 460000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 110,
+       "hitpoints": 13350,
+       "dps": 713,
+       "upgrade_cost": {
+        "amount": 465000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 111,
+       "hitpoints": 13475,
+       "dps": 720,
+       "upgrade_cost": {
+        "amount": 500000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 112,
+       "hitpoints": 13600,
+       "dps": 727,
+       "upgrade_cost": {
+        "amount": 505000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 113,
+       "hitpoints": 13725,
+       "dps": 734,
+       "upgrade_cost": {
+        "amount": 510000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 114,
+       "hitpoints": 13850,
+       "dps": 741,
+       "upgrade_cost": {
+        "amount": 515000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 115,
+       "hitpoints": 13975,
+       "dps": 748,
+       "upgrade_cost": {
+        "amount": 520000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Archer Queen",
+   "slug": "archer-queen",
+   "url": "https://goblinsfarm.com/wiki/heroes/archer-queen.html",
+   "facts": {
+    "Levels": "115",
+    "Unlocked at": "Town Hall 8",
+    "Upgrade resource": "Dark Elixir",
+    "Targets": "Ground and air",
+    "Equipment slots": "2",
+    "Role": "Ranged hero, high damage",
+    "Upgraded with": "Dark elixir",
+    "While upgrading": "Unavailable for attack and defence"
+   },
+   "tables": [
+    {
+     "caption": "Archer Queen stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "580",
+       "136",
+       "—",
+       "—",
+       "8"
+      ],
+      [
+       "2",
+       "592",
+       "139",
+       "5,000 Dark Elixir",
+       "2 h",
+       "8"
+      ],
+      [
+       "3",
+       "604",
+       "143",
+       "5,500 Dark Elixir",
+       "4 h",
+       "8"
+      ],
+      [
+       "4",
+       "617",
+       "146",
+       "6,000 Dark Elixir",
+       "8 h",
+       "8"
+      ],
+      [
+       "5",
+       "630",
+       "150",
+       "6,500 Dark Elixir",
+       "10 h",
+       "8"
+      ],
+      [
+       "6",
+       "643",
+       "154",
+       "7,000 Dark Elixir",
+       "12 h",
+       "8"
+      ],
+      [
+       "7",
+       "657",
+       "157",
+       "7,500 Dark Elixir",
+       "14 h",
+       "8"
+      ],
+      [
+       "8",
+       "670",
+       "162",
+       "8,000 Dark Elixir",
+       "16 h",
+       "8"
+      ],
+      [
+       "9",
+       "685",
+       "165",
+       "8,500 Dark Elixir",
+       "18 h",
+       "8"
+      ],
+      [
+       "10",
+       "699",
+       "169",
+       "10,000 Dark Elixir",
+       "20 h",
+       "8"
+      ],
+      [
+       "11",
+       "714",
+       "173",
+       "10,500 Dark Elixir",
+       "22 h",
+       "9"
+      ],
+      [
+       "12",
+       "729",
+       "178",
+       "11,000 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "13",
+       "744",
+       "183",
+       "11,500 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "14",
+       "759",
+       "187",
+       "12,000 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "15",
+       "775",
+       "192",
+       "12,500 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "16",
+       "792",
+       "196",
+       "13,000 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "17",
+       "808",
+       "201",
+       "13,500 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "18",
+       "826",
+       "207",
+       "14,000 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "19",
+       "842",
+       "212",
+       "14,500 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "20",
+       "861",
+       "217",
+       "15,000 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "21",
+       "878",
+       "223",
+       "17,000 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "22",
+       "897",
+       "228",
+       "19,000 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "23",
+       "916",
+       "234",
+       "21,000 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "24",
+       "935",
+       "240",
+       "23,000 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "25",
+       "954",
+       "246",
+       "25,000 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "26",
+       "974",
+       "252",
+       "27,000 Dark Elixir",
+       "2 d",
+       "9"
+      ],
+      [
+       "27",
+       "995",
+       "258",
+       "29,000 Dark Elixir",
+       "2 d",
+       "9"
+      ],
+      [
+       "28",
+       "1,016",
+       "264",
+       "31,000 Dark Elixir",
+       "2 d",
+       "9"
+      ],
+      [
+       "29",
+       "1,038",
+       "271",
+       "33,000 Dark Elixir",
+       "2 d",
+       "9"
+      ],
+      [
+       "30",
+       "1,059",
+       "278",
+       "35,000 Dark Elixir",
+       "2 d",
+       "9"
+      ],
+      [
+       "31",
+       "1,082",
+       "285",
+       "37,000 Dark Elixir",
+       "2 d 6 h",
+       "10"
+      ],
+      [
+       "32",
+       "1,104",
+       "292",
+       "39,000 Dark Elixir",
+       "2 d 6 h",
+       "10"
+      ],
+      [
+       "33",
+       "1,127",
+       "299",
+       "41,000 Dark Elixir",
+       "2 d 6 h",
+       "10"
+      ],
+      [
+       "34",
+       "1,151",
+       "307",
+       "43,000 Dark Elixir",
+       "2 d 6 h",
+       "10"
+      ],
+      [
+       "35",
+       "1,175",
+       "315",
+       "45,000 Dark Elixir",
+       "2 d 6 h",
+       "10"
+      ],
+      [
+       "36",
+       "1,200",
+       "322",
+       "47,000 Dark Elixir",
+       "2 d 12 h",
+       "10"
+      ],
+      [
+       "37",
+       "1,226",
+       "331",
+       "49,000 Dark Elixir",
+       "2 d 12 h",
+       "10"
+      ],
+      [
+       "38",
+       "1,251",
+       "338",
+       "51,000 Dark Elixir",
+       "2 d 12 h",
+       "10"
+      ],
+      [
+       "39",
+       "1,278",
+       "347",
+       "53,000 Dark Elixir",
+       "2 d 12 h",
+       "10"
+      ],
+      [
+       "40",
+       "1,304",
+       "356",
+       "55,000 Dark Elixir",
+       "2 d 12 h",
+       "10"
+      ],
+      [
+       "41",
+       "1,331",
+       "365",
+       "58,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "42",
+       "1,359",
+       "374",
+       "61,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "43",
+       "1,388",
+       "383",
+       "64,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "44",
+       "1,417",
+       "393",
+       "67,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "45",
+       "1,447",
+       "403",
+       "70,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "46",
+       "1,478",
+       "413",
+       "73,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "47",
+       "1,508",
+       "423",
+       "76,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "48",
+       "1,540",
+       "434",
+       "79,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "49",
+       "1,572",
+       "445",
+       "82,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "50",
+       "1,606",
+       "456",
+       "85,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "51",
+       "1,646",
+       "465",
+       "86,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "52",
+       "1,688",
+       "474",
+       "87,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "53",
+       "1,730",
+       "485",
+       "88,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "54",
+       "1,774",
+       "495",
+       "89,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "55",
+       "1,819",
+       "505",
+       "90,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "56",
+       "1,865",
+       "515",
+       "93,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "57",
+       "1,912",
+       "526",
+       "96,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "58",
+       "1,960",
+       "537",
+       "99,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "59",
+       "2,010",
+       "548",
+       "102,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "60",
+       "2,060",
+       "559",
+       "105,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "61",
+       "2,111",
+       "570",
+       "107,000 Dark Elixir",
+       "4 d",
+       "12"
+      ],
+      [
+       "62",
+       "2,164",
+       "581",
+       "109,000 Dark Elixir",
+       "4 d",
+       "12"
+      ],
+      [
+       "63",
+       "2,218",
+       "593",
+       "111,000 Dark Elixir",
+       "4 d",
+       "12"
+      ],
+      [
+       "64",
+       "2,274",
+       "605",
+       "113,000 Dark Elixir",
+       "4 d",
+       "12"
+      ],
+      [
+       "65",
+       "2,330",
+       "617",
+       "115,000 Dark Elixir",
+       "4 d",
+       "12"
+      ],
+      [
+       "66",
+       "2,384",
+       "628",
+       "117,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "67",
+       "2,432",
+       "638",
+       "119,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "68",
+       "2,476",
+       "648",
+       "121,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "69",
+       "2,516",
+       "656",
+       "123,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "70",
+       "2,552",
+       "664",
+       "125,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "71",
+       "2,584",
+       "671",
+       "130,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "72",
+       "2,616",
+       "677",
+       "135,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "73",
+       "2,648",
+       "682",
+       "140,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "74",
+       "2,680",
+       "687",
+       "145,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "75",
+       "2,712",
+       "692",
+       "150,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "76",
+       "2,740",
+       "697",
+       "155,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "77",
+       "2,768",
+       "701",
+       "160,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "78",
+       "2,796",
+       "706",
+       "165,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "79",
+       "2,824",
+       "710",
+       "170,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "80",
+       "2,852",
+       "714",
+       "175,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "81",
+       "2,880",
+       "717",
+       "180,000 Dark Elixir",
+       "5 d",
+       "14"
+      ],
+      [
+       "82",
+       "2,904",
+       "721",
+       "185,000 Dark Elixir",
+       "5 d",
+       "14"
+      ],
+      [
+       "83",
+       "2,928",
+       "724",
+       "190,000 Dark Elixir",
+       "5 d",
+       "14"
+      ],
+      [
+       "84",
+       "2,952",
+       "728",
+       "195,000 Dark Elixir",
+       "5 d",
+       "14"
+      ],
+      [
+       "85",
+       "2,976",
+       "731",
+       "200,000 Dark Elixir",
+       "5 d",
+       "14"
+      ],
+      [
+       "86",
+       "3,000",
+       "734",
+       "215,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "87",
+       "3,024",
+       "738",
+       "225,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "88",
+       "3,048",
+       "741",
+       "235,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "89",
+       "3,072",
+       "745",
+       "245,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "90",
+       "3,096",
+       "748",
+       "255,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "91",
+       "3,120",
+       "751",
+       "280,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "92",
+       "3,144",
+       "755",
+       "290,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "93",
+       "3,168",
+       "758",
+       "300,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "94",
+       "3,192",
+       "762",
+       "310,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "95",
+       "3,216",
+       "765",
+       "320,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "96",
+       "3,240",
+       "768",
+       "340,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "97",
+       "3,264",
+       "771",
+       "350,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "98",
+       "3,288",
+       "774",
+       "360,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "99",
+       "3,312",
+       "777",
+       "370,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "100",
+       "3,336",
+       "780",
+       "380,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "101",
+       "3,360",
+       "783",
+       "400,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "102",
+       "3,384",
+       "786",
+       "410,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "103",
+       "3,408",
+       "789",
+       "420,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "104",
+       "3,432",
+       "792",
+       "430,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "105",
+       "3,456",
+       "795",
+       "440,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "106",
+       "3,480",
+       "798",
+       "445,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "107",
+       "3,504",
+       "801",
+       "450,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "108",
+       "3,528",
+       "804",
+       "455,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "109",
+       "3,552",
+       "807",
+       "460,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "110",
+       "3,576",
+       "810",
+       "465,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "111",
+       "3,600",
+       "813",
+       "500,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "112",
+       "3,624",
+       "816",
+       "505,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "113",
+       "3,648",
+       "819",
+       "510,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "114",
+       "3,672",
+       "822",
+       "515,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "115",
+       "3,696",
+       "825",
+       "520,000 Dark Elixir",
+       "8 d",
+       "19"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 580,
+       "dps": 136,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 8
+      },
+      {
+       "level": 2,
+       "hitpoints": 592,
+       "dps": 139,
+       "upgrade_cost": {
+        "amount": 5000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 7200,
+       "town_hall": 8
+      },
+      {
+       "level": 3,
+       "hitpoints": 604,
+       "dps": 143,
+       "upgrade_cost": {
+        "amount": 5500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 14400,
+       "town_hall": 8
+      },
+      {
+       "level": 4,
+       "hitpoints": 617,
+       "dps": 146,
+       "upgrade_cost": {
+        "amount": 6000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 28800,
+       "town_hall": 8
+      },
+      {
+       "level": 5,
+       "hitpoints": 630,
+       "dps": 150,
+       "upgrade_cost": {
+        "amount": 6500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 36000,
+       "town_hall": 8
+      },
+      {
+       "level": 6,
+       "hitpoints": 643,
+       "dps": 154,
+       "upgrade_cost": {
+        "amount": 7000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 43200,
+       "town_hall": 8
+      },
+      {
+       "level": 7,
+       "hitpoints": 657,
+       "dps": 157,
+       "upgrade_cost": {
+        "amount": 7500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 50400,
+       "town_hall": 8
+      },
+      {
+       "level": 8,
+       "hitpoints": 670,
+       "dps": 162,
+       "upgrade_cost": {
+        "amount": 8000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 57600,
+       "town_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 685,
+       "dps": 165,
+       "upgrade_cost": {
+        "amount": 8500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 64800,
+       "town_hall": 8
+      },
+      {
+       "level": 10,
+       "hitpoints": 699,
+       "dps": 169,
+       "upgrade_cost": {
+        "amount": 10000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 72000,
+       "town_hall": 8
+      },
+      {
+       "level": 11,
+       "hitpoints": 714,
+       "dps": 173,
+       "upgrade_cost": {
+        "amount": 10500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 79200,
+       "town_hall": 9
+      },
+      {
+       "level": 12,
+       "hitpoints": 729,
+       "dps": 178,
+       "upgrade_cost": {
+        "amount": 11000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 13,
+       "hitpoints": 744,
+       "dps": 183,
+       "upgrade_cost": {
+        "amount": 11500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 14,
+       "hitpoints": 759,
+       "dps": 187,
+       "upgrade_cost": {
+        "amount": 12000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 15,
+       "hitpoints": 775,
+       "dps": 192,
+       "upgrade_cost": {
+        "amount": 12500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 16,
+       "hitpoints": 792,
+       "dps": 196,
+       "upgrade_cost": {
+        "amount": 13000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 17,
+       "hitpoints": 808,
+       "dps": 201,
+       "upgrade_cost": {
+        "amount": 13500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 18,
+       "hitpoints": 826,
+       "dps": 207,
+       "upgrade_cost": {
+        "amount": 14000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 19,
+       "hitpoints": 842,
+       "dps": 212,
+       "upgrade_cost": {
+        "amount": 14500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 20,
+       "hitpoints": 861,
+       "dps": 217,
+       "upgrade_cost": {
+        "amount": 15000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 21,
+       "hitpoints": 878,
+       "dps": 223,
+       "upgrade_cost": {
+        "amount": 17000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 22,
+       "hitpoints": 897,
+       "dps": 228,
+       "upgrade_cost": {
+        "amount": 19000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 23,
+       "hitpoints": 916,
+       "dps": 234,
+       "upgrade_cost": {
+        "amount": 21000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 24,
+       "hitpoints": 935,
+       "dps": 240,
+       "upgrade_cost": {
+        "amount": 23000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 25,
+       "hitpoints": 954,
+       "dps": 246,
+       "upgrade_cost": {
+        "amount": 25000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 26,
+       "hitpoints": 974,
+       "dps": 252,
+       "upgrade_cost": {
+        "amount": 27000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 9
+      },
+      {
+       "level": 27,
+       "hitpoints": 995,
+       "dps": 258,
+       "upgrade_cost": {
+        "amount": 29000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 9
+      },
+      {
+       "level": 28,
+       "hitpoints": 1016,
+       "dps": 264,
+       "upgrade_cost": {
+        "amount": 31000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 9
+      },
+      {
+       "level": 29,
+       "hitpoints": 1038,
+       "dps": 271,
+       "upgrade_cost": {
+        "amount": 33000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 9
+      },
+      {
+       "level": 30,
+       "hitpoints": 1059,
+       "dps": 278,
+       "upgrade_cost": {
+        "amount": 35000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 9
+      },
+      {
+       "level": 31,
+       "hitpoints": 1082,
+       "dps": 285,
+       "upgrade_cost": {
+        "amount": 37000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 194400,
+       "town_hall": 10
+      },
+      {
+       "level": 32,
+       "hitpoints": 1104,
+       "dps": 292,
+       "upgrade_cost": {
+        "amount": 39000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 194400,
+       "town_hall": 10
+      },
+      {
+       "level": 33,
+       "hitpoints": 1127,
+       "dps": 299,
+       "upgrade_cost": {
+        "amount": 41000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 194400,
+       "town_hall": 10
+      },
+      {
+       "level": 34,
+       "hitpoints": 1151,
+       "dps": 307,
+       "upgrade_cost": {
+        "amount": 43000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 194400,
+       "town_hall": 10
+      },
+      {
+       "level": 35,
+       "hitpoints": 1175,
+       "dps": 315,
+       "upgrade_cost": {
+        "amount": 45000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 194400,
+       "town_hall": 10
+      },
+      {
+       "level": 36,
+       "hitpoints": 1200,
+       "dps": 322,
+       "upgrade_cost": {
+        "amount": 47000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "town_hall": 10
+      },
+      {
+       "level": 37,
+       "hitpoints": 1226,
+       "dps": 331,
+       "upgrade_cost": {
+        "amount": 49000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "town_hall": 10
+      },
+      {
+       "level": 38,
+       "hitpoints": 1251,
+       "dps": 338,
+       "upgrade_cost": {
+        "amount": 51000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "town_hall": 10
+      },
+      {
+       "level": 39,
+       "hitpoints": 1278,
+       "dps": 347,
+       "upgrade_cost": {
+        "amount": 53000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "town_hall": 10
+      },
+      {
+       "level": 40,
+       "hitpoints": 1304,
+       "dps": 356,
+       "upgrade_cost": {
+        "amount": 55000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "town_hall": 10
+      },
+      {
+       "level": 41,
+       "hitpoints": 1331,
+       "dps": 365,
+       "upgrade_cost": {
+        "amount": 58000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 42,
+       "hitpoints": 1359,
+       "dps": 374,
+       "upgrade_cost": {
+        "amount": 61000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 43,
+       "hitpoints": 1388,
+       "dps": 383,
+       "upgrade_cost": {
+        "amount": 64000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 44,
+       "hitpoints": 1417,
+       "dps": 393,
+       "upgrade_cost": {
+        "amount": 67000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 45,
+       "hitpoints": 1447,
+       "dps": 403,
+       "upgrade_cost": {
+        "amount": 70000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 46,
+       "hitpoints": 1478,
+       "dps": 413,
+       "upgrade_cost": {
+        "amount": 73000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 47,
+       "hitpoints": 1508,
+       "dps": 423,
+       "upgrade_cost": {
+        "amount": 76000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 48,
+       "hitpoints": 1540,
+       "dps": 434,
+       "upgrade_cost": {
+        "amount": 79000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 49,
+       "hitpoints": 1572,
+       "dps": 445,
+       "upgrade_cost": {
+        "amount": 82000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 50,
+       "hitpoints": 1606,
+       "dps": 456,
+       "upgrade_cost": {
+        "amount": 85000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 51,
+       "hitpoints": 1646,
+       "dps": 465,
+       "upgrade_cost": {
+        "amount": 86000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 52,
+       "hitpoints": 1688,
+       "dps": 474,
+       "upgrade_cost": {
+        "amount": 87000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 53,
+       "hitpoints": 1730,
+       "dps": 485,
+       "upgrade_cost": {
+        "amount": 88000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 54,
+       "hitpoints": 1774,
+       "dps": 495,
+       "upgrade_cost": {
+        "amount": 89000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 55,
+       "hitpoints": 1819,
+       "dps": 505,
+       "upgrade_cost": {
+        "amount": 90000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 56,
+       "hitpoints": 1865,
+       "dps": 515,
+       "upgrade_cost": {
+        "amount": 93000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 57,
+       "hitpoints": 1912,
+       "dps": 526,
+       "upgrade_cost": {
+        "amount": 96000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 58,
+       "hitpoints": 1960,
+       "dps": 537,
+       "upgrade_cost": {
+        "amount": 99000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 59,
+       "hitpoints": 2010,
+       "dps": 548,
+       "upgrade_cost": {
+        "amount": 102000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 60,
+       "hitpoints": 2060,
+       "dps": 559,
+       "upgrade_cost": {
+        "amount": 105000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 61,
+       "hitpoints": 2111,
+       "dps": 570,
+       "upgrade_cost": {
+        "amount": 107000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 12
+      },
+      {
+       "level": 62,
+       "hitpoints": 2164,
+       "dps": 581,
+       "upgrade_cost": {
+        "amount": 109000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 12
+      },
+      {
+       "level": 63,
+       "hitpoints": 2218,
+       "dps": 593,
+       "upgrade_cost": {
+        "amount": 111000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 12
+      },
+      {
+       "level": 64,
+       "hitpoints": 2274,
+       "dps": 605,
+       "upgrade_cost": {
+        "amount": 113000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 12
+      },
+      {
+       "level": 65,
+       "hitpoints": 2330,
+       "dps": 617,
+       "upgrade_cost": {
+        "amount": 115000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 12
+      },
+      {
+       "level": 66,
+       "hitpoints": 2384,
+       "dps": 628,
+       "upgrade_cost": {
+        "amount": 117000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 67,
+       "hitpoints": 2432,
+       "dps": 638,
+       "upgrade_cost": {
+        "amount": 119000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 68,
+       "hitpoints": 2476,
+       "dps": 648,
+       "upgrade_cost": {
+        "amount": 121000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 69,
+       "hitpoints": 2516,
+       "dps": 656,
+       "upgrade_cost": {
+        "amount": 123000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 70,
+       "hitpoints": 2552,
+       "dps": 664,
+       "upgrade_cost": {
+        "amount": 125000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 71,
+       "hitpoints": 2584,
+       "dps": 671,
+       "upgrade_cost": {
+        "amount": 130000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 72,
+       "hitpoints": 2616,
+       "dps": 677,
+       "upgrade_cost": {
+        "amount": 135000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 73,
+       "hitpoints": 2648,
+       "dps": 682,
+       "upgrade_cost": {
+        "amount": 140000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 74,
+       "hitpoints": 2680,
+       "dps": 687,
+       "upgrade_cost": {
+        "amount": 145000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 75,
+       "hitpoints": 2712,
+       "dps": 692,
+       "upgrade_cost": {
+        "amount": 150000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 76,
+       "hitpoints": 2740,
+       "dps": 697,
+       "upgrade_cost": {
+        "amount": 155000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 77,
+       "hitpoints": 2768,
+       "dps": 701,
+       "upgrade_cost": {
+        "amount": 160000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 78,
+       "hitpoints": 2796,
+       "dps": 706,
+       "upgrade_cost": {
+        "amount": 165000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 79,
+       "hitpoints": 2824,
+       "dps": 710,
+       "upgrade_cost": {
+        "amount": 170000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 80,
+       "hitpoints": 2852,
+       "dps": 714,
+       "upgrade_cost": {
+        "amount": 175000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 81,
+       "hitpoints": 2880,
+       "dps": 717,
+       "upgrade_cost": {
+        "amount": 180000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 14
+      },
+      {
+       "level": 82,
+       "hitpoints": 2904,
+       "dps": 721,
+       "upgrade_cost": {
+        "amount": 185000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 14
+      },
+      {
+       "level": 83,
+       "hitpoints": 2928,
+       "dps": 724,
+       "upgrade_cost": {
+        "amount": 190000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 14
+      },
+      {
+       "level": 84,
+       "hitpoints": 2952,
+       "dps": 728,
+       "upgrade_cost": {
+        "amount": 195000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 14
+      },
+      {
+       "level": 85,
+       "hitpoints": 2976,
+       "dps": 731,
+       "upgrade_cost": {
+        "amount": 200000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 14
+      },
+      {
+       "level": 86,
+       "hitpoints": 3000,
+       "dps": 734,
+       "upgrade_cost": {
+        "amount": 215000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 87,
+       "hitpoints": 3024,
+       "dps": 738,
+       "upgrade_cost": {
+        "amount": 225000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 88,
+       "hitpoints": 3048,
+       "dps": 741,
+       "upgrade_cost": {
+        "amount": 235000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 89,
+       "hitpoints": 3072,
+       "dps": 745,
+       "upgrade_cost": {
+        "amount": 245000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 90,
+       "hitpoints": 3096,
+       "dps": 748,
+       "upgrade_cost": {
+        "amount": 255000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 91,
+       "hitpoints": 3120,
+       "dps": 751,
+       "upgrade_cost": {
+        "amount": 280000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 92,
+       "hitpoints": 3144,
+       "dps": 755,
+       "upgrade_cost": {
+        "amount": 290000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 93,
+       "hitpoints": 3168,
+       "dps": 758,
+       "upgrade_cost": {
+        "amount": 300000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 94,
+       "hitpoints": 3192,
+       "dps": 762,
+       "upgrade_cost": {
+        "amount": 310000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 95,
+       "hitpoints": 3216,
+       "dps": 765,
+       "upgrade_cost": {
+        "amount": 320000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 96,
+       "hitpoints": 3240,
+       "dps": 768,
+       "upgrade_cost": {
+        "amount": 340000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 97,
+       "hitpoints": 3264,
+       "dps": 771,
+       "upgrade_cost": {
+        "amount": 350000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 98,
+       "hitpoints": 3288,
+       "dps": 774,
+       "upgrade_cost": {
+        "amount": 360000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 99,
+       "hitpoints": 3312,
+       "dps": 777,
+       "upgrade_cost": {
+        "amount": 370000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 100,
+       "hitpoints": 3336,
+       "dps": 780,
+       "upgrade_cost": {
+        "amount": 380000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 101,
+       "hitpoints": 3360,
+       "dps": 783,
+       "upgrade_cost": {
+        "amount": 400000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 102,
+       "hitpoints": 3384,
+       "dps": 786,
+       "upgrade_cost": {
+        "amount": 410000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 103,
+       "hitpoints": 3408,
+       "dps": 789,
+       "upgrade_cost": {
+        "amount": 420000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 104,
+       "hitpoints": 3432,
+       "dps": 792,
+       "upgrade_cost": {
+        "amount": 430000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 105,
+       "hitpoints": 3456,
+       "dps": 795,
+       "upgrade_cost": {
+        "amount": 440000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 106,
+       "hitpoints": 3480,
+       "dps": 798,
+       "upgrade_cost": {
+        "amount": 445000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 107,
+       "hitpoints": 3504,
+       "dps": 801,
+       "upgrade_cost": {
+        "amount": 450000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 108,
+       "hitpoints": 3528,
+       "dps": 804,
+       "upgrade_cost": {
+        "amount": 455000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 109,
+       "hitpoints": 3552,
+       "dps": 807,
+       "upgrade_cost": {
+        "amount": 460000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 110,
+       "hitpoints": 3576,
+       "dps": 810,
+       "upgrade_cost": {
+        "amount": 465000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 111,
+       "hitpoints": 3600,
+       "dps": 813,
+       "upgrade_cost": {
+        "amount": 500000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 112,
+       "hitpoints": 3624,
+       "dps": 816,
+       "upgrade_cost": {
+        "amount": 505000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 113,
+       "hitpoints": 3648,
+       "dps": 819,
+       "upgrade_cost": {
+        "amount": 510000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 114,
+       "hitpoints": 3672,
+       "dps": 822,
+       "upgrade_cost": {
+        "amount": 515000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 115,
+       "hitpoints": 3696,
+       "dps": 825,
+       "upgrade_cost": {
+        "amount": 520000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Grand Warden",
+   "slug": "grand-warden",
+   "url": "https://goblinsfarm.com/wiki/heroes/grand-warden.html",
+   "facts": {
+    "Levels": "90",
+    "Unlocked at": "Town Hall 11",
+    "Upgrade resource": "Elixir",
+    "Targets": "Ground and air",
+    "Equipment slots": "2",
+    "Role": "Support hero, ground or air",
+    "Upgraded with": "Dark elixir",
+    "While upgrading": "Unavailable for attack and defence"
+   },
+   "tables": [
+    {
+     "caption": "Grand Warden stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "850",
+       "43",
+       "—",
+       "—",
+       "11"
+      ],
+      [
+       "2",
+       "868",
+       "44",
+       "1,000,000 Elixir",
+       "2 h",
+       "11"
+      ],
+      [
+       "3",
+       "886",
+       "46",
+       "1,100,000 Elixir",
+       "4 h",
+       "11"
+      ],
+      [
+       "4",
+       "904",
+       "48",
+       "1,200,000 Elixir",
+       "8 h",
+       "11"
+      ],
+      [
+       "5",
+       "923",
+       "49",
+       "1,400,000 Elixir",
+       "10 h",
+       "11"
+      ],
+      [
+       "6",
+       "942",
+       "51",
+       "1,500,000 Elixir",
+       "12 h",
+       "11"
+      ],
+      [
+       "7",
+       "961",
+       "54",
+       "1,700,000 Elixir",
+       "14 h",
+       "11"
+      ],
+      [
+       "8",
+       "982",
+       "56",
+       "1,800,000 Elixir",
+       "16 h",
+       "11"
+      ],
+      [
+       "9",
+       "1,003",
+       "59",
+       "2,000,000 Elixir",
+       "18 h",
+       "11"
+      ],
+      [
+       "10",
+       "1,025",
+       "61",
+       "2,300,000 Elixir",
+       "20 h",
+       "11"
+      ],
+      [
+       "11",
+       "1,048",
+       "64",
+       "2,700,000 Elixir",
+       "1 d",
+       "11"
+      ],
+      [
+       "12",
+       "1,072",
+       "66",
+       "3,000,000 Elixir",
+       "1 d",
+       "11"
+      ],
+      [
+       "13",
+       "1,097",
+       "70",
+       "3,400,000 Elixir",
+       "1 d",
+       "11"
+      ],
+      [
+       "14",
+       "1,122",
+       "73",
+       "3,700,000 Elixir",
+       "1 d",
+       "11"
+      ],
+      [
+       "15",
+       "1,148",
+       "77",
+       "4,100,000 Elixir",
+       "1 d",
+       "11"
+      ],
+      [
+       "16",
+       "1,173",
+       "80",
+       "4,400,000 Elixir",
+       "1 d",
+       "11"
+      ],
+      [
+       "17",
+       "1,199",
+       "83",
+       "4,800,000 Elixir",
+       "1 d",
+       "11"
+      ],
+      [
+       "18",
+       "1,224",
+       "87",
+       "5,100,000 Elixir",
+       "1 d",
+       "11"
+      ],
+      [
+       "19",
+       "1,250",
+       "90",
+       "5,500,000 Elixir",
+       "1 d",
+       "11"
+      ],
+      [
+       "20",
+       "1,275",
+       "94",
+       "6,000,000 Elixir",
+       "1 d",
+       "11"
+      ],
+      [
+       "21",
+       "1,301",
+       "98",
+       "6,100,000 Elixir",
+       "1 d",
+       "12"
+      ],
+      [
+       "22",
+       "1,327",
+       "102",
+       "6,200,000 Elixir",
+       "1 d",
+       "12"
+      ],
+      [
+       "23",
+       "1,354",
+       "106",
+       "6,300,000 Elixir",
+       "1 d",
+       "12"
+      ],
+      [
+       "24",
+       "1,381",
+       "111",
+       "6,400,000 Elixir",
+       "1 d",
+       "12"
+      ],
+      [
+       "25",
+       "1,409",
+       "116",
+       "6,500,000 Elixir",
+       "1 d",
+       "12"
+      ],
+      [
+       "26",
+       "1,438",
+       "121",
+       "6,600,000 Elixir",
+       "1 d 12 h",
+       "12"
+      ],
+      [
+       "27",
+       "1,467",
+       "126",
+       "6,700,000 Elixir",
+       "1 d 12 h",
+       "12"
+      ],
+      [
+       "28",
+       "1,497",
+       "131",
+       "6,800,000 Elixir",
+       "1 d 12 h",
+       "12"
+      ],
+      [
+       "29",
+       "1,527",
+       "137",
+       "6,900,000 Elixir",
+       "1 d 12 h",
+       "12"
+      ],
+      [
+       "30",
+       "1,558",
+       "143",
+       "7,000,000 Elixir",
+       "1 d 12 h",
+       "12"
+      ],
+      [
+       "31",
+       "1,590",
+       "149",
+       "7,100,000 Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "32",
+       "1,622",
+       "155",
+       "7,200,000 Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "33",
+       "1,655",
+       "162",
+       "7,300,000 Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "34",
+       "1,688",
+       "168",
+       "7,400,000 Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "35",
+       "1,722",
+       "175",
+       "7,500,000 Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "36",
+       "1,757",
+       "183",
+       "7,600,000 Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "37",
+       "1,793",
+       "190",
+       "7,700,000 Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "38",
+       "1,829",
+       "198",
+       "7,800,000 Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "39",
+       "1,867",
+       "207",
+       "7,900,000 Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "40",
+       "1,904",
+       "215",
+       "8,000,000 Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "41",
+       "1,921",
+       "221",
+       "8,300,000 Elixir",
+       "3 d",
+       "13"
+      ],
+      [
+       "42",
+       "1,938",
+       "226",
+       "8,600,000 Elixir",
+       "3 d",
+       "13"
+      ],
+      [
+       "43",
+       "1,955",
+       "230",
+       "8,900,000 Elixir",
+       "3 d",
+       "13"
+      ],
+      [
+       "44",
+       "1,972",
+       "234",
+       "9,200,000 Elixir",
+       "3 d",
+       "13"
+      ],
+      [
+       "45",
+       "1,989",
+       "237",
+       "9,500,000 Elixir",
+       "3 d",
+       "13"
+      ],
+      [
+       "46",
+       "2,006",
+       "241",
+       "9,800,000 Elixir",
+       "3 d",
+       "13"
+      ],
+      [
+       "47",
+       "2,023",
+       "244",
+       "10,100,000 Elixir",
+       "3 d",
+       "13"
+      ],
+      [
+       "48",
+       "2,040",
+       "247",
+       "10,400,000 Elixir",
+       "3 d",
+       "13"
+      ],
+      [
+       "49",
+       "2,057",
+       "251",
+       "10,700,000 Elixir",
+       "3 d",
+       "13"
+      ],
+      [
+       "50",
+       "2,074",
+       "254",
+       "11,000,000 Elixir",
+       "3 d",
+       "13"
+      ],
+      [
+       "51",
+       "2,091",
+       "258",
+       "11,400,000 Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "52",
+       "2,108",
+       "261",
+       "11,800,000 Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "53",
+       "2,125",
+       "264",
+       "12,200,000 Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "54",
+       "2,142",
+       "268",
+       "12,600,000 Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "55",
+       "2,159",
+       "271",
+       "13,000,000 Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "56",
+       "2,176",
+       "274",
+       "13,400,000 Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "57",
+       "2,193",
+       "276",
+       "13,800,000 Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "58",
+       "2,210",
+       "279",
+       "14,200,000 Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "59",
+       "2,227",
+       "281",
+       "14,600,000 Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "60",
+       "2,244",
+       "284",
+       "15,000,000 Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "61",
+       "2,261",
+       "286",
+       "15,500,000 Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "62",
+       "2,278",
+       "289",
+       "16,000,000 Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "63",
+       "2,295",
+       "292",
+       "16,500,000 Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "64",
+       "2,312",
+       "294",
+       "17,000,000 Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "65",
+       "2,329",
+       "297",
+       "17,500,000 Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "66",
+       "2,346",
+       "299",
+       "18,000,000 Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "67",
+       "2,363",
+       "302",
+       "18,500,000 Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "68",
+       "2,380",
+       "304",
+       "19,000,000 Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "69",
+       "2,397",
+       "307",
+       "19,500,000 Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "70",
+       "2,414",
+       "309",
+       "20,000,000 Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "71",
+       "2,431",
+       "312",
+       "20,500,000 Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "72",
+       "2,448",
+       "315",
+       "21,000,000 Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "73",
+       "2,465",
+       "318",
+       "21,500,000 Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "74",
+       "2,482",
+       "321",
+       "22,000,000 Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "75",
+       "2,499",
+       "324",
+       "22,500,000 Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "76",
+       "2,516",
+       "327",
+       "23,000,000 Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "77",
+       "2,533",
+       "330",
+       "23,500,000 Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "78",
+       "2,550",
+       "333",
+       "24,000,000 Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "79",
+       "2,567",
+       "336",
+       "24,500,000 Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "80",
+       "2,584",
+       "339",
+       "25,500,000 Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "81",
+       "2,601",
+       "342",
+       "26,500,000 Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "82",
+       "2,618",
+       "345",
+       "27,500,000 Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "83",
+       "2,635",
+       "348",
+       "28,500,000 Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "84",
+       "2,652",
+       "351",
+       "29,000,000 Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "85",
+       "2,669",
+       "354",
+       "29,500,000 Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "86",
+       "2,686",
+       "357",
+       "31,000,000 Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "87",
+       "2,703",
+       "360",
+       "31,250,000 Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "88",
+       "2,720",
+       "363",
+       "31,500,000 Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "89",
+       "2,737",
+       "366",
+       "31,750,000 Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "90",
+       "2,754",
+       "369",
+       "32,000,000 Elixir",
+       "8 d",
+       "19"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 850,
+       "dps": 43,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 11
+      },
+      {
+       "level": 2,
+       "hitpoints": 868,
+       "dps": 44,
+       "upgrade_cost": {
+        "amount": 1000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 7200,
+       "town_hall": 11
+      },
+      {
+       "level": 3,
+       "hitpoints": 886,
+       "dps": 46,
+       "upgrade_cost": {
+        "amount": 1100000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 14400,
+       "town_hall": 11
+      },
+      {
+       "level": 4,
+       "hitpoints": 904,
+       "dps": 48,
+       "upgrade_cost": {
+        "amount": 1200000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 28800,
+       "town_hall": 11
+      },
+      {
+       "level": 5,
+       "hitpoints": 923,
+       "dps": 49,
+       "upgrade_cost": {
+        "amount": 1400000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 36000,
+       "town_hall": 11
+      },
+      {
+       "level": 6,
+       "hitpoints": 942,
+       "dps": 51,
+       "upgrade_cost": {
+        "amount": 1500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 43200,
+       "town_hall": 11
+      },
+      {
+       "level": 7,
+       "hitpoints": 961,
+       "dps": 54,
+       "upgrade_cost": {
+        "amount": 1700000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 50400,
+       "town_hall": 11
+      },
+      {
+       "level": 8,
+       "hitpoints": 982,
+       "dps": 56,
+       "upgrade_cost": {
+        "amount": 1800000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 57600,
+       "town_hall": 11
+      },
+      {
+       "level": 9,
+       "hitpoints": 1003,
+       "dps": 59,
+       "upgrade_cost": {
+        "amount": 2000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 64800,
+       "town_hall": 11
+      },
+      {
+       "level": 10,
+       "hitpoints": 1025,
+       "dps": 61,
+       "upgrade_cost": {
+        "amount": 2300000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 72000,
+       "town_hall": 11
+      },
+      {
+       "level": 11,
+       "hitpoints": 1048,
+       "dps": 64,
+       "upgrade_cost": {
+        "amount": 2700000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 11
+      },
+      {
+       "level": 12,
+       "hitpoints": 1072,
+       "dps": 66,
+       "upgrade_cost": {
+        "amount": 3000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 11
+      },
+      {
+       "level": 13,
+       "hitpoints": 1097,
+       "dps": 70,
+       "upgrade_cost": {
+        "amount": 3400000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 11
+      },
+      {
+       "level": 14,
+       "hitpoints": 1122,
+       "dps": 73,
+       "upgrade_cost": {
+        "amount": 3700000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 11
+      },
+      {
+       "level": 15,
+       "hitpoints": 1148,
+       "dps": 77,
+       "upgrade_cost": {
+        "amount": 4100000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 11
+      },
+      {
+       "level": 16,
+       "hitpoints": 1173,
+       "dps": 80,
+       "upgrade_cost": {
+        "amount": 4400000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 11
+      },
+      {
+       "level": 17,
+       "hitpoints": 1199,
+       "dps": 83,
+       "upgrade_cost": {
+        "amount": 4800000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 11
+      },
+      {
+       "level": 18,
+       "hitpoints": 1224,
+       "dps": 87,
+       "upgrade_cost": {
+        "amount": 5100000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 11
+      },
+      {
+       "level": 19,
+       "hitpoints": 1250,
+       "dps": 90,
+       "upgrade_cost": {
+        "amount": 5500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 11
+      },
+      {
+       "level": 20,
+       "hitpoints": 1275,
+       "dps": 94,
+       "upgrade_cost": {
+        "amount": 6000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 11
+      },
+      {
+       "level": 21,
+       "hitpoints": 1301,
+       "dps": 98,
+       "upgrade_cost": {
+        "amount": 6100000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 12
+      },
+      {
+       "level": 22,
+       "hitpoints": 1327,
+       "dps": 102,
+       "upgrade_cost": {
+        "amount": 6200000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 12
+      },
+      {
+       "level": 23,
+       "hitpoints": 1354,
+       "dps": 106,
+       "upgrade_cost": {
+        "amount": 6300000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 12
+      },
+      {
+       "level": 24,
+       "hitpoints": 1381,
+       "dps": 111,
+       "upgrade_cost": {
+        "amount": 6400000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 12
+      },
+      {
+       "level": 25,
+       "hitpoints": 1409,
+       "dps": 116,
+       "upgrade_cost": {
+        "amount": 6500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 12
+      },
+      {
+       "level": 26,
+       "hitpoints": 1438,
+       "dps": 121,
+       "upgrade_cost": {
+        "amount": 6600000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 12
+      },
+      {
+       "level": 27,
+       "hitpoints": 1467,
+       "dps": 126,
+       "upgrade_cost": {
+        "amount": 6700000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 12
+      },
+      {
+       "level": 28,
+       "hitpoints": 1497,
+       "dps": 131,
+       "upgrade_cost": {
+        "amount": 6800000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 12
+      },
+      {
+       "level": 29,
+       "hitpoints": 1527,
+       "dps": 137,
+       "upgrade_cost": {
+        "amount": 6900000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 12
+      },
+      {
+       "level": 30,
+       "hitpoints": 1558,
+       "dps": 143,
+       "upgrade_cost": {
+        "amount": 7000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 12
+      },
+      {
+       "level": 31,
+       "hitpoints": 1590,
+       "dps": 149,
+       "upgrade_cost": {
+        "amount": 7100000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 32,
+       "hitpoints": 1622,
+       "dps": 155,
+       "upgrade_cost": {
+        "amount": 7200000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 33,
+       "hitpoints": 1655,
+       "dps": 162,
+       "upgrade_cost": {
+        "amount": 7300000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 34,
+       "hitpoints": 1688,
+       "dps": 168,
+       "upgrade_cost": {
+        "amount": 7400000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 35,
+       "hitpoints": 1722,
+       "dps": 175,
+       "upgrade_cost": {
+        "amount": 7500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 36,
+       "hitpoints": 1757,
+       "dps": 183,
+       "upgrade_cost": {
+        "amount": 7600000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 37,
+       "hitpoints": 1793,
+       "dps": 190,
+       "upgrade_cost": {
+        "amount": 7700000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 38,
+       "hitpoints": 1829,
+       "dps": 198,
+       "upgrade_cost": {
+        "amount": 7800000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 39,
+       "hitpoints": 1867,
+       "dps": 207,
+       "upgrade_cost": {
+        "amount": 7900000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 40,
+       "hitpoints": 1904,
+       "dps": 215,
+       "upgrade_cost": {
+        "amount": 8000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 41,
+       "hitpoints": 1921,
+       "dps": 221,
+       "upgrade_cost": {
+        "amount": 8300000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 13
+      },
+      {
+       "level": 42,
+       "hitpoints": 1938,
+       "dps": 226,
+       "upgrade_cost": {
+        "amount": 8600000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 13
+      },
+      {
+       "level": 43,
+       "hitpoints": 1955,
+       "dps": 230,
+       "upgrade_cost": {
+        "amount": 8900000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 13
+      },
+      {
+       "level": 44,
+       "hitpoints": 1972,
+       "dps": 234,
+       "upgrade_cost": {
+        "amount": 9200000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 13
+      },
+      {
+       "level": 45,
+       "hitpoints": 1989,
+       "dps": 237,
+       "upgrade_cost": {
+        "amount": 9500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 13
+      },
+      {
+       "level": 46,
+       "hitpoints": 2006,
+       "dps": 241,
+       "upgrade_cost": {
+        "amount": 9800000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 13
+      },
+      {
+       "level": 47,
+       "hitpoints": 2023,
+       "dps": 244,
+       "upgrade_cost": {
+        "amount": 10100000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 13
+      },
+      {
+       "level": 48,
+       "hitpoints": 2040,
+       "dps": 247,
+       "upgrade_cost": {
+        "amount": 10400000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 13
+      },
+      {
+       "level": 49,
+       "hitpoints": 2057,
+       "dps": 251,
+       "upgrade_cost": {
+        "amount": 10700000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 13
+      },
+      {
+       "level": 50,
+       "hitpoints": 2074,
+       "dps": 254,
+       "upgrade_cost": {
+        "amount": 11000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 13
+      },
+      {
+       "level": 51,
+       "hitpoints": 2091,
+       "dps": 258,
+       "upgrade_cost": {
+        "amount": 11400000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 52,
+       "hitpoints": 2108,
+       "dps": 261,
+       "upgrade_cost": {
+        "amount": 11800000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 53,
+       "hitpoints": 2125,
+       "dps": 264,
+       "upgrade_cost": {
+        "amount": 12200000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 54,
+       "hitpoints": 2142,
+       "dps": 268,
+       "upgrade_cost": {
+        "amount": 12600000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 55,
+       "hitpoints": 2159,
+       "dps": 271,
+       "upgrade_cost": {
+        "amount": 13000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 56,
+       "hitpoints": 2176,
+       "dps": 274,
+       "upgrade_cost": {
+        "amount": 13400000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 57,
+       "hitpoints": 2193,
+       "dps": 276,
+       "upgrade_cost": {
+        "amount": 13800000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 58,
+       "hitpoints": 2210,
+       "dps": 279,
+       "upgrade_cost": {
+        "amount": 14200000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 59,
+       "hitpoints": 2227,
+       "dps": 281,
+       "upgrade_cost": {
+        "amount": 14600000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 60,
+       "hitpoints": 2244,
+       "dps": 284,
+       "upgrade_cost": {
+        "amount": 15000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 61,
+       "hitpoints": 2261,
+       "dps": 286,
+       "upgrade_cost": {
+        "amount": 15500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 62,
+       "hitpoints": 2278,
+       "dps": 289,
+       "upgrade_cost": {
+        "amount": 16000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 63,
+       "hitpoints": 2295,
+       "dps": 292,
+       "upgrade_cost": {
+        "amount": 16500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 64,
+       "hitpoints": 2312,
+       "dps": 294,
+       "upgrade_cost": {
+        "amount": 17000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 65,
+       "hitpoints": 2329,
+       "dps": 297,
+       "upgrade_cost": {
+        "amount": 17500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 66,
+       "hitpoints": 2346,
+       "dps": 299,
+       "upgrade_cost": {
+        "amount": 18000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 67,
+       "hitpoints": 2363,
+       "dps": 302,
+       "upgrade_cost": {
+        "amount": 18500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 68,
+       "hitpoints": 2380,
+       "dps": 304,
+       "upgrade_cost": {
+        "amount": 19000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 69,
+       "hitpoints": 2397,
+       "dps": 307,
+       "upgrade_cost": {
+        "amount": 19500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 70,
+       "hitpoints": 2414,
+       "dps": 309,
+       "upgrade_cost": {
+        "amount": 20000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 71,
+       "hitpoints": 2431,
+       "dps": 312,
+       "upgrade_cost": {
+        "amount": 20500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 72,
+       "hitpoints": 2448,
+       "dps": 315,
+       "upgrade_cost": {
+        "amount": 21000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 73,
+       "hitpoints": 2465,
+       "dps": 318,
+       "upgrade_cost": {
+        "amount": 21500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 74,
+       "hitpoints": 2482,
+       "dps": 321,
+       "upgrade_cost": {
+        "amount": 22000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 75,
+       "hitpoints": 2499,
+       "dps": 324,
+       "upgrade_cost": {
+        "amount": 22500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 76,
+       "hitpoints": 2516,
+       "dps": 327,
+       "upgrade_cost": {
+        "amount": 23000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 77,
+       "hitpoints": 2533,
+       "dps": 330,
+       "upgrade_cost": {
+        "amount": 23500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 78,
+       "hitpoints": 2550,
+       "dps": 333,
+       "upgrade_cost": {
+        "amount": 24000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 79,
+       "hitpoints": 2567,
+       "dps": 336,
+       "upgrade_cost": {
+        "amount": 24500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 80,
+       "hitpoints": 2584,
+       "dps": 339,
+       "upgrade_cost": {
+        "amount": 25500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 81,
+       "hitpoints": 2601,
+       "dps": 342,
+       "upgrade_cost": {
+        "amount": 26500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 82,
+       "hitpoints": 2618,
+       "dps": 345,
+       "upgrade_cost": {
+        "amount": 27500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 83,
+       "hitpoints": 2635,
+       "dps": 348,
+       "upgrade_cost": {
+        "amount": 28500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 84,
+       "hitpoints": 2652,
+       "dps": 351,
+       "upgrade_cost": {
+        "amount": 29000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 85,
+       "hitpoints": 2669,
+       "dps": 354,
+       "upgrade_cost": {
+        "amount": 29500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 86,
+       "hitpoints": 2686,
+       "dps": 357,
+       "upgrade_cost": {
+        "amount": 31000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 87,
+       "hitpoints": 2703,
+       "dps": 360,
+       "upgrade_cost": {
+        "amount": 31250000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 88,
+       "hitpoints": 2720,
+       "dps": 363,
+       "upgrade_cost": {
+        "amount": 31500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 89,
+       "hitpoints": 2737,
+       "dps": 366,
+       "upgrade_cost": {
+        "amount": 31750000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 90,
+       "hitpoints": 2754,
+       "dps": 369,
+       "upgrade_cost": {
+        "amount": 32000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Royal Champion",
+   "slug": "royal-champion",
+   "url": "https://goblinsfarm.com/wiki/heroes/royal-champion.html",
+   "facts": {
+    "Levels": "60",
+    "Unlocked at": "Town Hall 13",
+    "Upgrade resource": "Dark Elixir",
+    "Targets": "Ground and air",
+    "Equipment slots": "2",
+    "Role": "Ranged hero, targets defences",
+    "Upgraded with": "Dark elixir",
+    "While upgrading": "Unavailable for attack and defence"
+   },
+   "tables": [
+    {
+     "caption": "Royal Champion stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "2,508",
+       "340",
+       "—",
+       "—",
+       "13"
+      ],
+      [
+       "2",
+       "2,550",
+       "350",
+       "10,000 Dark Elixir",
+       "4 h",
+       "13"
+      ],
+      [
+       "3",
+       "2,593",
+       "360",
+       "15,000 Dark Elixir",
+       "10 h",
+       "13"
+      ],
+      [
+       "4",
+       "2,635",
+       "370",
+       "20,000 Dark Elixir",
+       "12 h",
+       "13"
+      ],
+      [
+       "5",
+       "2,678",
+       "375",
+       "25,000 Dark Elixir",
+       "20 h",
+       "13"
+      ],
+      [
+       "6",
+       "2,720",
+       "380",
+       "30,000 Dark Elixir",
+       "1 d",
+       "13"
+      ],
+      [
+       "7",
+       "2,763",
+       "385",
+       "35,000 Dark Elixir",
+       "1 d",
+       "13"
+      ],
+      [
+       "8",
+       "2,805",
+       "390",
+       "40,000 Dark Elixir",
+       "1 d",
+       "13"
+      ],
+      [
+       "9",
+       "2,848",
+       "396",
+       "45,000 Dark Elixir",
+       "1 d",
+       "13"
+      ],
+      [
+       "10",
+       "2,890",
+       "402",
+       "50,000 Dark Elixir",
+       "1 d",
+       "13"
+      ],
+      [
+       "11",
+       "2,933",
+       "408",
+       "53,000 Dark Elixir",
+       "1 d",
+       "13"
+      ],
+      [
+       "12",
+       "2,975",
+       "414",
+       "56,000 Dark Elixir",
+       "1 d",
+       "13"
+      ],
+      [
+       "13",
+       "3,018",
+       "420",
+       "59,000 Dark Elixir",
+       "1 d",
+       "13"
+      ],
+      [
+       "14",
+       "3,060",
+       "426",
+       "62,000 Dark Elixir",
+       "1 d",
+       "13"
+      ],
+      [
+       "15",
+       "3,103",
+       "432",
+       "65,000 Dark Elixir",
+       "1 d",
+       "13"
+      ],
+      [
+       "16",
+       "3,145",
+       "438",
+       "70,000 Dark Elixir",
+       "1 d 12 h",
+       "13"
+      ],
+      [
+       "17",
+       "3,188",
+       "444",
+       "75,000 Dark Elixir",
+       "1 d 12 h",
+       "13"
+      ],
+      [
+       "18",
+       "3,230",
+       "448",
+       "80,000 Dark Elixir",
+       "1 d 12 h",
+       "13"
+      ],
+      [
+       "19",
+       "3,273",
+       "452",
+       "85,000 Dark Elixir",
+       "1 d 12 h",
+       "13"
+      ],
+      [
+       "20",
+       "3,315",
+       "456",
+       "90,000 Dark Elixir",
+       "1 d 12 h",
+       "13"
+      ],
+      [
+       "21",
+       "3,349",
+       "460",
+       "95,000 Dark Elixir",
+       "2 d",
+       "13"
+      ],
+      [
+       "22",
+       "3,383",
+       "465",
+       "100,000 Dark Elixir",
+       "2 d",
+       "13"
+      ],
+      [
+       "23",
+       "3,417",
+       "470",
+       "105,000 Dark Elixir",
+       "2 d",
+       "13"
+      ],
+      [
+       "24",
+       "3,451",
+       "474",
+       "110,000 Dark Elixir",
+       "2 d",
+       "13"
+      ],
+      [
+       "25",
+       "3,485",
+       "477",
+       "115,000 Dark Elixir",
+       "2 d",
+       "13"
+      ],
+      [
+       "26",
+       "3,519",
+       "480",
+       "120,000 Dark Elixir",
+       "3 d",
+       "14"
+      ],
+      [
+       "27",
+       "3,553",
+       "483",
+       "125,000 Dark Elixir",
+       "3 d",
+       "14"
+      ],
+      [
+       "28",
+       "3,587",
+       "486",
+       "130,000 Dark Elixir",
+       "3 d",
+       "14"
+      ],
+      [
+       "29",
+       "3,621",
+       "489",
+       "135,000 Dark Elixir",
+       "3 d",
+       "14"
+      ],
+      [
+       "30",
+       "3,655",
+       "492",
+       "140,000 Dark Elixir",
+       "3 d",
+       "14"
+      ],
+      [
+       "31",
+       "3,681",
+       "495",
+       "145,000 Dark Elixir",
+       "4 d",
+       "15"
+      ],
+      [
+       "32",
+       "3,706",
+       "498",
+       "150,000 Dark Elixir",
+       "4 d",
+       "15"
+      ],
+      [
+       "33",
+       "3,732",
+       "502",
+       "155,000 Dark Elixir",
+       "4 d",
+       "15"
+      ],
+      [
+       "34",
+       "3,757",
+       "506",
+       "160,000 Dark Elixir",
+       "4 d",
+       "15"
+      ],
+      [
+       "35",
+       "3,783",
+       "510",
+       "165,000 Dark Elixir",
+       "4 d",
+       "15"
+      ],
+      [
+       "36",
+       "3,808",
+       "514",
+       "170,000 Dark Elixir",
+       "5 d",
+       "15"
+      ],
+      [
+       "37",
+       "3,834",
+       "518",
+       "175,000 Dark Elixir",
+       "5 d",
+       "15"
+      ],
+      [
+       "38",
+       "3,859",
+       "522",
+       "180,000 Dark Elixir",
+       "5 d",
+       "15"
+      ],
+      [
+       "39",
+       "3,885",
+       "526",
+       "200,000 Dark Elixir",
+       "5 d",
+       "15"
+      ],
+      [
+       "40",
+       "3,910",
+       "530",
+       "220,000 Dark Elixir",
+       "5 d",
+       "15"
+      ],
+      [
+       "41",
+       "3,936",
+       "533",
+       "240,000 Dark Elixir",
+       "5 d",
+       "16"
+      ],
+      [
+       "42",
+       "3,961",
+       "536",
+       "260,000 Dark Elixir",
+       "6 d",
+       "16"
+      ],
+      [
+       "43",
+       "3,987",
+       "539",
+       "280,000 Dark Elixir",
+       "6 d 12 h",
+       "16"
+      ],
+      [
+       "44",
+       "4,012",
+       "542",
+       "300,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "45",
+       "4,038",
+       "545",
+       "320,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "46",
+       "4,064",
+       "548",
+       "340,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "47",
+       "4,090",
+       "551",
+       "350,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "48",
+       "4,116",
+       "554",
+       "360,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "49",
+       "4,142",
+       "557",
+       "370,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "50",
+       "4,168",
+       "560",
+       "380,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "51",
+       "4,194",
+       "563",
+       "400,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "52",
+       "4,220",
+       "566",
+       "410,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "53",
+       "4,246",
+       "569",
+       "420,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "54",
+       "4,272",
+       "572",
+       "430,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "55",
+       "4,298",
+       "575",
+       "450,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "56",
+       "4,324",
+       "578",
+       "500,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "57",
+       "4,350",
+       "581",
+       "505,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "58",
+       "4,376",
+       "584",
+       "510,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "59",
+       "4,402",
+       "587",
+       "515,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "60",
+       "4,428",
+       "590",
+       "520,000 Dark Elixir",
+       "8 d",
+       "19"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 2508,
+       "dps": 340,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 13
+      },
+      {
+       "level": 2,
+       "hitpoints": 2550,
+       "dps": 350,
+       "upgrade_cost": {
+        "amount": 10000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 14400,
+       "town_hall": 13
+      },
+      {
+       "level": 3,
+       "hitpoints": 2593,
+       "dps": 360,
+       "upgrade_cost": {
+        "amount": 15000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 36000,
+       "town_hall": 13
+      },
+      {
+       "level": 4,
+       "hitpoints": 2635,
+       "dps": 370,
+       "upgrade_cost": {
+        "amount": 20000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 43200,
+       "town_hall": 13
+      },
+      {
+       "level": 5,
+       "hitpoints": 2678,
+       "dps": 375,
+       "upgrade_cost": {
+        "amount": 25000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 72000,
+       "town_hall": 13
+      },
+      {
+       "level": 6,
+       "hitpoints": 2720,
+       "dps": 380,
+       "upgrade_cost": {
+        "amount": 30000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 13
+      },
+      {
+       "level": 7,
+       "hitpoints": 2763,
+       "dps": 385,
+       "upgrade_cost": {
+        "amount": 35000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 13
+      },
+      {
+       "level": 8,
+       "hitpoints": 2805,
+       "dps": 390,
+       "upgrade_cost": {
+        "amount": 40000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 13
+      },
+      {
+       "level": 9,
+       "hitpoints": 2848,
+       "dps": 396,
+       "upgrade_cost": {
+        "amount": 45000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 13
+      },
+      {
+       "level": 10,
+       "hitpoints": 2890,
+       "dps": 402,
+       "upgrade_cost": {
+        "amount": 50000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 13
+      },
+      {
+       "level": 11,
+       "hitpoints": 2933,
+       "dps": 408,
+       "upgrade_cost": {
+        "amount": 53000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 13
+      },
+      {
+       "level": 12,
+       "hitpoints": 2975,
+       "dps": 414,
+       "upgrade_cost": {
+        "amount": 56000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 13
+      },
+      {
+       "level": 13,
+       "hitpoints": 3018,
+       "dps": 420,
+       "upgrade_cost": {
+        "amount": 59000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 13
+      },
+      {
+       "level": 14,
+       "hitpoints": 3060,
+       "dps": 426,
+       "upgrade_cost": {
+        "amount": 62000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 13
+      },
+      {
+       "level": 15,
+       "hitpoints": 3103,
+       "dps": 432,
+       "upgrade_cost": {
+        "amount": 65000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 13
+      },
+      {
+       "level": 16,
+       "hitpoints": 3145,
+       "dps": 438,
+       "upgrade_cost": {
+        "amount": 70000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 13
+      },
+      {
+       "level": 17,
+       "hitpoints": 3188,
+       "dps": 444,
+       "upgrade_cost": {
+        "amount": 75000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 13
+      },
+      {
+       "level": 18,
+       "hitpoints": 3230,
+       "dps": 448,
+       "upgrade_cost": {
+        "amount": 80000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 13
+      },
+      {
+       "level": 19,
+       "hitpoints": 3273,
+       "dps": 452,
+       "upgrade_cost": {
+        "amount": 85000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 13
+      },
+      {
+       "level": 20,
+       "hitpoints": 3315,
+       "dps": 456,
+       "upgrade_cost": {
+        "amount": 90000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 13
+      },
+      {
+       "level": 21,
+       "hitpoints": 3349,
+       "dps": 460,
+       "upgrade_cost": {
+        "amount": 95000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 13
+      },
+      {
+       "level": 22,
+       "hitpoints": 3383,
+       "dps": 465,
+       "upgrade_cost": {
+        "amount": 100000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 13
+      },
+      {
+       "level": 23,
+       "hitpoints": 3417,
+       "dps": 470,
+       "upgrade_cost": {
+        "amount": 105000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 13
+      },
+      {
+       "level": 24,
+       "hitpoints": 3451,
+       "dps": 474,
+       "upgrade_cost": {
+        "amount": 110000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 13
+      },
+      {
+       "level": 25,
+       "hitpoints": 3485,
+       "dps": 477,
+       "upgrade_cost": {
+        "amount": 115000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 13
+      },
+      {
+       "level": 26,
+       "hitpoints": 3519,
+       "dps": 480,
+       "upgrade_cost": {
+        "amount": 120000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 14
+      },
+      {
+       "level": 27,
+       "hitpoints": 3553,
+       "dps": 483,
+       "upgrade_cost": {
+        "amount": 125000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 14
+      },
+      {
+       "level": 28,
+       "hitpoints": 3587,
+       "dps": 486,
+       "upgrade_cost": {
+        "amount": 130000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 14
+      },
+      {
+       "level": 29,
+       "hitpoints": 3621,
+       "dps": 489,
+       "upgrade_cost": {
+        "amount": 135000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 14
+      },
+      {
+       "level": 30,
+       "hitpoints": 3655,
+       "dps": 492,
+       "upgrade_cost": {
+        "amount": 140000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 14
+      },
+      {
+       "level": 31,
+       "hitpoints": 3681,
+       "dps": 495,
+       "upgrade_cost": {
+        "amount": 145000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 15
+      },
+      {
+       "level": 32,
+       "hitpoints": 3706,
+       "dps": 498,
+       "upgrade_cost": {
+        "amount": 150000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 15
+      },
+      {
+       "level": 33,
+       "hitpoints": 3732,
+       "dps": 502,
+       "upgrade_cost": {
+        "amount": 155000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 15
+      },
+      {
+       "level": 34,
+       "hitpoints": 3757,
+       "dps": 506,
+       "upgrade_cost": {
+        "amount": 160000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 15
+      },
+      {
+       "level": 35,
+       "hitpoints": 3783,
+       "dps": 510,
+       "upgrade_cost": {
+        "amount": 165000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 15
+      },
+      {
+       "level": 36,
+       "hitpoints": 3808,
+       "dps": 514,
+       "upgrade_cost": {
+        "amount": 170000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 15
+      },
+      {
+       "level": 37,
+       "hitpoints": 3834,
+       "dps": 518,
+       "upgrade_cost": {
+        "amount": 175000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 15
+      },
+      {
+       "level": 38,
+       "hitpoints": 3859,
+       "dps": 522,
+       "upgrade_cost": {
+        "amount": 180000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 15
+      },
+      {
+       "level": 39,
+       "hitpoints": 3885,
+       "dps": 526,
+       "upgrade_cost": {
+        "amount": 200000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 15
+      },
+      {
+       "level": 40,
+       "hitpoints": 3910,
+       "dps": 530,
+       "upgrade_cost": {
+        "amount": 220000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 15
+      },
+      {
+       "level": 41,
+       "hitpoints": 3936,
+       "dps": 533,
+       "upgrade_cost": {
+        "amount": 240000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 16
+      },
+      {
+       "level": 42,
+       "hitpoints": 3961,
+       "dps": 536,
+       "upgrade_cost": {
+        "amount": 260000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 16
+      },
+      {
+       "level": 43,
+       "hitpoints": 3987,
+       "dps": 539,
+       "upgrade_cost": {
+        "amount": 280000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "town_hall": 16
+      },
+      {
+       "level": 44,
+       "hitpoints": 4012,
+       "dps": 542,
+       "upgrade_cost": {
+        "amount": 300000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 45,
+       "hitpoints": 4038,
+       "dps": 545,
+       "upgrade_cost": {
+        "amount": 320000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 46,
+       "hitpoints": 4064,
+       "dps": 548,
+       "upgrade_cost": {
+        "amount": 340000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 47,
+       "hitpoints": 4090,
+       "dps": 551,
+       "upgrade_cost": {
+        "amount": 350000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 48,
+       "hitpoints": 4116,
+       "dps": 554,
+       "upgrade_cost": {
+        "amount": 360000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 49,
+       "hitpoints": 4142,
+       "dps": 557,
+       "upgrade_cost": {
+        "amount": 370000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 50,
+       "hitpoints": 4168,
+       "dps": 560,
+       "upgrade_cost": {
+        "amount": 380000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 51,
+       "hitpoints": 4194,
+       "dps": 563,
+       "upgrade_cost": {
+        "amount": 400000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 52,
+       "hitpoints": 4220,
+       "dps": 566,
+       "upgrade_cost": {
+        "amount": 410000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 53,
+       "hitpoints": 4246,
+       "dps": 569,
+       "upgrade_cost": {
+        "amount": 420000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 54,
+       "hitpoints": 4272,
+       "dps": 572,
+       "upgrade_cost": {
+        "amount": 430000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 55,
+       "hitpoints": 4298,
+       "dps": 575,
+       "upgrade_cost": {
+        "amount": 450000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 56,
+       "hitpoints": 4324,
+       "dps": 578,
+       "upgrade_cost": {
+        "amount": 500000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 57,
+       "hitpoints": 4350,
+       "dps": 581,
+       "upgrade_cost": {
+        "amount": 505000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 58,
+       "hitpoints": 4376,
+       "dps": 584,
+       "upgrade_cost": {
+        "amount": 510000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 59,
+       "hitpoints": 4402,
+       "dps": 587,
+       "upgrade_cost": {
+        "amount": 515000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 60,
+       "hitpoints": 4428,
+       "dps": 590,
+       "upgrade_cost": {
+        "amount": 520000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Minion Prince",
+   "slug": "minion-prince",
+   "url": "https://goblinsfarm.com/wiki/heroes/minion-prince.html",
+   "facts": {
+    "Levels": "100",
+    "Unlocked at": "Town Hall 9",
+    "Upgrade resource": "Dark Elixir",
+    "Targets": "Ground and air",
+    "Equipment slots": "2",
+    "Role": "Air hero",
+    "Upgraded with": "Dark elixir",
+    "While upgrading": "Unavailable for attack and defence"
+   },
+   "tables": [
+    {
+     "caption": "Minion Prince stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "200",
+       "173",
+       "—",
+       "—",
+       "9"
+      ],
+      [
+       "2",
+       "242",
+       "177",
+       "5,000 Dark Elixir",
+       "2 h",
+       "9"
+      ],
+      [
+       "3",
+       "284",
+       "181",
+       "5,500 Dark Elixir",
+       "4 h",
+       "9"
+      ],
+      [
+       "4",
+       "326",
+       "187",
+       "6,000 Dark Elixir",
+       "8 h",
+       "9"
+      ],
+      [
+       "5",
+       "368",
+       "191",
+       "6,500 Dark Elixir",
+       "10 h",
+       "9"
+      ],
+      [
+       "6",
+       "410",
+       "196",
+       "7,000 Dark Elixir",
+       "12 h",
+       "9"
+      ],
+      [
+       "7",
+       "452",
+       "201",
+       "7,500 Dark Elixir",
+       "14 h",
+       "9"
+      ],
+      [
+       "8",
+       "494",
+       "206",
+       "8,000 Dark Elixir",
+       "16 h",
+       "9"
+      ],
+      [
+       "9",
+       "536",
+       "211",
+       "8,500 Dark Elixir",
+       "18 h",
+       "9"
+      ],
+      [
+       "10",
+       "578",
+       "216",
+       "10,000 Dark Elixir",
+       "20 h",
+       "9"
+      ],
+      [
+       "11",
+       "620",
+       "222",
+       "10,500 Dark Elixir",
+       "22 h",
+       "10"
+      ],
+      [
+       "12",
+       "662",
+       "227",
+       "11,000 Dark Elixir",
+       "1 d",
+       "10"
+      ],
+      [
+       "13",
+       "704",
+       "233",
+       "11,500 Dark Elixir",
+       "1 d",
+       "10"
+      ],
+      [
+       "14",
+       "746",
+       "238",
+       "12,000 Dark Elixir",
+       "1 d",
+       "10"
+      ],
+      [
+       "15",
+       "788",
+       "244",
+       "12,500 Dark Elixir",
+       "1 d",
+       "10"
+      ],
+      [
+       "16",
+       "830",
+       "251",
+       "13,000 Dark Elixir",
+       "1 d",
+       "10"
+      ],
+      [
+       "17",
+       "872",
+       "257",
+       "13,500 Dark Elixir",
+       "1 d",
+       "10"
+      ],
+      [
+       "18",
+       "914",
+       "263",
+       "14,000 Dark Elixir",
+       "1 d",
+       "10"
+      ],
+      [
+       "19",
+       "956",
+       "270",
+       "14,500 Dark Elixir",
+       "1 d",
+       "10"
+      ],
+      [
+       "20",
+       "998",
+       "277",
+       "15,000 Dark Elixir",
+       "1 d",
+       "10"
+      ],
+      [
+       "21",
+       "1,040",
+       "284",
+       "17,000 Dark Elixir",
+       "1 d",
+       "11"
+      ],
+      [
+       "22",
+       "1,082",
+       "290",
+       "19,000 Dark Elixir",
+       "1 d",
+       "11"
+      ],
+      [
+       "23",
+       "1,124",
+       "298",
+       "21,000 Dark Elixir",
+       "1 d",
+       "11"
+      ],
+      [
+       "24",
+       "1,166",
+       "305",
+       "23,000 Dark Elixir",
+       "1 d",
+       "11"
+      ],
+      [
+       "25",
+       "1,208",
+       "313",
+       "25,000 Dark Elixir",
+       "1 d",
+       "11"
+      ],
+      [
+       "26",
+       "1,250",
+       "321",
+       "27,000 Dark Elixir",
+       "1 d 12 h",
+       "11"
+      ],
+      [
+       "27",
+       "1,292",
+       "329",
+       "29,000 Dark Elixir",
+       "1 d 12 h",
+       "11"
+      ],
+      [
+       "28",
+       "1,334",
+       "337",
+       "31,000 Dark Elixir",
+       "1 d 12 h",
+       "11"
+      ],
+      [
+       "29",
+       "1,376",
+       "345",
+       "33,000 Dark Elixir",
+       "1 d 12 h",
+       "11"
+      ],
+      [
+       "30",
+       "1,418",
+       "354",
+       "35,000 Dark Elixir",
+       "1 d 12 h",
+       "11"
+      ],
+      [
+       "31",
+       "1,460",
+       "363",
+       "36,000 Dark Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "32",
+       "1,502",
+       "372",
+       "37,000 Dark Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "33",
+       "1,544",
+       "381",
+       "38,000 Dark Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "34",
+       "1,586",
+       "391",
+       "39,000 Dark Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "35",
+       "1,628",
+       "401",
+       "40,000 Dark Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "36",
+       "1,670",
+       "411",
+       "41,000 Dark Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "37",
+       "1,712",
+       "419",
+       "42,000 Dark Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "38",
+       "1,754",
+       "427",
+       "43,000 Dark Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "39",
+       "1,796",
+       "437",
+       "44,000 Dark Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "40",
+       "1,838",
+       "446",
+       "45,000 Dark Elixir",
+       "2 d",
+       "12"
+      ],
+      [
+       "41",
+       "1,880",
+       "455",
+       "50,000 Dark Elixir",
+       "2 d 6 h",
+       "13"
+      ],
+      [
+       "42",
+       "1,922",
+       "464",
+       "55,000 Dark Elixir",
+       "2 d 6 h",
+       "13"
+      ],
+      [
+       "43",
+       "1,964",
+       "474",
+       "60,000 Dark Elixir",
+       "2 d 6 h",
+       "13"
+      ],
+      [
+       "44",
+       "2,006",
+       "484",
+       "65,000 Dark Elixir",
+       "2 d 6 h",
+       "13"
+      ],
+      [
+       "45",
+       "2,048",
+       "494",
+       "70,000 Dark Elixir",
+       "2 d 6 h",
+       "13"
+      ],
+      [
+       "46",
+       "2,090",
+       "504",
+       "75,000 Dark Elixir",
+       "3 d",
+       "13"
+      ],
+      [
+       "47",
+       "2,132",
+       "513",
+       "80,000 Dark Elixir",
+       "3 d",
+       "13"
+      ],
+      [
+       "48",
+       "2,174",
+       "523",
+       "85,000 Dark Elixir",
+       "3 d",
+       "13"
+      ],
+      [
+       "49",
+       "2,216",
+       "534",
+       "90,000 Dark Elixir",
+       "3 d",
+       "13"
+      ],
+      [
+       "50",
+       "2,258",
+       "545",
+       "95,000 Dark Elixir",
+       "3 d",
+       "13"
+      ],
+      [
+       "51",
+       "2,300",
+       "556",
+       "100,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "52",
+       "2,342",
+       "566",
+       "105,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "53",
+       "2,384",
+       "575",
+       "110,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "54",
+       "2,426",
+       "584",
+       "115,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "55",
+       "2,468",
+       "591",
+       "120,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "56",
+       "2,510",
+       "598",
+       "125,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "57",
+       "2,552",
+       "604",
+       "130,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "58",
+       "2,594",
+       "610",
+       "135,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "59",
+       "2,636",
+       "614",
+       "140,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "60",
+       "2,678",
+       "619",
+       "145,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "61",
+       "2,720",
+       "623",
+       "150,000 Dark Elixir",
+       "5 d",
+       "15"
+      ],
+      [
+       "62",
+       "2,762",
+       "628",
+       "155,000 Dark Elixir",
+       "5 d",
+       "15"
+      ],
+      [
+       "63",
+       "2,804",
+       "631",
+       "160,000 Dark Elixir",
+       "5 d",
+       "15"
+      ],
+      [
+       "64",
+       "2,846",
+       "636",
+       "165,000 Dark Elixir",
+       "5 d",
+       "15"
+      ],
+      [
+       "65",
+       "2,888",
+       "639",
+       "170,000 Dark Elixir",
+       "5 d",
+       "15"
+      ],
+      [
+       "66",
+       "2,930",
+       "643",
+       "175,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "67",
+       "2,972",
+       "646",
+       "180,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "68",
+       "3,014",
+       "649",
+       "185,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "69",
+       "3,056",
+       "652",
+       "190,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "70",
+       "3,098",
+       "656",
+       "195,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "71",
+       "3,161",
+       "658",
+       "200,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "72",
+       "3,224",
+       "661",
+       "205,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "73",
+       "3,287",
+       "665",
+       "210,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "74",
+       "3,350",
+       "670",
+       "220,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "75",
+       "3,413",
+       "675",
+       "230,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "76",
+       "3,476",
+       "680",
+       "240,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "77",
+       "3,539",
+       "685",
+       "250,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "78",
+       "3,602",
+       "690",
+       "260,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "79",
+       "3,665",
+       "695",
+       "270,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "80",
+       "3,728",
+       "700",
+       "280,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "81",
+       "3,791",
+       "705",
+       "290,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "82",
+       "3,854",
+       "710",
+       "300,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "83",
+       "3,917",
+       "715",
+       "310,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "84",
+       "3,980",
+       "720",
+       "320,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "85",
+       "4,043",
+       "725",
+       "330,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "86",
+       "4,106",
+       "730",
+       "340,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "87",
+       "4,169",
+       "735",
+       "350,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "88",
+       "4,232",
+       "740",
+       "360,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "89",
+       "4,295",
+       "745",
+       "370,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "90",
+       "4,358",
+       "750",
+       "380,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "91",
+       "4,390",
+       "753",
+       "400,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "92",
+       "4,420",
+       "756",
+       "410,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "93",
+       "4,450",
+       "759",
+       "420,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "94",
+       "4,480",
+       "762",
+       "430,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "95",
+       "4,510",
+       "765",
+       "450,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "96",
+       "4,540",
+       "768",
+       "500,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "97",
+       "4,570",
+       "771",
+       "505,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "98",
+       "4,600",
+       "774",
+       "510,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "99",
+       "4,630",
+       "777",
+       "515,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "100",
+       "4,660",
+       "780",
+       "520,000 Dark Elixir",
+       "8 d",
+       "19"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 200,
+       "dps": 173,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 9
+      },
+      {
+       "level": 2,
+       "hitpoints": 242,
+       "dps": 177,
+       "upgrade_cost": {
+        "amount": 5000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 7200,
+       "town_hall": 9
+      },
+      {
+       "level": 3,
+       "hitpoints": 284,
+       "dps": 181,
+       "upgrade_cost": {
+        "amount": 5500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 14400,
+       "town_hall": 9
+      },
+      {
+       "level": 4,
+       "hitpoints": 326,
+       "dps": 187,
+       "upgrade_cost": {
+        "amount": 6000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 28800,
+       "town_hall": 9
+      },
+      {
+       "level": 5,
+       "hitpoints": 368,
+       "dps": 191,
+       "upgrade_cost": {
+        "amount": 6500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 36000,
+       "town_hall": 9
+      },
+      {
+       "level": 6,
+       "hitpoints": 410,
+       "dps": 196,
+       "upgrade_cost": {
+        "amount": 7000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 43200,
+       "town_hall": 9
+      },
+      {
+       "level": 7,
+       "hitpoints": 452,
+       "dps": 201,
+       "upgrade_cost": {
+        "amount": 7500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 50400,
+       "town_hall": 9
+      },
+      {
+       "level": 8,
+       "hitpoints": 494,
+       "dps": 206,
+       "upgrade_cost": {
+        "amount": 8000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 57600,
+       "town_hall": 9
+      },
+      {
+       "level": 9,
+       "hitpoints": 536,
+       "dps": 211,
+       "upgrade_cost": {
+        "amount": 8500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 64800,
+       "town_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 578,
+       "dps": 216,
+       "upgrade_cost": {
+        "amount": 10000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 72000,
+       "town_hall": 9
+      },
+      {
+       "level": 11,
+       "hitpoints": 620,
+       "dps": 222,
+       "upgrade_cost": {
+        "amount": 10500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 79200,
+       "town_hall": 10
+      },
+      {
+       "level": 12,
+       "hitpoints": 662,
+       "dps": 227,
+       "upgrade_cost": {
+        "amount": 11000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 10
+      },
+      {
+       "level": 13,
+       "hitpoints": 704,
+       "dps": 233,
+       "upgrade_cost": {
+        "amount": 11500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 10
+      },
+      {
+       "level": 14,
+       "hitpoints": 746,
+       "dps": 238,
+       "upgrade_cost": {
+        "amount": 12000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 10
+      },
+      {
+       "level": 15,
+       "hitpoints": 788,
+       "dps": 244,
+       "upgrade_cost": {
+        "amount": 12500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 10
+      },
+      {
+       "level": 16,
+       "hitpoints": 830,
+       "dps": 251,
+       "upgrade_cost": {
+        "amount": 13000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 10
+      },
+      {
+       "level": 17,
+       "hitpoints": 872,
+       "dps": 257,
+       "upgrade_cost": {
+        "amount": 13500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 10
+      },
+      {
+       "level": 18,
+       "hitpoints": 914,
+       "dps": 263,
+       "upgrade_cost": {
+        "amount": 14000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 10
+      },
+      {
+       "level": 19,
+       "hitpoints": 956,
+       "dps": 270,
+       "upgrade_cost": {
+        "amount": 14500,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 10
+      },
+      {
+       "level": 20,
+       "hitpoints": 998,
+       "dps": 277,
+       "upgrade_cost": {
+        "amount": 15000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 10
+      },
+      {
+       "level": 21,
+       "hitpoints": 1040,
+       "dps": 284,
+       "upgrade_cost": {
+        "amount": 17000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 11
+      },
+      {
+       "level": 22,
+       "hitpoints": 1082,
+       "dps": 290,
+       "upgrade_cost": {
+        "amount": 19000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 11
+      },
+      {
+       "level": 23,
+       "hitpoints": 1124,
+       "dps": 298,
+       "upgrade_cost": {
+        "amount": 21000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 11
+      },
+      {
+       "level": 24,
+       "hitpoints": 1166,
+       "dps": 305,
+       "upgrade_cost": {
+        "amount": 23000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 11
+      },
+      {
+       "level": 25,
+       "hitpoints": 1208,
+       "dps": 313,
+       "upgrade_cost": {
+        "amount": 25000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 11
+      },
+      {
+       "level": 26,
+       "hitpoints": 1250,
+       "dps": 321,
+       "upgrade_cost": {
+        "amount": 27000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 11
+      },
+      {
+       "level": 27,
+       "hitpoints": 1292,
+       "dps": 329,
+       "upgrade_cost": {
+        "amount": 29000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 11
+      },
+      {
+       "level": 28,
+       "hitpoints": 1334,
+       "dps": 337,
+       "upgrade_cost": {
+        "amount": 31000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 11
+      },
+      {
+       "level": 29,
+       "hitpoints": 1376,
+       "dps": 345,
+       "upgrade_cost": {
+        "amount": 33000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 11
+      },
+      {
+       "level": 30,
+       "hitpoints": 1418,
+       "dps": 354,
+       "upgrade_cost": {
+        "amount": 35000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 11
+      },
+      {
+       "level": 31,
+       "hitpoints": 1460,
+       "dps": 363,
+       "upgrade_cost": {
+        "amount": 36000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 32,
+       "hitpoints": 1502,
+       "dps": 372,
+       "upgrade_cost": {
+        "amount": 37000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 33,
+       "hitpoints": 1544,
+       "dps": 381,
+       "upgrade_cost": {
+        "amount": 38000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 34,
+       "hitpoints": 1586,
+       "dps": 391,
+       "upgrade_cost": {
+        "amount": 39000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 35,
+       "hitpoints": 1628,
+       "dps": 401,
+       "upgrade_cost": {
+        "amount": 40000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 36,
+       "hitpoints": 1670,
+       "dps": 411,
+       "upgrade_cost": {
+        "amount": 41000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 37,
+       "hitpoints": 1712,
+       "dps": 419,
+       "upgrade_cost": {
+        "amount": 42000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 38,
+       "hitpoints": 1754,
+       "dps": 427,
+       "upgrade_cost": {
+        "amount": 43000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 39,
+       "hitpoints": 1796,
+       "dps": 437,
+       "upgrade_cost": {
+        "amount": 44000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 40,
+       "hitpoints": 1838,
+       "dps": 446,
+       "upgrade_cost": {
+        "amount": 45000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 12
+      },
+      {
+       "level": 41,
+       "hitpoints": 1880,
+       "dps": 455,
+       "upgrade_cost": {
+        "amount": 50000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 194400,
+       "town_hall": 13
+      },
+      {
+       "level": 42,
+       "hitpoints": 1922,
+       "dps": 464,
+       "upgrade_cost": {
+        "amount": 55000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 194400,
+       "town_hall": 13
+      },
+      {
+       "level": 43,
+       "hitpoints": 1964,
+       "dps": 474,
+       "upgrade_cost": {
+        "amount": 60000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 194400,
+       "town_hall": 13
+      },
+      {
+       "level": 44,
+       "hitpoints": 2006,
+       "dps": 484,
+       "upgrade_cost": {
+        "amount": 65000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 194400,
+       "town_hall": 13
+      },
+      {
+       "level": 45,
+       "hitpoints": 2048,
+       "dps": 494,
+       "upgrade_cost": {
+        "amount": 70000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 194400,
+       "town_hall": 13
+      },
+      {
+       "level": 46,
+       "hitpoints": 2090,
+       "dps": 504,
+       "upgrade_cost": {
+        "amount": 75000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 13
+      },
+      {
+       "level": 47,
+       "hitpoints": 2132,
+       "dps": 513,
+       "upgrade_cost": {
+        "amount": 80000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 13
+      },
+      {
+       "level": 48,
+       "hitpoints": 2174,
+       "dps": 523,
+       "upgrade_cost": {
+        "amount": 85000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 13
+      },
+      {
+       "level": 49,
+       "hitpoints": 2216,
+       "dps": 534,
+       "upgrade_cost": {
+        "amount": 90000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 13
+      },
+      {
+       "level": 50,
+       "hitpoints": 2258,
+       "dps": 545,
+       "upgrade_cost": {
+        "amount": 95000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 13
+      },
+      {
+       "level": 51,
+       "hitpoints": 2300,
+       "dps": 556,
+       "upgrade_cost": {
+        "amount": 100000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 52,
+       "hitpoints": 2342,
+       "dps": 566,
+       "upgrade_cost": {
+        "amount": 105000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 53,
+       "hitpoints": 2384,
+       "dps": 575,
+       "upgrade_cost": {
+        "amount": 110000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 54,
+       "hitpoints": 2426,
+       "dps": 584,
+       "upgrade_cost": {
+        "amount": 115000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 55,
+       "hitpoints": 2468,
+       "dps": 591,
+       "upgrade_cost": {
+        "amount": 120000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 56,
+       "hitpoints": 2510,
+       "dps": 598,
+       "upgrade_cost": {
+        "amount": 125000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 57,
+       "hitpoints": 2552,
+       "dps": 604,
+       "upgrade_cost": {
+        "amount": 130000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 58,
+       "hitpoints": 2594,
+       "dps": 610,
+       "upgrade_cost": {
+        "amount": 135000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 59,
+       "hitpoints": 2636,
+       "dps": 614,
+       "upgrade_cost": {
+        "amount": 140000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 60,
+       "hitpoints": 2678,
+       "dps": 619,
+       "upgrade_cost": {
+        "amount": 145000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 61,
+       "hitpoints": 2720,
+       "dps": 623,
+       "upgrade_cost": {
+        "amount": 150000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 15
+      },
+      {
+       "level": 62,
+       "hitpoints": 2762,
+       "dps": 628,
+       "upgrade_cost": {
+        "amount": 155000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 15
+      },
+      {
+       "level": 63,
+       "hitpoints": 2804,
+       "dps": 631,
+       "upgrade_cost": {
+        "amount": 160000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 15
+      },
+      {
+       "level": 64,
+       "hitpoints": 2846,
+       "dps": 636,
+       "upgrade_cost": {
+        "amount": 165000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 15
+      },
+      {
+       "level": 65,
+       "hitpoints": 2888,
+       "dps": 639,
+       "upgrade_cost": {
+        "amount": 170000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 15
+      },
+      {
+       "level": 66,
+       "hitpoints": 2930,
+       "dps": 643,
+       "upgrade_cost": {
+        "amount": 175000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 67,
+       "hitpoints": 2972,
+       "dps": 646,
+       "upgrade_cost": {
+        "amount": 180000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 68,
+       "hitpoints": 3014,
+       "dps": 649,
+       "upgrade_cost": {
+        "amount": 185000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 69,
+       "hitpoints": 3056,
+       "dps": 652,
+       "upgrade_cost": {
+        "amount": 190000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 70,
+       "hitpoints": 3098,
+       "dps": 656,
+       "upgrade_cost": {
+        "amount": 195000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 71,
+       "hitpoints": 3161,
+       "dps": 658,
+       "upgrade_cost": {
+        "amount": 200000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 72,
+       "hitpoints": 3224,
+       "dps": 661,
+       "upgrade_cost": {
+        "amount": 205000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 73,
+       "hitpoints": 3287,
+       "dps": 665,
+       "upgrade_cost": {
+        "amount": 210000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 74,
+       "hitpoints": 3350,
+       "dps": 670,
+       "upgrade_cost": {
+        "amount": 220000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 75,
+       "hitpoints": 3413,
+       "dps": 675,
+       "upgrade_cost": {
+        "amount": 230000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 76,
+       "hitpoints": 3476,
+       "dps": 680,
+       "upgrade_cost": {
+        "amount": 240000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 77,
+       "hitpoints": 3539,
+       "dps": 685,
+       "upgrade_cost": {
+        "amount": 250000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 78,
+       "hitpoints": 3602,
+       "dps": 690,
+       "upgrade_cost": {
+        "amount": 260000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 79,
+       "hitpoints": 3665,
+       "dps": 695,
+       "upgrade_cost": {
+        "amount": 270000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 80,
+       "hitpoints": 3728,
+       "dps": 700,
+       "upgrade_cost": {
+        "amount": 280000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 81,
+       "hitpoints": 3791,
+       "dps": 705,
+       "upgrade_cost": {
+        "amount": 290000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 82,
+       "hitpoints": 3854,
+       "dps": 710,
+       "upgrade_cost": {
+        "amount": 300000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 83,
+       "hitpoints": 3917,
+       "dps": 715,
+       "upgrade_cost": {
+        "amount": 310000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 84,
+       "hitpoints": 3980,
+       "dps": 720,
+       "upgrade_cost": {
+        "amount": 320000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 85,
+       "hitpoints": 4043,
+       "dps": 725,
+       "upgrade_cost": {
+        "amount": 330000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 86,
+       "hitpoints": 4106,
+       "dps": 730,
+       "upgrade_cost": {
+        "amount": 340000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 87,
+       "hitpoints": 4169,
+       "dps": 735,
+       "upgrade_cost": {
+        "amount": 350000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 88,
+       "hitpoints": 4232,
+       "dps": 740,
+       "upgrade_cost": {
+        "amount": 360000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 89,
+       "hitpoints": 4295,
+       "dps": 745,
+       "upgrade_cost": {
+        "amount": 370000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 90,
+       "hitpoints": 4358,
+       "dps": 750,
+       "upgrade_cost": {
+        "amount": 380000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 91,
+       "hitpoints": 4390,
+       "dps": 753,
+       "upgrade_cost": {
+        "amount": 400000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 92,
+       "hitpoints": 4420,
+       "dps": 756,
+       "upgrade_cost": {
+        "amount": 410000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 93,
+       "hitpoints": 4450,
+       "dps": 759,
+       "upgrade_cost": {
+        "amount": 420000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 94,
+       "hitpoints": 4480,
+       "dps": 762,
+       "upgrade_cost": {
+        "amount": 430000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 95,
+       "hitpoints": 4510,
+       "dps": 765,
+       "upgrade_cost": {
+        "amount": 450000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 96,
+       "hitpoints": 4540,
+       "dps": 768,
+       "upgrade_cost": {
+        "amount": 500000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 97,
+       "hitpoints": 4570,
+       "dps": 771,
+       "upgrade_cost": {
+        "amount": 505000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 98,
+       "hitpoints": 4600,
+       "dps": 774,
+       "upgrade_cost": {
+        "amount": 510000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 99,
+       "hitpoints": 4630,
+       "dps": 777,
+       "upgrade_cost": {
+        "amount": 515000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 100,
+       "hitpoints": 4660,
+       "dps": 780,
+       "upgrade_cost": {
+        "amount": 520000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Dragon Duke",
+   "slug": "dragon-duke",
+   "url": "https://goblinsfarm.com/wiki/heroes/dragon-duke.html",
+   "facts": {
+    "Levels": "30",
+    "Unlocked at": "Town Hall 15",
+    "Upgrade resource": "Dark Elixir",
+    "Targets": "Ground and air",
+    "Equipment slots": "2",
+    "Role": "Hero",
+    "Upgraded with": "Dark elixir",
+    "While upgrading": "Unavailable for attack and defence"
+   },
+   "tables": [
+    {
+     "caption": "Dragon Duke stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "9,100",
+       "304",
+       "—",
+       "—",
+       "15"
+      ],
+      [
+       "2",
+       "9,175",
+       "308",
+       "50,000 Dark Elixir",
+       "6 h",
+       "15"
+      ],
+      [
+       "3",
+       "9,250",
+       "312",
+       "60,000 Dark Elixir",
+       "12 h",
+       "15"
+      ],
+      [
+       "4",
+       "9,325",
+       "316",
+       "70,000 Dark Elixir",
+       "1 d",
+       "15"
+      ],
+      [
+       "5",
+       "9,400",
+       "320",
+       "80,000 Dark Elixir",
+       "1 d",
+       "15"
+      ],
+      [
+       "6",
+       "9,475",
+       "324",
+       "90,000 Dark Elixir",
+       "2 d",
+       "15"
+      ],
+      [
+       "7",
+       "9,550",
+       "328",
+       "100,000 Dark Elixir",
+       "2 d",
+       "15"
+      ],
+      [
+       "8",
+       "9,625",
+       "332",
+       "110,000 Dark Elixir",
+       "2 d",
+       "15"
+      ],
+      [
+       "9",
+       "9,700",
+       "336",
+       "120,000 Dark Elixir",
+       "3 d",
+       "15"
+      ],
+      [
+       "10",
+       "9,775",
+       "340",
+       "130,000 Dark Elixir",
+       "3 d",
+       "15"
+      ],
+      [
+       "11",
+       "9,850",
+       "344",
+       "150,000 Dark Elixir",
+       "4 d",
+       "16"
+      ],
+      [
+       "12",
+       "9,925",
+       "348",
+       "175,000 Dark Elixir",
+       "5 d",
+       "16"
+      ],
+      [
+       "13",
+       "10,000",
+       "352",
+       "200,000 Dark Elixir",
+       "5 d",
+       "16"
+      ],
+      [
+       "14",
+       "10,075",
+       "356",
+       "225,000 Dark Elixir",
+       "6 d",
+       "16"
+      ],
+      [
+       "15",
+       "10,150",
+       "360",
+       "250,000 Dark Elixir",
+       "6 d",
+       "16"
+      ],
+      [
+       "16",
+       "10,225",
+       "364",
+       "275,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "17",
+       "10,300",
+       "368",
+       "300,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "18",
+       "10,375",
+       "372",
+       "325,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "19",
+       "10,450",
+       "376",
+       "350,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "20",
+       "10,525",
+       "380",
+       "375,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "21",
+       "10,600",
+       "384",
+       "400,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "22",
+       "10,675",
+       "388",
+       "415,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "23",
+       "10,750",
+       "392",
+       "430,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "24",
+       "10,825",
+       "396",
+       "445,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "25",
+       "10,900",
+       "400",
+       "460,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "26",
+       "10,975",
+       "404",
+       "500,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "27",
+       "11,050",
+       "408",
+       "505,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "28",
+       "11,125",
+       "412",
+       "510,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "29",
+       "11,200",
+       "416",
+       "515,000 Dark Elixir",
+       "8 d",
+       "19"
+      ],
+      [
+       "30",
+       "11,275",
+       "420",
+       "520,000 Dark Elixir",
+       "8 d",
+       "19"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 9100,
+       "dps": 304,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 15
+      },
+      {
+       "level": 2,
+       "hitpoints": 9175,
+       "dps": 308,
+       "upgrade_cost": {
+        "amount": 50000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 21600,
+       "town_hall": 15
+      },
+      {
+       "level": 3,
+       "hitpoints": 9250,
+       "dps": 312,
+       "upgrade_cost": {
+        "amount": 60000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 43200,
+       "town_hall": 15
+      },
+      {
+       "level": 4,
+       "hitpoints": 9325,
+       "dps": 316,
+       "upgrade_cost": {
+        "amount": 70000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 15
+      },
+      {
+       "level": 5,
+       "hitpoints": 9400,
+       "dps": 320,
+       "upgrade_cost": {
+        "amount": 80000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 15
+      },
+      {
+       "level": 6,
+       "hitpoints": 9475,
+       "dps": 324,
+       "upgrade_cost": {
+        "amount": 90000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 15
+      },
+      {
+       "level": 7,
+       "hitpoints": 9550,
+       "dps": 328,
+       "upgrade_cost": {
+        "amount": 100000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 15
+      },
+      {
+       "level": 8,
+       "hitpoints": 9625,
+       "dps": 332,
+       "upgrade_cost": {
+        "amount": 110000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 15
+      },
+      {
+       "level": 9,
+       "hitpoints": 9700,
+       "dps": 336,
+       "upgrade_cost": {
+        "amount": 120000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 15
+      },
+      {
+       "level": 10,
+       "hitpoints": 9775,
+       "dps": 340,
+       "upgrade_cost": {
+        "amount": 130000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 15
+      },
+      {
+       "level": 11,
+       "hitpoints": 9850,
+       "dps": 344,
+       "upgrade_cost": {
+        "amount": 150000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 16
+      },
+      {
+       "level": 12,
+       "hitpoints": 9925,
+       "dps": 348,
+       "upgrade_cost": {
+        "amount": 175000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 16
+      },
+      {
+       "level": 13,
+       "hitpoints": 10000,
+       "dps": 352,
+       "upgrade_cost": {
+        "amount": 200000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 16
+      },
+      {
+       "level": 14,
+       "hitpoints": 10075,
+       "dps": 356,
+       "upgrade_cost": {
+        "amount": 225000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 16
+      },
+      {
+       "level": 15,
+       "hitpoints": 10150,
+       "dps": 360,
+       "upgrade_cost": {
+        "amount": 250000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 16
+      },
+      {
+       "level": 16,
+       "hitpoints": 10225,
+       "dps": 364,
+       "upgrade_cost": {
+        "amount": 275000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 17,
+       "hitpoints": 10300,
+       "dps": 368,
+       "upgrade_cost": {
+        "amount": 300000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 18,
+       "hitpoints": 10375,
+       "dps": 372,
+       "upgrade_cost": {
+        "amount": 325000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 19,
+       "hitpoints": 10450,
+       "dps": 376,
+       "upgrade_cost": {
+        "amount": 350000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 20,
+       "hitpoints": 10525,
+       "dps": 380,
+       "upgrade_cost": {
+        "amount": 375000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 21,
+       "hitpoints": 10600,
+       "dps": 384,
+       "upgrade_cost": {
+        "amount": 400000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 22,
+       "hitpoints": 10675,
+       "dps": 388,
+       "upgrade_cost": {
+        "amount": 415000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 23,
+       "hitpoints": 10750,
+       "dps": 392,
+       "upgrade_cost": {
+        "amount": 430000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 24,
+       "hitpoints": 10825,
+       "dps": 396,
+       "upgrade_cost": {
+        "amount": 445000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 25,
+       "hitpoints": 10900,
+       "dps": 400,
+       "upgrade_cost": {
+        "amount": 460000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 26,
+       "hitpoints": 10975,
+       "dps": 404,
+       "upgrade_cost": {
+        "amount": 500000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 27,
+       "hitpoints": 11050,
+       "dps": 408,
+       "upgrade_cost": {
+        "amount": 505000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 28,
+       "hitpoints": 11125,
+       "dps": 412,
+       "upgrade_cost": {
+        "amount": 510000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 29,
+       "hitpoints": 11200,
+       "dps": 416,
+       "upgrade_cost": {
+        "amount": 515000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      },
+      {
+       "level": 30,
+       "hitpoints": 11275,
+       "dps": 420,
+       "upgrade_cost": {
+        "amount": 520000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 19
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

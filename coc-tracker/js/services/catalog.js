@@ -51,6 +51,7 @@ export function buildCatalog(dataset, itemTypes) {
     it.steps.push({
       id: u.id, name: u.name, level: u.level ?? null, instance, index,
       cost: u.cost ?? null, duration: u.duration ?? null, unlockTH: u.unlockTH ?? null, source: u.source ?? null,
+      queue: u.queue ?? null,
       category: u.category, categoryLabel: catLabel.get(u.category) ?? u.category,
     });
   });

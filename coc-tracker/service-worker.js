@@ -1,6 +1,6 @@
 // Offline app shell. Strategy: network-first (always fresh when online, cached when offline).
 // Bump VERSION when adding files to SHELL.
-const VERSION = 'v7';
+const VERSION = 'v8';
 const CACHE = `coc-tracker-${VERSION}`;
 
 const SHELL = [
@@ -8,6 +8,25 @@ const SHELL = [
   'index.html',
   'manifest.webmanifest',
   'data/townhalls.json',
+  'data/upgrades/th1.json',
+  'data/upgrades/th2.json',
+  'data/upgrades/th3.json',
+  'data/upgrades/th4.json',
+  'data/upgrades/th5.json',
+  'data/upgrades/th6.json',
+  'data/upgrades/th7.json',
+  'data/upgrades/th8.json',
+  'data/upgrades/th9.json',
+  'data/upgrades/th10.json',
+  'data/upgrades/th11.json',
+  'data/upgrades/th12.json',
+  'data/upgrades/th13.json',
+  'data/upgrades/th14.json',
+  'data/upgrades/th15.json',
+  'data/upgrades/th16.json',
+  'data/upgrades/th17.json',
+  'data/upgrades/th18.json',
+  'data/upgrades/th19.json',
   'data/examples/sample-village.json',
   'assets/icons/icon.svg',
   'assets/icons/icon-192.png',

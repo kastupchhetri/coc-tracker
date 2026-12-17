@@ -1,0 +1,441 @@
+{
+ "collection": "capital_spells",
+ "game_build": "19.32.5",
+ "read_on": "2026-11-27",
+ "wiki": "https://goblinsfarm.com/wiki/clan-capital/spells/",
+ "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
+ "entries": [
+  {
+   "name": "Endless Haste Spell",
+   "slug": "endless-haste-spell",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/spells/endless-haste-spell.html",
+   "facts": {
+    "Levels": "4",
+    "Village": "Clan Capital",
+    "Housing space": "3",
+    "Levelled by": "Upgrading its district Spell Factory"
+   },
+   "tables": [
+    {
+     "caption": "Endless Haste Spell effect by level",
+     "columns": [
+      "Level",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "1",
+       "+7% speed"
+      ],
+      [
+       "2",
+       "+8% speed"
+      ],
+      [
+       "3",
+       "+9% speed"
+      ],
+      [
+       "4",
+       "+10% speed"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "effect": "+7% speed"
+      },
+      {
+       "level": 2,
+       "effect": "+8% speed"
+      },
+      {
+       "level": 3,
+       "effect": "+9% speed"
+      },
+      {
+       "level": 4,
+       "effect": "+10% speed"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Frost Spell",
+   "slug": "frost-spell",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/spells/frost-spell.html",
+   "facts": {
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Housing space": "3",
+    "Levelled by": "Upgrading its district Spell Factory"
+   },
+   "tables": [
+    {
+     "caption": "Frost Spell effect by level",
+     "columns": [
+      "Level",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "1",
+       "4.2 tile radius"
+      ],
+      [
+       "2",
+       "4.4 tile radius"
+      ],
+      [
+       "3",
+       "4.6 tile radius"
+      ],
+      [
+       "4",
+       "4.8 tile radius"
+      ],
+      [
+       "5",
+       "5 tile radius"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "effect": "4.2 tile radius"
+      },
+      {
+       "level": 2,
+       "effect": "4.4 tile radius"
+      },
+      {
+       "level": 3,
+       "effect": "4.6 tile radius"
+      },
+      {
+       "level": 4,
+       "effect": "4.8 tile radius"
+      },
+      {
+       "level": 5,
+       "effect": "5 tile radius"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Graveyard Spell",
+   "slug": "graveyard-spell",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/spells/graveyard-spell.html",
+   "facts": {
+    "Levels": "4",
+    "Village": "Clan Capital",
+    "Housing space": "2",
+    "Levelled by": "Upgrading its district Spell Factory"
+   },
+   "tables": [
+    {
+     "caption": "Graveyard Spell effect by level",
+     "columns": [
+      "Level",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "1",
+       "63 housing space of skeletons"
+      ],
+      [
+       "2",
+       "72 housing space of skeletons"
+      ],
+      [
+       "3",
+       "81 housing space of skeletons"
+      ],
+      [
+       "4",
+       "87 housing space of skeletons"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "effect": "63 housing space of skeletons"
+      },
+      {
+       "level": 2,
+       "effect": "72 housing space of skeletons"
+      },
+      {
+       "level": 3,
+       "effect": "81 housing space of skeletons"
+      },
+      {
+       "level": 4,
+       "effect": "87 housing space of skeletons"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Healing Spell",
+   "slug": "healing-spell",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/spells/healing-spell.html",
+   "facts": {
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Housing space": "3",
+    "Levelled by": "Upgrading its district Spell Factory"
+   },
+   "tables": [
+    {
+     "caption": "Healing Spell effect by level",
+     "columns": [
+      "Level",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "1",
+       "Heals 24 every 0.3s"
+      ],
+      [
+       "2",
+       "Heals 28 every 0.3s"
+      ],
+      [
+       "3",
+       "Heals 32 every 0.3s"
+      ],
+      [
+       "4",
+       "Heals 36 every 0.3s"
+      ],
+      [
+       "5",
+       "Heals 40 every 0.3s"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "effect": "Heals 24 every 0.3s"
+      },
+      {
+       "level": 2,
+       "effect": "Heals 28 every 0.3s"
+      },
+      {
+       "level": 3,
+       "effect": "Heals 32 every 0.3s"
+      },
+      {
+       "level": 4,
+       "effect": "Heals 36 every 0.3s"
+      },
+      {
+       "level": 5,
+       "effect": "Heals 40 every 0.3s"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jump Spell",
+   "slug": "jump-spell",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/spells/jump-spell.html",
+   "facts": {
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Housing space": "1",
+    "Levelled by": "Upgrading its district Spell Factory"
+   },
+   "tables": [
+    {
+     "caption": "Jump Spell effect by level",
+     "columns": [
+      "Level",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "1",
+       "3.2 tile radius"
+      ],
+      [
+       "2",
+       "3.4 tile radius"
+      ],
+      [
+       "3",
+       "3.6 tile radius"
+      ],
+      [
+       "4",
+       "3.8 tile radius"
+      ],
+      [
+       "5",
+       "4 tile radius"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "effect": "3.2 tile radius"
+      },
+      {
+       "level": 2,
+       "effect": "3.4 tile radius"
+      },
+      {
+       "level": 3,
+       "effect": "3.6 tile radius"
+      },
+      {
+       "level": 4,
+       "effect": "3.8 tile radius"
+      },
+      {
+       "level": 5,
+       "effect": "4 tile radius"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lightning Spell",
+   "slug": "lightning-spell",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/spells/lightning-spell.html",
+   "facts": {
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Housing space": "1",
+    "Levelled by": "Upgrading its district Spell Factory"
+   },
+   "tables": [
+    {
+     "caption": "Lightning Spell effect by level",
+     "columns": [
+      "Level",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "1",
+       "275 damage"
+      ],
+      [
+       "2",
+       "325 damage"
+      ],
+      [
+       "3",
+       "375 damage"
+      ],
+      [
+       "4",
+       "425 damage"
+      ],
+      [
+       "5",
+       "475 damage"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "effect": "275 damage"
+      },
+      {
+       "level": 2,
+       "effect": "325 damage"
+      },
+      {
+       "level": 3,
+       "effect": "375 damage"
+      },
+      {
+       "level": 4,
+       "effect": "425 damage"
+      },
+      {
+       "level": 5,
+       "effect": "475 damage"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rage Spell",
+   "slug": "rage-spell",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/spells/rage-spell.html",
+   "facts": {
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Housing space": "3",
+    "Levelled by": "Upgrading its district Spell Factory"
+   },
+   "tables": [
+    {
+     "caption": "Rage Spell effect by level",
+     "columns": [
+      "Level",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "1",
+       "+70% damage, +10% speed"
+      ],
+      [
+       "2",
+       "+80% damage, +12% speed"
+      ],
+      [
+       "3",
+       "+90% damage, +14% speed"
+      ],
+      [
+       "4",
+       "+100% damage, +16% speed"
+      ],
+      [
+       "5",
+       "+110% damage, +18% speed"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "effect": "+70% damage, +10% speed"
+      },
+      {
+       "level": 2,
+       "effect": "+80% damage, +12% speed"
+      },
+      {
+       "level": 3,
+       "effect": "+90% damage, +14% speed"
+      },
+      {
+       "level": 4,
+       "effect": "+100% damage, +16% speed"
+      },
+      {
+       "level": 5,
+       "effect": "+110% damage, +18% speed"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

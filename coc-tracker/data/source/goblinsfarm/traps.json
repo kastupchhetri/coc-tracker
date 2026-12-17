@@ -1,0 +1,2396 @@
+{
+ "collection": "traps",
+ "game_build": "19.32.5",
+ "read_on": "2026-11-27",
+ "wiki": "https://goblinsfarm.com/wiki/traps/",
+ "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
+ "entries": [
+  {
+   "name": "Air Bomb",
+   "slug": "air-bomb",
+   "url": "https://goblinsfarm.com/wiki/traps/air-bomb.html",
+   "facts": {
+    "Levels": "14",
+    "Size": "1x1",
+    "Triggers on": "Air only",
+    "Trigger radius": "4 tiles",
+    "Unlocked at": "Town Hall 5",
+    "Most you can place": "8"
+   },
+   "tables": [
+    {
+     "caption": "Air Bomb stats by level",
+     "columns": [
+      "Level",
+      "Damage or effect",
+      "Build cost",
+      "Build time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "100 damage over 3 tiles",
+       "4,000 Gold",
+       "Instant",
+       "1"
+      ],
+      [
+       "2",
+       "120 damage over 3 tiles",
+       "20,000 Gold",
+       "30 m",
+       "5"
+      ],
+      [
+       "3",
+       "144 damage over 3 tiles",
+       "75,000 Gold",
+       "1 h",
+       "7"
+      ],
+      [
+       "4",
+       "173 damage over 3 tiles",
+       "300,000 Gold",
+       "4 h",
+       "9"
+      ],
+      [
+       "5",
+       "208 damage over 3 tiles",
+       "550,000 Gold",
+       "8 h",
+       "11"
+      ],
+      [
+       "6",
+       "232 damage over 3 tiles",
+       "800,000 Gold",
+       "12 h",
+       "12"
+      ],
+      [
+       "7",
+       "252 damage over 3 tiles",
+       "1,000,000 Gold",
+       "14 h",
+       "13"
+      ],
+      [
+       "8",
+       "280 damage over 3 tiles",
+       "1,200,000 Gold",
+       "16 h",
+       "13"
+      ],
+      [
+       "9",
+       "325 damage over 3 tiles",
+       "2,000,000 Gold",
+       "1 d",
+       "14"
+      ],
+      [
+       "10",
+       "350 damage over 3 tiles",
+       "3,000,000 Gold",
+       "1 d 12 h",
+       "15"
+      ],
+      [
+       "11",
+       "375 damage over 3 tiles",
+       "5,000,000 Gold",
+       "2 d",
+       "16"
+      ],
+      [
+       "12",
+       "400 damage over 3 tiles",
+       "6,500,000 Gold",
+       "2 d 12 h",
+       "17"
+      ],
+      [
+       "13",
+       "425 damage over 3 tiles",
+       "9,000,000 Gold",
+       "5 d",
+       "18"
+      ],
+      [
+       "14",
+       "450 damage over 3 tiles",
+       "17,500,000 Gold",
+       "8 d 12 h",
+       "19"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "damage_or_effect": "100 damage over 3 tiles",
+       "build_cost": {
+        "amount": 4000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 0,
+       "town_hall": 1
+      },
+      {
+       "level": 2,
+       "damage_or_effect": "120 damage over 3 tiles",
+       "build_cost": {
+        "amount": 20000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 1800,
+       "town_hall": 5
+      },
+      {
+       "level": 3,
+       "damage_or_effect": "144 damage over 3 tiles",
+       "build_cost": {
+        "amount": 75000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 3600,
+       "town_hall": 7
+      },
+      {
+       "level": 4,
+       "damage_or_effect": "173 damage over 3 tiles",
+       "build_cost": {
+        "amount": 300000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 14400,
+       "town_hall": 9
+      },
+      {
+       "level": 5,
+       "damage_or_effect": "208 damage over 3 tiles",
+       "build_cost": {
+        "amount": 550000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 28800,
+       "town_hall": 11
+      },
+      {
+       "level": 6,
+       "damage_or_effect": "232 damage over 3 tiles",
+       "build_cost": {
+        "amount": 800000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 43200,
+       "town_hall": 12
+      },
+      {
+       "level": 7,
+       "damage_or_effect": "252 damage over 3 tiles",
+       "build_cost": {
+        "amount": 1000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 50400,
+       "town_hall": 13
+      },
+      {
+       "level": 8,
+       "damage_or_effect": "280 damage over 3 tiles",
+       "build_cost": {
+        "amount": 1200000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 57600,
+       "town_hall": 13
+      },
+      {
+       "level": 9,
+       "damage_or_effect": "325 damage over 3 tiles",
+       "build_cost": {
+        "amount": 2000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 86400,
+       "town_hall": 14
+      },
+      {
+       "level": 10,
+       "damage_or_effect": "350 damage over 3 tiles",
+       "build_cost": {
+        "amount": 3000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 129600,
+       "town_hall": 15
+      },
+      {
+       "level": 11,
+       "damage_or_effect": "375 damage over 3 tiles",
+       "build_cost": {
+        "amount": 5000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 172800,
+       "town_hall": 16
+      },
+      {
+       "level": 12,
+       "damage_or_effect": "400 damage over 3 tiles",
+       "build_cost": {
+        "amount": 6500000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 216000,
+       "town_hall": 17
+      },
+      {
+       "level": 13,
+       "damage_or_effect": "425 damage over 3 tiles",
+       "build_cost": {
+        "amount": 9000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 432000,
+       "town_hall": 18
+      },
+      {
+       "level": 14,
+       "damage_or_effect": "450 damage over 3 tiles",
+       "build_cost": {
+        "amount": 17500000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 734400,
+       "town_hall": 19
+      }
+     ]
+    },
+    {
+     "caption": "How many Air Bombs you may place at each Town Hall",
+     "columns": [
+      "Town Hall",
+      "Available"
+     ],
+     "rows": [
+      [
+       "TH5",
+       "2"
+      ],
+      [
+       "TH6",
+       "2"
+      ],
+      [
+       "TH7",
+       "2"
+      ],
+      [
+       "TH8",
+       "4"
+      ],
+      [
+       "TH9",
+       "4"
+      ],
+      [
+       "TH10",
+       "5"
+      ],
+      [
+       "TH11",
+       "5"
+      ],
+      [
+       "TH12",
+       "6"
+      ],
+      [
+       "TH13",
+       "6"
+      ],
+      [
+       "TH14",
+       "7"
+      ],
+      [
+       "TH15",
+       "7"
+      ],
+      [
+       "TH16",
+       "7"
+      ],
+      [
+       "TH17",
+       "7"
+      ],
+      [
+       "TH18",
+       "8"
+      ],
+      [
+       "TH19",
+       "8"
+      ]
+     ],
+     "records": [
+      {
+       "town_hall": "TH5",
+       "available": 2
+      },
+      {
+       "town_hall": "TH6",
+       "available": 2
+      },
+      {
+       "town_hall": "TH7",
+       "available": 2
+      },
+      {
+       "town_hall": "TH8",
+       "available": 4
+      },
+      {
+       "town_hall": "TH9",
+       "available": 4
+      },
+      {
+       "town_hall": "TH10",
+       "available": 5
+      },
+      {
+       "town_hall": "TH11",
+       "available": 5
+      },
+      {
+       "town_hall": "TH12",
+       "available": 6
+      },
+      {
+       "town_hall": "TH13",
+       "available": 6
+      },
+      {
+       "town_hall": "TH14",
+       "available": 7
+      },
+      {
+       "town_hall": "TH15",
+       "available": 7
+      },
+      {
+       "town_hall": "TH16",
+       "available": 7
+      },
+      {
+       "town_hall": "TH17",
+       "available": 7
+      },
+      {
+       "town_hall": "TH18",
+       "available": 8
+      },
+      {
+       "town_hall": "TH19",
+       "available": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bomb",
+   "slug": "bomb",
+   "url": "https://goblinsfarm.com/wiki/traps/bomb.html",
+   "facts": {
+    "Levels": "14",
+    "Size": "1x1",
+    "Triggers on": "Ground only",
+    "Trigger radius": "1.5 tiles",
+    "Unlocked at": "Town Hall 3",
+    "Most you can place": "8"
+   },
+   "tables": [
+    {
+     "caption": "Bomb stats by level",
+     "columns": [
+      "Level",
+      "Damage or effect",
+      "Build cost",
+      "Build time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "20 damage over 3 tiles",
+       "400 Gold",
+       "Instant",
+       "1"
+      ],
+      [
+       "2",
+       "24 damage over 3 tiles",
+       "1,000 Gold",
+       "1 m",
+       "3"
+      ],
+      [
+       "3",
+       "29 damage over 3 tiles",
+       "10,000 Gold",
+       "5 m",
+       "5"
+      ],
+      [
+       "4",
+       "35 damage over 3 tiles",
+       "40,000 Gold",
+       "30 m",
+       "7"
+      ],
+      [
+       "5",
+       "42 damage over 3 tiles",
+       "100,000 Gold",
+       "1 h",
+       "8"
+      ],
+      [
+       "6",
+       "54 damage over 3 tiles",
+       "230,000 Gold",
+       "2 h",
+       "9"
+      ],
+      [
+       "7",
+       "72 damage over 3 tiles",
+       "330,000 Gold",
+       "3 h",
+       "10"
+      ],
+      [
+       "8",
+       "92 damage over 3 tiles",
+       "500,000 Gold",
+       "4 h",
+       "11"
+      ],
+      [
+       "9",
+       "125 damage over 3 tiles",
+       "750,000 Gold",
+       "6 h",
+       "13"
+      ],
+      [
+       "10",
+       "140 damage over 3 tiles",
+       "1,300,000 Gold",
+       "12 h",
+       "14"
+      ],
+      [
+       "11",
+       "155 damage over 3 tiles",
+       "2,500,000 Gold",
+       "18 h",
+       "15"
+      ],
+      [
+       "12",
+       "170 damage over 3 tiles",
+       "4,000,000 Gold",
+       "1 d",
+       "16"
+      ],
+      [
+       "13",
+       "185 damage over 3 tiles",
+       "6,500,000 Gold",
+       "2 d",
+       "17"
+      ],
+      [
+       "14",
+       "200 damage over 3 tiles",
+       "9,000,000 Gold",
+       "5 d",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "damage_or_effect": "20 damage over 3 tiles",
+       "build_cost": {
+        "amount": 400,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 0,
+       "town_hall": 1
+      },
+      {
+       "level": 2,
+       "damage_or_effect": "24 damage over 3 tiles",
+       "build_cost": {
+        "amount": 1000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 60,
+       "town_hall": 3
+      },
+      {
+       "level": 3,
+       "damage_or_effect": "29 damage over 3 tiles",
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 300,
+       "town_hall": 5
+      },
+      {
+       "level": 4,
+       "damage_or_effect": "35 damage over 3 tiles",
+       "build_cost": {
+        "amount": 40000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 1800,
+       "town_hall": 7
+      },
+      {
+       "level": 5,
+       "damage_or_effect": "42 damage over 3 tiles",
+       "build_cost": {
+        "amount": 100000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 3600,
+       "town_hall": 8
+      },
+      {
+       "level": 6,
+       "damage_or_effect": "54 damage over 3 tiles",
+       "build_cost": {
+        "amount": 230000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 7200,
+       "town_hall": 9
+      },
+      {
+       "level": 7,
+       "damage_or_effect": "72 damage over 3 tiles",
+       "build_cost": {
+        "amount": 330000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 10800,
+       "town_hall": 10
+      },
+      {
+       "level": 8,
+       "damage_or_effect": "92 damage over 3 tiles",
+       "build_cost": {
+        "amount": 500000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 14400,
+       "town_hall": 11
+      },
+      {
+       "level": 9,
+       "damage_or_effect": "125 damage over 3 tiles",
+       "build_cost": {
+        "amount": 750000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 21600,
+       "town_hall": 13
+      },
+      {
+       "level": 10,
+       "damage_or_effect": "140 damage over 3 tiles",
+       "build_cost": {
+        "amount": 1300000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 43200,
+       "town_hall": 14
+      },
+      {
+       "level": 11,
+       "damage_or_effect": "155 damage over 3 tiles",
+       "build_cost": {
+        "amount": 2500000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 64800,
+       "town_hall": 15
+      },
+      {
+       "level": 12,
+       "damage_or_effect": "170 damage over 3 tiles",
+       "build_cost": {
+        "amount": 4000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 86400,
+       "town_hall": 16
+      },
+      {
+       "level": 13,
+       "damage_or_effect": "185 damage over 3 tiles",
+       "build_cost": {
+        "amount": 6500000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 172800,
+       "town_hall": 17
+      },
+      {
+       "level": 14,
+       "damage_or_effect": "200 damage over 3 tiles",
+       "build_cost": {
+        "amount": 9000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 432000,
+       "town_hall": 18
+      }
+     ]
+    },
+    {
+     "caption": "How many Bombs you may place at each Town Hall",
+     "columns": [
+      "Town Hall",
+      "Available"
+     ],
+     "rows": [
+      [
+       "TH3",
+       "2"
+      ],
+      [
+       "TH4",
+       "2"
+      ],
+      [
+       "TH5",
+       "4"
+      ],
+      [
+       "TH6",
+       "4"
+      ],
+      [
+       "TH7",
+       "6"
+      ],
+      [
+       "TH8",
+       "6"
+      ],
+      [
+       "TH9",
+       "6"
+      ],
+      [
+       "TH10",
+       "6"
+      ],
+      [
+       "TH11",
+       "6"
+      ],
+      [
+       "TH12",
+       "6"
+      ],
+      [
+       "TH13",
+       "7"
+      ],
+      [
+       "TH14",
+       "8"
+      ],
+      [
+       "TH15",
+       "8"
+      ],
+      [
+       "TH16",
+       "8"
+      ],
+      [
+       "TH17",
+       "8"
+      ],
+      [
+       "TH18",
+       "8"
+      ],
+      [
+       "TH19",
+       "8"
+      ]
+     ],
+     "records": [
+      {
+       "town_hall": "TH3",
+       "available": 2
+      },
+      {
+       "town_hall": "TH4",
+       "available": 2
+      },
+      {
+       "town_hall": "TH5",
+       "available": 4
+      },
+      {
+       "town_hall": "TH6",
+       "available": 4
+      },
+      {
+       "town_hall": "TH7",
+       "available": 6
+      },
+      {
+       "town_hall": "TH8",
+       "available": 6
+      },
+      {
+       "town_hall": "TH9",
+       "available": 6
+      },
+      {
+       "town_hall": "TH10",
+       "available": 6
+      },
+      {
+       "town_hall": "TH11",
+       "available": 6
+      },
+      {
+       "town_hall": "TH12",
+       "available": 6
+      },
+      {
+       "town_hall": "TH13",
+       "available": 7
+      },
+      {
+       "town_hall": "TH14",
+       "available": 8
+      },
+      {
+       "town_hall": "TH15",
+       "available": 8
+      },
+      {
+       "town_hall": "TH16",
+       "available": 8
+      },
+      {
+       "town_hall": "TH17",
+       "available": 8
+      },
+      {
+       "town_hall": "TH18",
+       "available": 8
+      },
+      {
+       "town_hall": "TH19",
+       "available": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Giant Bomb",
+   "slug": "giant-bomb",
+   "url": "https://goblinsfarm.com/wiki/traps/giant-bomb.html",
+   "facts": {
+    "Levels": "12",
+    "Size": "2x2",
+    "Triggers on": "Ground only",
+    "Trigger radius": "2 tiles",
+    "Unlocked at": "Town Hall 6",
+    "Most you can place": "8"
+   },
+   "tables": [
+    {
+     "caption": "Giant Bomb stats by level",
+     "columns": [
+      "Level",
+      "Damage or effect",
+      "Build cost",
+      "Build time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "175 damage over 3 tiles",
+       "12,500 Gold",
+       "Instant",
+       "1"
+      ],
+      [
+       "2",
+       "200 damage over 3.5 tiles",
+       "75,000 Gold",
+       "1 h",
+       "6"
+      ],
+      [
+       "3",
+       "225 damage over 3.5 tiles",
+       "220,000 Gold",
+       "3 h",
+       "8"
+      ],
+      [
+       "4",
+       "250 damage over 4 tiles",
+       "750,000 Gold",
+       "4 h",
+       "10"
+      ],
+      [
+       "5",
+       "275 damage over 4 tiles",
+       "900,000 Gold",
+       "10 h",
+       "11"
+      ],
+      [
+       "6",
+       "325 damage over 4 tiles",
+       "1,300,000 Gold",
+       "11 h",
+       "13"
+      ],
+      [
+       "7",
+       "375 damage over 4 tiles",
+       "1,500,000 Gold",
+       "12 h",
+       "13"
+      ],
+      [
+       "8",
+       "400 damage over 4 tiles",
+       "2,000,000 Gold",
+       "1 d",
+       "14"
+      ],
+      [
+       "9",
+       "425 damage over 4 tiles",
+       "3,200,000 Gold",
+       "2 d",
+       "15"
+      ],
+      [
+       "10",
+       "450 damage over 4 tiles",
+       "5,500,000 Gold",
+       "2 d 12 h",
+       "16"
+      ],
+      [
+       "11",
+       "475 damage over 4 tiles",
+       "7,000,000 Gold",
+       "3 d",
+       "17"
+      ],
+      [
+       "12",
+       "490 damage over 4.2 tiles",
+       "9,000,000 Gold",
+       "5 d",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "damage_or_effect": "175 damage over 3 tiles",
+       "build_cost": {
+        "amount": 12500,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 0,
+       "town_hall": 1
+      },
+      {
+       "level": 2,
+       "damage_or_effect": "200 damage over 3.5 tiles",
+       "build_cost": {
+        "amount": 75000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 3600,
+       "town_hall": 6
+      },
+      {
+       "level": 3,
+       "damage_or_effect": "225 damage over 3.5 tiles",
+       "build_cost": {
+        "amount": 220000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 10800,
+       "town_hall": 8
+      },
+      {
+       "level": 4,
+       "damage_or_effect": "250 damage over 4 tiles",
+       "build_cost": {
+        "amount": 750000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 14400,
+       "town_hall": 10
+      },
+      {
+       "level": 5,
+       "damage_or_effect": "275 damage over 4 tiles",
+       "build_cost": {
+        "amount": 900000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 36000,
+       "town_hall": 11
+      },
+      {
+       "level": 6,
+       "damage_or_effect": "325 damage over 4 tiles",
+       "build_cost": {
+        "amount": 1300000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 39600,
+       "town_hall": 13
+      },
+      {
+       "level": 7,
+       "damage_or_effect": "375 damage over 4 tiles",
+       "build_cost": {
+        "amount": 1500000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 43200,
+       "town_hall": 13
+      },
+      {
+       "level": 8,
+       "damage_or_effect": "400 damage over 4 tiles",
+       "build_cost": {
+        "amount": 2000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 86400,
+       "town_hall": 14
+      },
+      {
+       "level": 9,
+       "damage_or_effect": "425 damage over 4 tiles",
+       "build_cost": {
+        "amount": 3200000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 172800,
+       "town_hall": 15
+      },
+      {
+       "level": 10,
+       "damage_or_effect": "450 damage over 4 tiles",
+       "build_cost": {
+        "amount": 5500000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 216000,
+       "town_hall": 16
+      },
+      {
+       "level": 11,
+       "damage_or_effect": "475 damage over 4 tiles",
+       "build_cost": {
+        "amount": 7000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 259200,
+       "town_hall": 17
+      },
+      {
+       "level": 12,
+       "damage_or_effect": "490 damage over 4.2 tiles",
+       "build_cost": {
+        "amount": 9000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 432000,
+       "town_hall": 18
+      }
+     ]
+    },
+    {
+     "caption": "How many Giant Bombs you may place at each Town Hall",
+     "columns": [
+      "Town Hall",
+      "Available"
+     ],
+     "rows": [
+      [
+       "TH6",
+       "1"
+      ],
+      [
+       "TH7",
+       "2"
+      ],
+      [
+       "TH8",
+       "3"
+      ],
+      [
+       "TH9",
+       "4"
+      ],
+      [
+       "TH10",
+       "5"
+      ],
+      [
+       "TH11",
+       "5"
+      ],
+      [
+       "TH12",
+       "6"
+      ],
+      [
+       "TH13",
+       "6"
+      ],
+      [
+       "TH14",
+       "7"
+      ],
+      [
+       "TH15",
+       "7"
+      ],
+      [
+       "TH16",
+       "7"
+      ],
+      [
+       "TH17",
+       "8"
+      ],
+      [
+       "TH18",
+       "8"
+      ],
+      [
+       "TH19",
+       "8"
+      ]
+     ],
+     "records": [
+      {
+       "town_hall": "TH6",
+       "available": 1
+      },
+      {
+       "town_hall": "TH7",
+       "available": 2
+      },
+      {
+       "town_hall": "TH8",
+       "available": 3
+      },
+      {
+       "town_hall": "TH9",
+       "available": 4
+      },
+      {
+       "town_hall": "TH10",
+       "available": 5
+      },
+      {
+       "town_hall": "TH11",
+       "available": 5
+      },
+      {
+       "town_hall": "TH12",
+       "available": 6
+      },
+      {
+       "town_hall": "TH13",
+       "available": 6
+      },
+      {
+       "town_hall": "TH14",
+       "available": 7
+      },
+      {
+       "town_hall": "TH15",
+       "available": 7
+      },
+      {
+       "town_hall": "TH16",
+       "available": 7
+      },
+      {
+       "town_hall": "TH17",
+       "available": 8
+      },
+      {
+       "town_hall": "TH18",
+       "available": 8
+      },
+      {
+       "town_hall": "TH19",
+       "available": 8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Giga Bomb",
+   "slug": "giga-bomb",
+   "url": "https://goblinsfarm.com/wiki/traps/giga-bomb.html",
+   "facts": {
+    "Levels": "4",
+    "Size": "2x2",
+    "Triggers on": "Ground and air",
+    "Trigger radius": "3.5 tiles",
+    "Unlocked at": "Town Hall 17",
+    "Most you can place": "1"
+   },
+   "tables": [
+    {
+     "caption": "Giga Bomb stats by level",
+     "columns": [
+      "Level",
+      "Damage or effect",
+      "Build cost",
+      "Build time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,100 damage over 4.5 tiles",
+       "4,500,000 Gold",
+       "Instant",
+       "17"
+      ],
+      [
+       "2",
+       "1,200 damage over 4.5 tiles",
+       "8,500,000 Gold",
+       "4 d",
+       "17"
+      ],
+      [
+       "3",
+       "1,300 damage over 4.5 tiles",
+       "12,500,000 Gold",
+       "5 d",
+       "17"
+      ],
+      [
+       "4",
+       "1,400 damage over 4.5 tiles",
+       "14,000,000 Gold",
+       "7 d 12 h",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "damage_or_effect": "1,100 damage over 4.5 tiles",
+       "build_cost": {
+        "amount": 4500000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 0,
+       "town_hall": 17
+      },
+      {
+       "level": 2,
+       "damage_or_effect": "1,200 damage over 4.5 tiles",
+       "build_cost": {
+        "amount": 8500000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 345600,
+       "town_hall": 17
+      },
+      {
+       "level": 3,
+       "damage_or_effect": "1,300 damage over 4.5 tiles",
+       "build_cost": {
+        "amount": 12500000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 432000,
+       "town_hall": 17
+      },
+      {
+       "level": 4,
+       "damage_or_effect": "1,400 damage over 4.5 tiles",
+       "build_cost": {
+        "amount": 14000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 648000,
+       "town_hall": 18
+      }
+     ]
+    },
+    {
+     "caption": "How many Giga Bombs you may place at each Town Hall",
+     "columns": [
+      "Town Hall",
+      "Available"
+     ],
+     "rows": [
+      [
+       "TH17",
+       "1"
+      ],
+      [
+       "TH18",
+       "1"
+      ],
+      [
+       "TH19",
+       "1"
+      ]
+     ],
+     "records": [
+      {
+       "town_hall": "TH17",
+       "available": 1
+      },
+      {
+       "town_hall": "TH18",
+       "available": 1
+      },
+      {
+       "town_hall": "TH19",
+       "available": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Seeking Air Mine",
+   "slug": "seeking-air-mine",
+   "url": "https://goblinsfarm.com/wiki/traps/seeking-air-mine.html",
+   "facts": {
+    "Levels": "8",
+    "Size": "1x1",
+    "Triggers on": "Air only",
+    "Trigger radius": "4 tiles",
+    "Unlocked at": "Town Hall 7",
+    "Most you can place": "9"
+   },
+   "tables": [
+    {
+     "caption": "Seeking Air Mine stats by level",
+     "columns": [
+      "Level",
+      "Damage or effect",
+      "Build cost",
+      "Build time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,500 damage",
+       "12,000 Gold",
+       "Instant",
+       "1"
+      ],
+      [
+       "2",
+       "1,800 damage",
+       "600,000 Gold",
+       "6 h",
+       "9"
+      ],
+      [
+       "3",
+       "2,100 damage",
+       "1,200,000 Gold",
+       "12 h",
+       "10"
+      ],
+      [
+       "4",
+       "2,500 damage",
+       "2,500,000 Gold",
+       "1 d 12 h",
+       "13"
+      ],
+      [
+       "5",
+       "2,800 damage",
+       "5,000,000 Gold",
+       "2 d",
+       "15"
+      ],
+      [
+       "6",
+       "3,000 damage",
+       "6,500,000 Gold",
+       "3 d",
+       "16"
+      ],
+      [
+       "7",
+       "3,200 damage",
+       "7,500,000 Gold",
+       "4 d",
+       "17"
+      ],
+      [
+       "8",
+       "3,350 damage",
+       "11,500,000 Gold",
+       "7 d",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "damage_or_effect": "1,500 damage",
+       "build_cost": {
+        "amount": 12000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 0,
+       "town_hall": 1
+      },
+      {
+       "level": 2,
+       "damage_or_effect": "1,800 damage",
+       "build_cost": {
+        "amount": 600000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 21600,
+       "town_hall": 9
+      },
+      {
+       "level": 3,
+       "damage_or_effect": "2,100 damage",
+       "build_cost": {
+        "amount": 1200000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 43200,
+       "town_hall": 10
+      },
+      {
+       "level": 4,
+       "damage_or_effect": "2,500 damage",
+       "build_cost": {
+        "amount": 2500000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 129600,
+       "town_hall": 13
+      },
+      {
+       "level": 5,
+       "damage_or_effect": "2,800 damage",
+       "build_cost": {
+        "amount": 5000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 172800,
+       "town_hall": 15
+      },
+      {
+       "level": 6,
+       "damage_or_effect": "3,000 damage",
+       "build_cost": {
+        "amount": 6500000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 259200,
+       "town_hall": 16
+      },
+      {
+       "level": 7,
+       "damage_or_effect": "3,200 damage",
+       "build_cost": {
+        "amount": 7500000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 345600,
+       "town_hall": 17
+      },
+      {
+       "level": 8,
+       "damage_or_effect": "3,350 damage",
+       "build_cost": {
+        "amount": 11500000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 604800,
+       "town_hall": 18
+      }
+     ]
+    },
+    {
+     "caption": "How many Seeking Air Mines you may place at each Town Hall",
+     "columns": [
+      "Town Hall",
+      "Available"
+     ],
+     "rows": [
+      [
+       "TH7",
+       "1"
+      ],
+      [
+       "TH8",
+       "2"
+      ],
+      [
+       "TH9",
+       "4"
+      ],
+      [
+       "TH10",
+       "5"
+      ],
+      [
+       "TH11",
+       "5"
+      ],
+      [
+       "TH12",
+       "6"
+      ],
+      [
+       "TH13",
+       "7"
+      ],
+      [
+       "TH14",
+       "8"
+      ],
+      [
+       "TH15",
+       "8"
+      ],
+      [
+       "TH16",
+       "8"
+      ],
+      [
+       "TH17",
+       "9"
+      ],
+      [
+       "TH18",
+       "9"
+      ],
+      [
+       "TH19",
+       "9"
+      ]
+     ],
+     "records": [
+      {
+       "town_hall": "TH7",
+       "available": 1
+      },
+      {
+       "town_hall": "TH8",
+       "available": 2
+      },
+      {
+       "town_hall": "TH9",
+       "available": 4
+      },
+      {
+       "town_hall": "TH10",
+       "available": 5
+      },
+      {
+       "town_hall": "TH11",
+       "available": 5
+      },
+      {
+       "town_hall": "TH12",
+       "available": 6
+      },
+      {
+       "town_hall": "TH13",
+       "available": 7
+      },
+      {
+       "town_hall": "TH14",
+       "available": 8
+      },
+      {
+       "town_hall": "TH15",
+       "available": 8
+      },
+      {
+       "town_hall": "TH16",
+       "available": 8
+      },
+      {
+       "town_hall": "TH17",
+       "available": 9
+      },
+      {
+       "town_hall": "TH18",
+       "available": 9
+      },
+      {
+       "town_hall": "TH19",
+       "available": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Skeleton Trap",
+   "slug": "skeleton-trap",
+   "url": "https://goblinsfarm.com/wiki/traps/skeleton-trap.html",
+   "facts": {
+    "Levels": "6",
+    "Size": "1x1",
+    "Triggers on": "Ground only",
+    "Trigger radius": "5 tiles",
+    "Unlocked at": "Town Hall 8",
+    "Most you can place": "4"
+   },
+   "tables": [
+    {
+     "caption": "Skeleton Trap stats by level",
+     "columns": [
+      "Level",
+      "Damage or effect",
+      "Build cost",
+      "Build time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "Spawns 2 Trap Skeleton",
+       "6,000 Gold",
+       "Instant",
+       "1"
+      ],
+      [
+       "2",
+       "Spawns 3 Trap Skeleton",
+       "250,000 Gold",
+       "5 h",
+       "8"
+      ],
+      [
+       "3",
+       "Spawns 4 Trap Skeleton",
+       "400,000 Gold",
+       "8 h",
+       "9"
+      ],
+      [
+       "4",
+       "Spawns 5 Trap Skeleton",
+       "1,000,000 Gold",
+       "12 h",
+       "10"
+      ],
+      [
+       "5",
+       "Spawns 5 Trap Skeleton",
+       "10,500,000 Gold",
+       "5 d 12 h",
+       "18"
+      ],
+      [
+       "6",
+       "Spawns 6 Trap Skeleton",
+       "18,000,000 Gold",
+       "9 d",
+       "19"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "damage_or_effect": "Spawns 2 Trap Skeleton",
+       "build_cost": {
+        "amount": 6000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 0,
+       "town_hall": 1
+      },
+      {
+       "level": 2,
+       "damage_or_effect": "Spawns 3 Trap Skeleton",
+       "build_cost": {
+        "amount": 250000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 18000,
+       "town_hall": 8
+      },
+      {
+       "level": 3,
+       "damage_or_effect": "Spawns 4 Trap Skeleton",
+       "build_cost": {
+        "amount": 400000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 28800,
+       "town_hall": 9
+      },
+      {
+       "level": 4,
+       "damage_or_effect": "Spawns 5 Trap Skeleton",
+       "build_cost": {
+        "amount": 1000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 43200,
+       "town_hall": 10
+      },
+      {
+       "level": 5,
+       "damage_or_effect": "Spawns 5 Trap Skeleton",
+       "build_cost": {
+        "amount": 10500000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 475200,
+       "town_hall": 18
+      },
+      {
+       "level": 6,
+       "damage_or_effect": "Spawns 6 Trap Skeleton",
+       "build_cost": {
+        "amount": 18000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 777600,
+       "town_hall": 19
+      }
+     ]
+    },
+    {
+     "caption": "How many Skeleton Traps you may place at each Town Hall",
+     "columns": [
+      "Town Hall",
+      "Available"
+     ],
+     "rows": [
+      [
+       "TH8",
+       "2"
+      ],
+      [
+       "TH9",
+       "2"
+      ],
+      [
+       "TH10",
+       "3"
+      ],
+      [
+       "TH11",
+       "3"
+      ],
+      [
+       "TH12",
+       "3"
+      ],
+      [
+       "TH13",
+       "3"
+      ],
+      [
+       "TH14",
+       "4"
+      ],
+      [
+       "TH15",
+       "4"
+      ],
+      [
+       "TH16",
+       "4"
+      ],
+      [
+       "TH17",
+       "4"
+      ],
+      [
+       "TH18",
+       "4"
+      ],
+      [
+       "TH19",
+       "4"
+      ]
+     ],
+     "records": [
+      {
+       "town_hall": "TH8",
+       "available": 2
+      },
+      {
+       "town_hall": "TH9",
+       "available": 2
+      },
+      {
+       "town_hall": "TH10",
+       "available": 3
+      },
+      {
+       "town_hall": "TH11",
+       "available": 3
+      },
+      {
+       "town_hall": "TH12",
+       "available": 3
+      },
+      {
+       "town_hall": "TH13",
+       "available": 3
+      },
+      {
+       "town_hall": "TH14",
+       "available": 4
+      },
+      {
+       "town_hall": "TH15",
+       "available": 4
+      },
+      {
+       "town_hall": "TH16",
+       "available": 4
+      },
+      {
+       "town_hall": "TH17",
+       "available": 4
+      },
+      {
+       "town_hall": "TH18",
+       "available": 4
+      },
+      {
+       "town_hall": "TH19",
+       "available": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Spring Trap",
+   "slug": "spring-trap",
+   "url": "https://goblinsfarm.com/wiki/traps/spring-trap.html",
+   "facts": {
+    "Levels": "14",
+    "Size": "1x1",
+    "Triggers on": "Ground only",
+    "Trigger radius": "1 tiles",
+    "Unlocked at": "Town Hall 4",
+    "Most you can place": "10"
+   },
+   "tables": [
+    {
+     "caption": "Spring Trap stats by level",
+     "columns": [
+      "Level",
+      "Damage or effect",
+      "Build cost",
+      "Build time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "2,000 Gold",
+       "Instant",
+       "1"
+      ],
+      [
+       "2",
+       "250 damage",
+       "130,000 Gold",
+       "1 h",
+       "7"
+      ],
+      [
+       "3",
+       "300 damage",
+       "240,000 Gold",
+       "2 h",
+       "8"
+      ],
+      [
+       "4",
+       "350 damage",
+       "350,000 Gold",
+       "3 h",
+       "9"
+      ],
+      [
+       "5",
+       "400 damage",
+       "800,000 Gold",
+       "4 h",
+       "10"
+      ],
+      [
+       "6",
+       "500 damage",
+       "1,000,000 Gold",
+       "6 h",
+       "11"
+      ],
+      [
+       "7",
+       "600 damage",
+       "1,700,000 Gold",
+       "8 h",
+       "12"
+      ],
+      [
+       "8",
+       "750 damage",
+       "2,000,000 Gold",
+       "12 h",
+       "13"
+      ],
+      [
+       "9",
+       "900 damage",
+       "3,000,000 Gold",
+       "18 h",
+       "14"
+      ],
+      [
+       "10",
+       "1,050 damage",
+       "4,000,000 Gold",
+       "1 d",
+       "15"
+      ],
+      [
+       "11",
+       "1,200 damage",
+       "6,000,000 Gold",
+       "2 d",
+       "16"
+      ],
+      [
+       "12",
+       "1,300 damage",
+       "7,000,000 Gold",
+       "2 d 12 h",
+       "17"
+      ],
+      [
+       "13",
+       "1,400 damage",
+       "9,500,000 Gold",
+       "5 d",
+       "18"
+      ],
+      [
+       "14",
+       "1,500 damage",
+       "17,000,000 Gold",
+       "8 d",
+       "19"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "damage_or_effect": null,
+       "build_cost": {
+        "amount": 2000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 0,
+       "town_hall": 1
+      },
+      {
+       "level": 2,
+       "damage_or_effect": "250 damage",
+       "build_cost": {
+        "amount": 130000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 3600,
+       "town_hall": 7
+      },
+      {
+       "level": 3,
+       "damage_or_effect": "300 damage",
+       "build_cost": {
+        "amount": 240000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 7200,
+       "town_hall": 8
+      },
+      {
+       "level": 4,
+       "damage_or_effect": "350 damage",
+       "build_cost": {
+        "amount": 350000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 10800,
+       "town_hall": 9
+      },
+      {
+       "level": 5,
+       "damage_or_effect": "400 damage",
+       "build_cost": {
+        "amount": 800000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 14400,
+       "town_hall": 10
+      },
+      {
+       "level": 6,
+       "damage_or_effect": "500 damage",
+       "build_cost": {
+        "amount": 1000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 21600,
+       "town_hall": 11
+      },
+      {
+       "level": 7,
+       "damage_or_effect": "600 damage",
+       "build_cost": {
+        "amount": 1700000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 28800,
+       "town_hall": 12
+      },
+      {
+       "level": 8,
+       "damage_or_effect": "750 damage",
+       "build_cost": {
+        "amount": 2000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 43200,
+       "town_hall": 13
+      },
+      {
+       "level": 9,
+       "damage_or_effect": "900 damage",
+       "build_cost": {
+        "amount": 3000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 64800,
+       "town_hall": 14
+      },
+      {
+       "level": 10,
+       "damage_or_effect": "1,050 damage",
+       "build_cost": {
+        "amount": 4000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 86400,
+       "town_hall": 15
+      },
+      {
+       "level": 11,
+       "damage_or_effect": "1,200 damage",
+       "build_cost": {
+        "amount": 6000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 172800,
+       "town_hall": 16
+      },
+      {
+       "level": 12,
+       "damage_or_effect": "1,300 damage",
+       "build_cost": {
+        "amount": 7000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 216000,
+       "town_hall": 17
+      },
+      {
+       "level": 13,
+       "damage_or_effect": "1,400 damage",
+       "build_cost": {
+        "amount": 9500000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 432000,
+       "town_hall": 18
+      },
+      {
+       "level": 14,
+       "damage_or_effect": "1,500 damage",
+       "build_cost": {
+        "amount": 17000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 691200,
+       "town_hall": 19
+      }
+     ]
+    },
+    {
+     "caption": "How many Spring Traps you may place at each Town Hall",
+     "columns": [
+      "Town Hall",
+      "Available"
+     ],
+     "rows": [
+      [
+       "TH4",
+       "2"
+      ],
+      [
+       "TH5",
+       "2"
+      ],
+      [
+       "TH6",
+       "4"
+      ],
+      [
+       "TH7",
+       "4"
+      ],
+      [
+       "TH8",
+       "6"
+      ],
+      [
+       "TH9",
+       "6"
+      ],
+      [
+       "TH10",
+       "6"
+      ],
+      [
+       "TH11",
+       "6"
+      ],
+      [
+       "TH12",
+       "8"
+      ],
+      [
+       "TH13",
+       "9"
+      ],
+      [
+       "TH14",
+       "9"
+      ],
+      [
+       "TH15",
+       "9"
+      ],
+      [
+       "TH16",
+       "9"
+      ],
+      [
+       "TH17",
+       "9"
+      ],
+      [
+       "TH18",
+       "9"
+      ],
+      [
+       "TH19",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "town_hall": "TH4",
+       "available": 2
+      },
+      {
+       "town_hall": "TH5",
+       "available": 2
+      },
+      {
+       "town_hall": "TH6",
+       "available": 4
+      },
+      {
+       "town_hall": "TH7",
+       "available": 4
+      },
+      {
+       "town_hall": "TH8",
+       "available": 6
+      },
+      {
+       "town_hall": "TH9",
+       "available": 6
+      },
+      {
+       "town_hall": "TH10",
+       "available": 6
+      },
+      {
+       "town_hall": "TH11",
+       "available": 6
+      },
+      {
+       "town_hall": "TH12",
+       "available": 8
+      },
+      {
+       "town_hall": "TH13",
+       "available": 9
+      },
+      {
+       "town_hall": "TH14",
+       "available": 9
+      },
+      {
+       "town_hall": "TH15",
+       "available": 9
+      },
+      {
+       "town_hall": "TH16",
+       "available": 9
+      },
+      {
+       "town_hall": "TH17",
+       "available": 9
+      },
+      {
+       "town_hall": "TH18",
+       "available": 9
+      },
+      {
+       "town_hall": "TH19",
+       "available": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tornado Trap",
+   "slug": "tornado-trap",
+   "url": "https://goblinsfarm.com/wiki/traps/tornado-trap.html",
+   "facts": {
+    "Levels": "3",
+    "Size": "1x1",
+    "Triggers on": "Ground and air",
+    "Trigger radius": "3 tiles",
+    "Unlocked at": "Town Hall 11",
+    "Most you can place": "1"
+   },
+   "tables": [
+    {
+     "caption": "Tornado Trap stats by level",
+     "columns": [
+      "Level",
+      "Damage or effect",
+      "Build cost",
+      "Build time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "5s effect",
+       "1,000,000 Gold",
+       "Instant",
+       "11"
+      ],
+      [
+       "2",
+       "6s effect",
+       "2,000,000 Gold",
+       "1 d",
+       "11"
+      ],
+      [
+       "3",
+       "7s effect",
+       "2,500,000 Gold",
+       "2 d",
+       "12"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "damage_or_effect": "5s effect",
+       "build_cost": {
+        "amount": 1000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 0,
+       "town_hall": 11
+      },
+      {
+       "level": 2,
+       "damage_or_effect": "6s effect",
+       "build_cost": {
+        "amount": 2000000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 86400,
+       "town_hall": 11
+      },
+      {
+       "level": 3,
+       "damage_or_effect": "7s effect",
+       "build_cost": {
+        "amount": 2500000,
+        "resource": "Gold"
+       },
+       "build_time_seconds": 172800,
+       "town_hall": 12
+      }
+     ]
+    },
+    {
+     "caption": "How many Tornado Traps you may place at each Town Hall",
+     "columns": [
+      "Town Hall",
+      "Available"
+     ],
+     "rows": [
+      [
+       "TH11",
+       "1"
+      ],
+      [
+       "TH12",
+       "1"
+      ],
+      [
+       "TH13",
+       "1"
+      ],
+      [
+       "TH14",
+       "1"
+      ],
+      [
+       "TH15",
+       "1"
+      ],
+      [
+       "TH16",
+       "1"
+      ],
+      [
+       "TH17",
+       "1"
+      ],
+      [
+       "TH18",
+       "1"
+      ],
+      [
+       "TH19",
+       "1"
+      ]
+     ],
+     "records": [
+      {
+       "town_hall": "TH11",
+       "available": 1
+      },
+      {
+       "town_hall": "TH12",
+       "available": 1
+      },
+      {
+       "town_hall": "TH13",
+       "available": 1
+      },
+      {
+       "town_hall": "TH14",
+       "available": 1
+      },
+      {
+       "town_hall": "TH15",
+       "available": 1
+      },
+      {
+       "town_hall": "TH16",
+       "available": 1
+      },
+      {
+       "town_hall": "TH17",
+       "available": 1
+      },
+      {
+       "town_hall": "TH18",
+       "available": 1
+      },
+      {
+       "town_hall": "TH19",
+       "available": 1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "game_build": "19.32.5",
+ "collections": [
+  {
+   "collection": "troops",
+   "file": "data/troops.json",
+   "entries": 58,
+   "wiki": "https://goblinsfarm.com/wiki/troops/"
+  },
+  {
+   "collection": "squads",
+   "file": "data/squads.json",
+   "entries": 12,
+   "wiki": "https://goblinsfarm.com/wiki/squads/"
+  },
+  {
+   "collection": "spells",
+   "file": "data/spells.json",
+   "entries": 19,
+   "wiki": "https://goblinsfarm.com/wiki/spells/"
+  },
+  {
+   "collection": "heroes",
+   "file": "data/heroes.json",
+   "entries": 6,
+   "wiki": "https://goblinsfarm.com/wiki/heroes/"
+  },
+  {
+   "collection": "equipment",
+   "file": "data/equipment.json",
+   "entries": 45,
+   "wiki": "https://goblinsfarm.com/wiki/equipment/"
+  },
+  {
+   "collection": "pets",
+   "file": "data/pets.json",
+   "entries": 12,
+   "wiki": "https://goblinsfarm.com/wiki/pets/"
+  },
+  {
+   "collection": "buildings",
+   "file": "data/buildings.json",
+   "entries": 45,
+   "wiki": "https://goblinsfarm.com/wiki/buildings/"
+  },
+  {
+   "collection": "traps",
+   "file": "data/traps.json",
+   "entries": 8,
+   "wiki": "https://goblinsfarm.com/wiki/traps/"
+  },
+  {
+   "collection": "guardians",
+   "file": "data/guardians.json",
+   "entries": 3,
+   "wiki": "https://goblinsfarm.com/wiki/guardians/"
+  },
+  {
+   "collection": "townhalls",
+   "file": "data/townhalls.json",
+   "entries": 19,
+   "wiki": "https://goblinsfarm.com/wiki/town-hall/"
+  },
+  {
+   "collection": "bb_troops",
+   "file": "data/bb_troops.json",
+   "entries": 12,
+   "wiki": "https://goblinsfarm.com/wiki/builder-base/troops/"
+  },
+  {
+   "collection": "bb_buildings",
+   "file": "data/bb_buildings.json",
+   "entries": 31,
+   "wiki": "https://goblinsfarm.com/wiki/builder-base/buildings/"
+  },
+  {
+   "collection": "capital_troops",
+   "file": "data/capital_troops.json",
+   "entries": 18,
+   "wiki": "https://goblinsfarm.com/wiki/clan-capital/troops/"
+  },
+  {
+   "collection": "capital_spells",
+   "file": "data/capital_spells.json",
+   "entries": 7,
+   "wiki": "https://goblinsfarm.com/wiki/clan-capital/spells/"
+  },
+  {
+   "collection": "capital_buildings",
+   "file": "data/capital_buildings.json",
+   "entries": 50,
+   "wiki": "https://goblinsfarm.com/wiki/clan-capital/buildings/"
+  },
+  {
+   "collection": "capital_districts",
+   "file": "data/capital_districts.json",
+   "entries": 9,
+   "wiki": "https://goblinsfarm.com/wiki/clan-capital/districts/"
+  }
+ ],
+ "entries": 354,
+ "upgrade_costs": "data/upgrade_costs.json",
+ "site": "https://goblinsfarm.com/wiki/"
+}

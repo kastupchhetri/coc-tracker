@@ -1,0 +1,107 @@
+{
+ "collection": "capital_districts",
+ "game_build": "19.32.5",
+ "read_on": "2026-11-27",
+ "wiki": "https://goblinsfarm.com/wiki/clan-capital/districts/",
+ "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
+ "entries": [
+  {
+   "name": "Capital Peak",
+   "slug": "capital-peak",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/districts/capital-peak.html",
+   "facts": {
+    "Village": "Clan Capital",
+    "Unlocked at": "Capital Hall 1"
+   },
+   "tables": []
+  },
+  {
+   "name": "Barbarian Camp",
+   "slug": "barbarian-camp",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/districts/barbarian-camp.html",
+   "facts": {
+    "Village": "Clan Capital",
+    "Unlocked at": "Capital Hall 2",
+    "Capital Hall per district level": "2"
+   },
+   "tables": []
+  },
+  {
+   "name": "Wizard Valley",
+   "slug": "wizard-valley",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/districts/wizard-valley.html",
+   "facts": {
+    "Village": "Clan Capital",
+    "Unlocked at": "Capital Hall 3",
+    "Capital Hall per district level": "3"
+   },
+   "tables": []
+  },
+  {
+   "name": "Balloon Lagoon",
+   "slug": "balloon-lagoon",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/districts/balloon-lagoon.html",
+   "facts": {
+    "Village": "Clan Capital",
+    "Unlocked at": "Capital Hall 4",
+    "Capital Hall per district level": "4"
+   },
+   "tables": []
+  },
+  {
+   "name": "Builder's Workshop",
+   "slug": "builders-workshop",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/districts/builders-workshop.html",
+   "facts": {
+    "Village": "Clan Capital",
+    "Unlocked at": "Capital Hall 5",
+    "Capital Hall per district level": "5"
+   },
+   "tables": []
+  },
+  {
+   "name": "Dragon Cliffs",
+   "slug": "dragon-cliffs",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/districts/dragon-cliffs.html",
+   "facts": {
+    "Village": "Clan Capital",
+    "Unlocked at": "Capital Hall 6",
+    "Capital Hall per district level": "6"
+   },
+   "tables": []
+  },
+  {
+   "name": "Golem Quarry",
+   "slug": "golem-quarry",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/districts/golem-quarry.html",
+   "facts": {
+    "Village": "Clan Capital",
+    "Unlocked at": "Capital Hall 7",
+    "Capital Hall per district level": "7"
+   },
+   "tables": []
+  },
+  {
+   "name": "Skeleton Park",
+   "slug": "skeleton-park",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/districts/skeleton-park.html",
+   "facts": {
+    "Village": "Clan Capital",
+    "Unlocked at": "Capital Hall 8",
+    "Capital Hall per district level": "8"
+   },
+   "tables": []
+  },
+  {
+   "name": "Goblin Mines",
+   "slug": "goblin-mines",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/districts/goblin-mines.html",
+   "facts": {
+    "Village": "Clan Capital",
+    "Unlocked at": "Capital Hall 9",
+    "Capital Hall per district level": "9"
+   },
+   "tables": []
+  }
+ ]
+}

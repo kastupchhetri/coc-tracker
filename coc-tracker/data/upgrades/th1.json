@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "townHall": 1,
+  "name": "Town Hall 1 upgrades",
+  "source": null,
+  "categories": [
+    {
+      "id": "building",
+      "label": "Buildings"
+    },
+    {
+      "id": "trap",
+      "label": "Traps"
+    },
+    {
+      "id": "troop",
+      "label": "Troops"
+    },
+    {
+      "id": "spell",
+      "label": "Spells"
+    },
+    {
+      "id": "hero",
+      "label": "Heroes"
+    },
+    {
+      "id": "pet",
+      "label": "Pets"
+    },
+    {
+      "id": "siege",
+      "label": "Siege Machines"
+    }
+  ],
+  "maxLevels": [
+    {
+      "id": "army-camp",
+      "name": "Army Camp",
+      "type": "building",
+      "maxLevel": 1,
+      "unlockTH": 1,
+      "copies": 1
+    },
+    {
+      "id": "barracks",
+      "name": "Barracks",
+      "type": "building",
+      "maxLevel": 1,
+      "unlockTH": 1,
+      "copies": 1
+    },
+    {
+      "id": "builders-hut",
+      "name": "Builder's Hut",
+      "type": "building",
+      "maxLevel": 1,
+      "unlockTH": 1,
+      "copies": 5
+    },
+    {
+      "id": "cannon",
+      "name": "Cannon",
+      "type": "building",
+      "maxLevel": 1,
+      "unlockTH": 1,
+      "copies": 1
+    },
+    {
+      "id": "elixir-collector",
+      "name": "Elixir Collector",
+      "type": "building",
+      "maxLevel": 1,
+      "unlockTH": 1,
+      "copies": 1
+    },
+    {
+      "id": "elixir-storage",
+      "name": "Elixir Storage",
+      "type": "building",
+      "maxLevel": 1,
+      "unlockTH": 1,
+      "copies": 1
+    },
+    {
+      "id": "gold-mine",
+      "name": "Gold Mine",
+      "type": "building",
+      "maxLevel": 1,
+      "unlockTH": 1,
+      "copies": 1
+    },
+    {
+      "id": "gold-storage",
+      "name": "Gold Storage",
+      "type": "building",
+      "maxLevel": 1,
+      "unlockTH": 1,
+      "copies": 1
+    },
+    {
+      "id": "barbarian",
+      "name": "Barbarian",
+      "type": "troop",
+      "maxLevel": 1,
+      "unlockTH": 1
+    },
+    {
+      "id": "town-hall",
+      "name": "Town Hall",
+      "type": "building",
+      "maxLevel": 1,
+      "unlockTH": 1,
+      "copies": 1
+    }
+  ],
+  "upgrades": [],
+  "sources": [
+    {
+      "id": "goblinsfarm-buildings",
+      "name": "Goblins Farm — buildings",
+      "url": "https://goblinsfarm.com/wiki/buildings/",
+      "retrievedAt": "2026-11-27"
+    },
+    {
+      "id": "goblinsfarm-traps",
+      "name": "Goblins Farm — traps",
+      "url": "https://goblinsfarm.com/wiki/traps/",
+      "retrievedAt": "2026-11-27"
+    },
+    {
+      "id": "goblinsfarm-troops",
+      "name": "Goblins Farm — troops",
+      "url": "https://goblinsfarm.com/wiki/troops/",
+      "retrievedAt": "2026-11-27"
+    },
+    {
+      "id": "goblinsfarm-spells",
+      "name": "Goblins Farm — spells",
+      "url": "https://goblinsfarm.com/wiki/spells/",
+      "retrievedAt": "2026-11-27"
+    },
+    {
+      "id": "goblinsfarm-heroes",
+      "name": "Goblins Farm — heroes",
+      "url": "https://goblinsfarm.com/wiki/heroes/",
+      "retrievedAt": "2026-11-27"
+    },
+    {
+      "id": "goblinsfarm-pets",
+      "name": "Goblins Farm — pets",
+      "url": "https://goblinsfarm.com/wiki/pets/",
+      "retrievedAt": "2026-11-27"
+    },
+    {
+      "id": "goblinsfarm-upgrade-costs",
+      "name": "Goblins Farm — upgrade cost calculator data",
+      "url": "https://goblinsfarm.com/tools/upgrade-calculator/",
+      "retrievedAt": null
+    }
+  ],
+  "verifiedAt": null
+}

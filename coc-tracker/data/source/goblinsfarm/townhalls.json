@@ -1,0 +1,1301 @@
+{
+ "collection": "townhalls",
+ "game_build": "19.32.5",
+ "read_on": "2026-11-27",
+ "wiki": "https://goblinsfarm.com/wiki/town-hall/",
+ "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
+ "entries": [
+  {
+   "name": "Town Hall 1",
+   "slug": "town-hall-1",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-1.html",
+   "facts": {
+    "Upgrade cost": "0 Gold",
+    "Upgrade time": "Instant",
+    "Hitpoints": "400",
+    "Gold capacity": "1,000",
+    "Elixir capacity": "1,000",
+    "Dark Elixir capacity": "—",
+    "Attack cost": "5"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 1 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "20%",
+       "200,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "6%",
+       "2,000"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "200,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "0"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "20%",
+       "maximum_per_attack": 200000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "6%",
+       "maximum_per_attack": 2000
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 200000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 2",
+   "slug": "town-hall-2",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-2.html",
+   "facts": {
+    "Upgrade cost": "1,000 Gold",
+    "Upgrade time": "10 s",
+    "Hitpoints": "800",
+    "Gold capacity": "2,500",
+    "Elixir capacity": "2,500",
+    "Dark Elixir capacity": "—",
+    "Attack cost": "10"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 2 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "20%",
+       "200,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "6%",
+       "2,000"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "200,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "0"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "20%",
+       "maximum_per_attack": 200000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "6%",
+       "maximum_per_attack": 2000
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 200000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 3",
+   "slug": "town-hall-3",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-3.html",
+   "facts": {
+    "Upgrade cost": "4,000 Gold",
+    "Upgrade time": "30 m",
+    "Hitpoints": "1,600",
+    "Gold capacity": "10,000",
+    "Elixir capacity": "10,000",
+    "Dark Elixir capacity": "—",
+    "Attack cost": "50"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 3 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "20%",
+       "200,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "6%",
+       "2,000"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "200,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "0"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "20%",
+       "maximum_per_attack": 200000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "6%",
+       "maximum_per_attack": 2000
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 200000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 4",
+   "slug": "town-hall-4",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-4.html",
+   "facts": {
+    "Upgrade cost": "25,000 Gold",
+    "Upgrade time": "3 h",
+    "Hitpoints": "2,000",
+    "Gold capacity": "50,000",
+    "Elixir capacity": "50,000",
+    "Dark Elixir capacity": "—",
+    "Attack cost": "100"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 4 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "20%",
+       "200,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "6%",
+       "2,000"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "200,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "0"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "20%",
+       "maximum_per_attack": 200000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "6%",
+       "maximum_per_attack": 2000
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 200000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 5",
+   "slug": "town-hall-5",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-5.html",
+   "facts": {
+    "Upgrade cost": "150,000 Gold",
+    "Upgrade time": "6 h",
+    "Hitpoints": "2,400",
+    "Gold capacity": "100,000",
+    "Elixir capacity": "100,000",
+    "Dark Elixir capacity": "—",
+    "Attack cost": "150"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 5 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "20%",
+       "200,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "6%",
+       "2,000"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "600,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "0"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "20%",
+       "maximum_per_attack": 200000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "6%",
+       "maximum_per_attack": 2000
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 600000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 6",
+   "slug": "town-hall-6",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-6.html",
+   "facts": {
+    "Upgrade cost": "500,000 Gold",
+    "Upgrade time": "12 h",
+    "Hitpoints": "2,800",
+    "Gold capacity": "300,000",
+    "Elixir capacity": "300,000",
+    "Dark Elixir capacity": "—",
+    "Attack cost": "250"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 6 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "20%",
+       "200,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "6%",
+       "2,000"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "1,000,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "0"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "20%",
+       "maximum_per_attack": 200000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "6%",
+       "maximum_per_attack": 2000
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 1000000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 7",
+   "slug": "town-hall-7",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-7.html",
+   "facts": {
+    "Upgrade cost": "1,000,000 Gold",
+    "Upgrade time": "18 h",
+    "Hitpoints": "3,300",
+    "Gold capacity": "500,000",
+    "Elixir capacity": "500,000",
+    "Dark Elixir capacity": "2,500",
+    "Attack cost": "350"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 7 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "18%",
+       "360,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "6%",
+       "2,000"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "1,400,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "2,800"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "18%",
+       "maximum_per_attack": 360000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "6%",
+       "maximum_per_attack": 2000
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 1400000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 2800
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 8",
+   "slug": "town-hall-8",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-8.html",
+   "facts": {
+    "Upgrade cost": "2,000,000 Gold",
+    "Upgrade time": "1 d",
+    "Hitpoints": "3,900",
+    "Gold capacity": "750,000",
+    "Elixir capacity": "750,000",
+    "Dark Elixir capacity": "5,000",
+    "Attack cost": "550"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 8 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "16%",
+       "480,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "6%",
+       "2,400"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "1,600,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "3,200"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "16%",
+       "maximum_per_attack": 480000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "6%",
+       "maximum_per_attack": 2400
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 1600000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 3200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 9",
+   "slug": "town-hall-9",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-9.html",
+   "facts": {
+    "Upgrade cost": "2,500,000 Gold",
+    "Upgrade time": "2 d",
+    "Hitpoints": "4,600",
+    "Gold capacity": "1,000,000",
+    "Elixir capacity": "1,000,000",
+    "Dark Elixir capacity": "10,000",
+    "Attack cost": "750"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 9 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "14%",
+       "560,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "5%",
+       "4,700"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "1,800,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "3,600"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "14%",
+       "maximum_per_attack": 560000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "5%",
+       "maximum_per_attack": 4700
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 1800000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 3600
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 10",
+   "slug": "town-hall-10",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-10.html",
+   "facts": {
+    "Upgrade cost": "3,500,000 Gold",
+    "Upgrade time": "3 d",
+    "Hitpoints": "5,500",
+    "Gold capacity": "1,500,000",
+    "Elixir capacity": "1,500,000",
+    "Dark Elixir capacity": "20,000",
+    "Attack cost": "900"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 10 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "14%",
+       "595,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "5%",
+       "5,000"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "2,000,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "4,000"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "14%",
+       "maximum_per_attack": 595000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "5%",
+       "maximum_per_attack": 5000
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 2000000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 4000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 11",
+   "slug": "town-hall-11",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-11.html",
+   "facts": {
+    "Upgrade cost": "4,000,000 Gold",
+    "Upgrade time": "5 d",
+    "Hitpoints": "6,800",
+    "Gold capacity": "2,000,000",
+    "Elixir capacity": "2,000,000",
+    "Dark Elixir capacity": "20,000",
+    "Attack cost": "1,000"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 11 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "14%",
+       "700,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "5%",
+       "5,500"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "2,200,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "4,400"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "14%",
+       "maximum_per_attack": 700000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "5%",
+       "maximum_per_attack": 5500
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 2200000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 4400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 12",
+   "slug": "town-hall-12",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-12.html",
+   "facts": {
+    "Upgrade cost": "6,000,000 Gold",
+    "Upgrade time": "6 d",
+    "Hitpoints": "7,500",
+    "Gold capacity": "2,000,000",
+    "Elixir capacity": "2,000,000",
+    "Dark Elixir capacity": "20,000",
+    "Attack cost": "1,100"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 12 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "14%",
+       "980,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "5%",
+       "6,000"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "2,400,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "4,800"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "14%",
+       "maximum_per_attack": 980000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "5%",
+       "maximum_per_attack": 6000
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 2400000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 4800
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 13",
+   "slug": "town-hall-13",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-13.html",
+   "facts": {
+    "Upgrade cost": "9,000,000 Gold",
+    "Upgrade time": "6 d 12 h",
+    "Hitpoints": "8,200",
+    "Gold capacity": "2,000,000",
+    "Elixir capacity": "2,000,000",
+    "Dark Elixir capacity": "20,000",
+    "Attack cost": "1,200"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 13 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "14%",
+       "1,260,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "5%",
+       "7,500"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "2,600,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "5,200"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "14%",
+       "maximum_per_attack": 1260000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "5%",
+       "maximum_per_attack": 7500
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 2600000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 5200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 14",
+   "slug": "town-hall-14",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-14.html",
+   "facts": {
+    "Upgrade cost": "11,500,000 Gold",
+    "Upgrade time": "7 d",
+    "Hitpoints": "8,900",
+    "Gold capacity": "3,000,000",
+    "Elixir capacity": "3,000,000",
+    "Dark Elixir capacity": "30,000",
+    "Attack cost": "1,300"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 14 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "14%",
+       "1,400,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "5%",
+       "8,700"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "2,800,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "5,600"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "14%",
+       "maximum_per_attack": 1400000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "5%",
+       "maximum_per_attack": 8700
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 2800000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 5600
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 15",
+   "slug": "town-hall-15",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-15.html",
+   "facts": {
+    "Upgrade cost": "13,000,000 Gold",
+    "Upgrade time": "7 d 12 h",
+    "Hitpoints": "9,600",
+    "Gold capacity": "3,000,000",
+    "Elixir capacity": "3,000,000",
+    "Dark Elixir capacity": "30,000",
+    "Attack cost": "1,400"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 15 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "14%",
+       "1,540,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "5%",
+       "9,200"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "3,000,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "6,000"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "14%",
+       "maximum_per_attack": 1540000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "5%",
+       "maximum_per_attack": 9200
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 3000000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 6000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 16",
+   "slug": "town-hall-16",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-16.html",
+   "facts": {
+    "Upgrade cost": "15,000,000 Gold",
+    "Upgrade time": "8 d 12 h",
+    "Hitpoints": "10,000",
+    "Gold capacity": "4,000,000",
+    "Elixir capacity": "4,000,000",
+    "Dark Elixir capacity": "40,000",
+    "Attack cost": "1,500"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 16 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "14%",
+       "1,610,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "5%",
+       "9,500"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "3,200,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "6,400"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "14%",
+       "maximum_per_attack": 1610000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "5%",
+       "maximum_per_attack": 9500
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 3200000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 6400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 17",
+   "slug": "town-hall-17",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-17.html",
+   "facts": {
+    "Upgrade cost": "16,000,000 Gold",
+    "Upgrade time": "9 d 12 h",
+    "Hitpoints": "10,400",
+    "Gold capacity": "4,000,000",
+    "Elixir capacity": "4,000,000",
+    "Dark Elixir capacity": "40,000",
+    "Attack cost": "1,600"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 17 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "14%",
+       "1,680,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "5%",
+       "9,800"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "3,400,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "6,800"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "14%",
+       "maximum_per_attack": 1680000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "5%",
+       "maximum_per_attack": 9800
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 3400000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 6800
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 18",
+   "slug": "town-hall-18",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-18.html",
+   "facts": {
+    "Upgrade cost": "20,000,000 Gold",
+    "Upgrade time": "10 d",
+    "Hitpoints": "10,800",
+    "Gold capacity": "5,000,000",
+    "Elixir capacity": "5,000,000",
+    "Dark Elixir capacity": "50,000",
+    "Attack cost": "1,700"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 18 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "14%",
+       "1,750,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "5%",
+       "10,100"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "3,600,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "6,800"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "14%",
+       "maximum_per_attack": 1750000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "5%",
+       "maximum_per_attack": 10100
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 3600000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 6800
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Town Hall 19",
+   "slug": "town-hall-19",
+   "url": "https://goblinsfarm.com/wiki/town-hall/town-hall-19.html",
+   "facts": {
+    "Upgrade cost": "27,000,000 Gold",
+    "Upgrade time": "13 d",
+    "Hitpoints": "11,200",
+    "Gold capacity": "5,000,000",
+    "Elixir capacity": "5,000,000",
+    "Dark Elixir capacity": "50,000",
+    "Attack cost": "1,800"
+   },
+   "tables": [
+    {
+     "caption": "Loot an attacker can take from a Town Hall 19 village",
+     "columns": [
+      "Resource",
+      "Share of storage",
+      "Maximum per attack"
+     ],
+     "rows": [
+      [
+       "Gold and Elixir from storages",
+       "14%",
+       "1,820,000"
+      ],
+      [
+       "Dark Elixir from storage",
+       "5%",
+       "10,400"
+      ],
+      [
+       "Gold and Elixir from the Treasury",
+       "—",
+       "3,600,000"
+      ],
+      [
+       "Dark Elixir from the Treasury",
+       "—",
+       "6,800"
+      ]
+     ],
+     "records": [
+      {
+       "resource": "Gold and Elixir from storages",
+       "share_of_storage": "14%",
+       "maximum_per_attack": 1820000
+      },
+      {
+       "resource": "Dark Elixir from storage",
+       "share_of_storage": "5%",
+       "maximum_per_attack": 10400
+      },
+      {
+       "resource": "Gold and Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 3600000
+      },
+      {
+       "resource": "Dark Elixir from the Treasury",
+       "share_of_storage": null,
+       "maximum_per_attack": 6800
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

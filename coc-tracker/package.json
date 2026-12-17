@@ -7,6 +7,7 @@
   "scripts": {
     "start": "python3 -m http.server 8080",
     "test": "node tests/run.mjs",
-    "check-data": "node tools/check-data.mjs"
+    "check-data": "node tools/check-data.mjs",
+    "generate-data": "node tools/generate-upgrades.mjs"
   }
 }

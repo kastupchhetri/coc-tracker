@@ -1,0 +1,3385 @@
+{
+ "collection": "pets",
+ "game_build": "19.32.5",
+ "read_on": "2026-11-27",
+ "wiki": "https://goblinsfarm.com/wiki/pets/",
+ "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
+ "entries": [
+  {
+   "name": "Angry Jelly",
+   "slug": "angry-jelly",
+   "url": "https://goblinsfarm.com/wiki/pets/angry-jelly.html",
+   "facts": {
+    "Unlocked at": "Pet House 10",
+    "Town Hall": "Town Hall 16",
+    "Levels": "15",
+    "Housing space": "20",
+    "Targets": "Ground and air",
+    "Range": "5 tiles",
+    "Moves": "Air"
+   },
+   "tables": [
+    {
+     "caption": "Angry Jelly stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,450",
+       "112",
+       "—",
+       "—",
+       "16"
+      ],
+      [
+       "2",
+       "1,525",
+       "121",
+       "150,000 Dark Elixir",
+       "3 d",
+       "16"
+      ],
+      [
+       "3",
+       "1,600",
+       "130",
+       "160,000 Dark Elixir",
+       "4 d",
+       "16"
+      ],
+      [
+       "4",
+       "1,675",
+       "139",
+       "170,000 Dark Elixir",
+       "5 d",
+       "16"
+      ],
+      [
+       "5",
+       "1,750",
+       "148",
+       "180,000 Dark Elixir",
+       "6 d",
+       "16"
+      ],
+      [
+       "6",
+       "1,825",
+       "157",
+       "190,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "7",
+       "1,900",
+       "166",
+       "200,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "8",
+       "1,975",
+       "175",
+       "210,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "9",
+       "2,050",
+       "184",
+       "220,000 Dark Elixir",
+       "7 d 12 h",
+       "16"
+      ],
+      [
+       "10",
+       "2,125",
+       "193",
+       "230,000 Dark Elixir",
+       "7 d 12 h",
+       "16"
+      ],
+      [
+       "11",
+       "2,200",
+       "202",
+       "260,000 Dark Elixir",
+       "7 d 12 h",
+       "18"
+      ],
+      [
+       "12",
+       "2,275",
+       "211",
+       "290,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "13",
+       "2,350",
+       "220",
+       "320,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "14",
+       "2,425",
+       "229",
+       "350,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "15",
+       "2,500",
+       "238",
+       "380,000 Dark Elixir",
+       "8 d",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1450,
+       "dps": 112,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 16
+      },
+      {
+       "level": 2,
+       "hitpoints": 1525,
+       "dps": 121,
+       "upgrade_cost": {
+        "amount": 150000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 16
+      },
+      {
+       "level": 3,
+       "hitpoints": 1600,
+       "dps": 130,
+       "upgrade_cost": {
+        "amount": 160000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 16
+      },
+      {
+       "level": 4,
+       "hitpoints": 1675,
+       "dps": 139,
+       "upgrade_cost": {
+        "amount": 170000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 16
+      },
+      {
+       "level": 5,
+       "hitpoints": 1750,
+       "dps": 148,
+       "upgrade_cost": {
+        "amount": 180000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 16
+      },
+      {
+       "level": 6,
+       "hitpoints": 1825,
+       "dps": 157,
+       "upgrade_cost": {
+        "amount": 190000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 7,
+       "hitpoints": 1900,
+       "dps": 166,
+       "upgrade_cost": {
+        "amount": 200000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 8,
+       "hitpoints": 1975,
+       "dps": 175,
+       "upgrade_cost": {
+        "amount": 210000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 9,
+       "hitpoints": 2050,
+       "dps": 184,
+       "upgrade_cost": {
+        "amount": 220000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 16
+      },
+      {
+       "level": 10,
+       "hitpoints": 2125,
+       "dps": 193,
+       "upgrade_cost": {
+        "amount": 230000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 16
+      },
+      {
+       "level": 11,
+       "hitpoints": 2200,
+       "dps": 202,
+       "upgrade_cost": {
+        "amount": 260000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 18
+      },
+      {
+       "level": 12,
+       "hitpoints": 2275,
+       "dps": 211,
+       "upgrade_cost": {
+        "amount": 290000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 13,
+       "hitpoints": 2350,
+       "dps": 220,
+       "upgrade_cost": {
+        "amount": 320000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 14,
+       "hitpoints": 2425,
+       "dps": 229,
+       "upgrade_cost": {
+        "amount": 350000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 15,
+       "hitpoints": 2500,
+       "dps": 238,
+       "upgrade_cost": {
+        "amount": 380000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Diggy",
+   "slug": "diggy",
+   "url": "https://goblinsfarm.com/wiki/pets/diggy.html",
+   "facts": {
+    "Unlocked at": "Pet House 6",
+    "Town Hall": "Town Hall 15",
+    "Levels": "15",
+    "Housing space": "20",
+    "Targets": "Ground only",
+    "Range": "0.8 tiles",
+    "Moves": "Ground"
+   },
+   "tables": [
+    {
+     "caption": "Diggy stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "3,650",
+       "105",
+       "—",
+       "—",
+       "15"
+      ],
+      [
+       "2",
+       "3,800",
+       "110",
+       "90,000 Dark Elixir",
+       "1 d 12 h",
+       "15"
+      ],
+      [
+       "3",
+       "3,950",
+       "115",
+       "105,000 Dark Elixir",
+       "2 d",
+       "15"
+      ],
+      [
+       "4",
+       "4,100",
+       "120",
+       "120,000 Dark Elixir",
+       "3 d",
+       "15"
+      ],
+      [
+       "5",
+       "4,250",
+       "125",
+       "130,000 Dark Elixir",
+       "4 d",
+       "15"
+      ],
+      [
+       "6",
+       "4,400",
+       "130",
+       "140,000 Dark Elixir",
+       "4 d 12 h",
+       "15"
+      ],
+      [
+       "7",
+       "4,550",
+       "135",
+       "150,000 Dark Elixir",
+       "5 d",
+       "15"
+      ],
+      [
+       "8",
+       "4,700",
+       "140",
+       "160,000 Dark Elixir",
+       "5 d 12 h",
+       "15"
+      ],
+      [
+       "9",
+       "4,850",
+       "145",
+       "170,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "10",
+       "5,000",
+       "150",
+       "180,000 Dark Elixir",
+       "6 d 12 h",
+       "15"
+      ],
+      [
+       "11",
+       "5,150",
+       "155",
+       "220,000 Dark Elixir",
+       "7 d",
+       "18"
+      ],
+      [
+       "12",
+       "5,300",
+       "160",
+       "250,000 Dark Elixir",
+       "7 d 12 h",
+       "18"
+      ],
+      [
+       "13",
+       "5,450",
+       "165",
+       "280,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "14",
+       "5,600",
+       "170",
+       "310,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "15",
+       "5,750",
+       "175",
+       "350,000 Dark Elixir",
+       "8 d",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 3650,
+       "dps": 105,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 15
+      },
+      {
+       "level": 2,
+       "hitpoints": 3800,
+       "dps": 110,
+       "upgrade_cost": {
+        "amount": 90000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 15
+      },
+      {
+       "level": 3,
+       "hitpoints": 3950,
+       "dps": 115,
+       "upgrade_cost": {
+        "amount": 105000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 15
+      },
+      {
+       "level": 4,
+       "hitpoints": 4100,
+       "dps": 120,
+       "upgrade_cost": {
+        "amount": 120000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 15
+      },
+      {
+       "level": 5,
+       "hitpoints": 4250,
+       "dps": 125,
+       "upgrade_cost": {
+        "amount": 130000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 15
+      },
+      {
+       "level": 6,
+       "hitpoints": 4400,
+       "dps": 130,
+       "upgrade_cost": {
+        "amount": 140000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "town_hall": 15
+      },
+      {
+       "level": 7,
+       "hitpoints": 4550,
+       "dps": 135,
+       "upgrade_cost": {
+        "amount": 150000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 15
+      },
+      {
+       "level": 8,
+       "hitpoints": 4700,
+       "dps": 140,
+       "upgrade_cost": {
+        "amount": 160000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "town_hall": 15
+      },
+      {
+       "level": 9,
+       "hitpoints": 4850,
+       "dps": 145,
+       "upgrade_cost": {
+        "amount": 170000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 10,
+       "hitpoints": 5000,
+       "dps": 150,
+       "upgrade_cost": {
+        "amount": 180000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "town_hall": 15
+      },
+      {
+       "level": 11,
+       "hitpoints": 5150,
+       "dps": 155,
+       "upgrade_cost": {
+        "amount": 220000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 18
+      },
+      {
+       "level": 12,
+       "hitpoints": 5300,
+       "dps": 160,
+       "upgrade_cost": {
+        "amount": 250000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 18
+      },
+      {
+       "level": 13,
+       "hitpoints": 5450,
+       "dps": 165,
+       "upgrade_cost": {
+        "amount": 280000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 14,
+       "hitpoints": 5600,
+       "dps": 170,
+       "upgrade_cost": {
+        "amount": 310000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 15,
+       "hitpoints": 5750,
+       "dps": 175,
+       "upgrade_cost": {
+        "amount": 350000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Electro Owl",
+   "slug": "electro-owl",
+   "url": "https://goblinsfarm.com/wiki/pets/electro-owl.html",
+   "facts": {
+    "Unlocked at": "Pet House 2",
+    "Town Hall": "Town Hall 14",
+    "Levels": "15",
+    "Housing space": "20",
+    "Targets": "Ground and air",
+    "Range": "5.5 tiles",
+    "Moves": "Air"
+   },
+   "tables": [
+    {
+     "caption": "Electro Owl stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,600",
+       "100",
+       "—",
+       "—",
+       "14"
+      ],
+      [
+       "2",
+       "1,700",
+       "105",
+       "30,000 Dark Elixir",
+       "1 d 12 h",
+       "14"
+      ],
+      [
+       "3",
+       "1,800",
+       "110",
+       "45,000 Dark Elixir",
+       "2 d",
+       "14"
+      ],
+      [
+       "4",
+       "1,900",
+       "115",
+       "60,000 Dark Elixir",
+       "3 d",
+       "14"
+      ],
+      [
+       "5",
+       "2,000",
+       "120",
+       "75,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "6",
+       "2,100",
+       "125",
+       "90,000 Dark Elixir",
+       "4 d 12 h",
+       "14"
+      ],
+      [
+       "7",
+       "2,200",
+       "130",
+       "105,000 Dark Elixir",
+       "5 d",
+       "14"
+      ],
+      [
+       "8",
+       "2,300",
+       "135",
+       "120,000 Dark Elixir",
+       "5 d 12 h",
+       "14"
+      ],
+      [
+       "9",
+       "2,400",
+       "140",
+       "135,000 Dark Elixir",
+       "6 d",
+       "14"
+      ],
+      [
+       "10",
+       "2,500",
+       "145",
+       "150,000 Dark Elixir",
+       "6 d 12 h",
+       "14"
+      ],
+      [
+       "11",
+       "2,600",
+       "150",
+       "165,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "12",
+       "2,700",
+       "155",
+       "180,000 Dark Elixir",
+       "7 d 12 h",
+       "16"
+      ],
+      [
+       "13",
+       "2,800",
+       "160",
+       "195,000 Dark Elixir",
+       "7 d 12 h",
+       "16"
+      ],
+      [
+       "14",
+       "2,900",
+       "165",
+       "210,000 Dark Elixir",
+       "7 d 12 h",
+       "16"
+      ],
+      [
+       "15",
+       "3,000",
+       "170",
+       "225,000 Dark Elixir",
+       "7 d 12 h",
+       "16"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1600,
+       "dps": 100,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 14
+      },
+      {
+       "level": 2,
+       "hitpoints": 1700,
+       "dps": 105,
+       "upgrade_cost": {
+        "amount": 30000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 14
+      },
+      {
+       "level": 3,
+       "hitpoints": 1800,
+       "dps": 110,
+       "upgrade_cost": {
+        "amount": 45000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 14
+      },
+      {
+       "level": 4,
+       "hitpoints": 1900,
+       "dps": 115,
+       "upgrade_cost": {
+        "amount": 60000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 14
+      },
+      {
+       "level": 5,
+       "hitpoints": 2000,
+       "dps": 120,
+       "upgrade_cost": {
+        "amount": 75000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 6,
+       "hitpoints": 2100,
+       "dps": 125,
+       "upgrade_cost": {
+        "amount": 90000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "town_hall": 14
+      },
+      {
+       "level": 7,
+       "hitpoints": 2200,
+       "dps": 130,
+       "upgrade_cost": {
+        "amount": 105000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 14
+      },
+      {
+       "level": 8,
+       "hitpoints": 2300,
+       "dps": 135,
+       "upgrade_cost": {
+        "amount": 120000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "town_hall": 14
+      },
+      {
+       "level": 9,
+       "hitpoints": 2400,
+       "dps": 140,
+       "upgrade_cost": {
+        "amount": 135000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 14
+      },
+      {
+       "level": 10,
+       "hitpoints": 2500,
+       "dps": 145,
+       "upgrade_cost": {
+        "amount": 150000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "town_hall": 14
+      },
+      {
+       "level": 11,
+       "hitpoints": 2600,
+       "dps": 150,
+       "upgrade_cost": {
+        "amount": 165000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 12,
+       "hitpoints": 2700,
+       "dps": 155,
+       "upgrade_cost": {
+        "amount": 180000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 16
+      },
+      {
+       "level": 13,
+       "hitpoints": 2800,
+       "dps": 160,
+       "upgrade_cost": {
+        "amount": 195000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 16
+      },
+      {
+       "level": 14,
+       "hitpoints": 2900,
+       "dps": 165,
+       "upgrade_cost": {
+        "amount": 210000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 16
+      },
+      {
+       "level": 15,
+       "hitpoints": 3000,
+       "dps": 170,
+       "upgrade_cost": {
+        "amount": 225000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Frosty",
+   "slug": "frosty",
+   "url": "https://goblinsfarm.com/wiki/pets/frosty.html",
+   "facts": {
+    "Unlocked at": "Pet House 5",
+    "Town Hall": "Town Hall 15",
+    "Levels": "15",
+    "Housing space": "20",
+    "Targets": "Ground and air",
+    "Range": "3.5 tiles",
+    "Moves": "Ground"
+   },
+   "tables": [
+    {
+     "caption": "Frosty stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "2,350",
+       "94",
+       "—",
+       "—",
+       "15"
+      ],
+      [
+       "2",
+       "2,450",
+       "98",
+       "70,000 Dark Elixir",
+       "1 d 12 h",
+       "15"
+      ],
+      [
+       "3",
+       "2,550",
+       "102",
+       "85,000 Dark Elixir",
+       "2 d",
+       "15"
+      ],
+      [
+       "4",
+       "2,650",
+       "106",
+       "100,000 Dark Elixir",
+       "3 d",
+       "15"
+      ],
+      [
+       "5",
+       "2,800",
+       "110",
+       "115,000 Dark Elixir",
+       "4 d",
+       "15"
+      ],
+      [
+       "6",
+       "2,900",
+       "114",
+       "130,000 Dark Elixir",
+       "4 d 12 h",
+       "15"
+      ],
+      [
+       "7",
+       "3,000",
+       "118",
+       "145,000 Dark Elixir",
+       "5 d",
+       "15"
+      ],
+      [
+       "8",
+       "3,100",
+       "122",
+       "160,000 Dark Elixir",
+       "5 d 12 h",
+       "15"
+      ],
+      [
+       "9",
+       "3,200",
+       "126",
+       "170,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "10",
+       "3,300",
+       "130",
+       "180,000 Dark Elixir",
+       "6 d 12 h",
+       "15"
+      ],
+      [
+       "11",
+       "3,400",
+       "134",
+       "200,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "12",
+       "3,500",
+       "138",
+       "230,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ],
+      [
+       "13",
+       "3,600",
+       "142",
+       "260,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ],
+      [
+       "14",
+       "3,700",
+       "146",
+       "290,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ],
+      [
+       "15",
+       "3,800",
+       "150",
+       "320,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 2350,
+       "dps": 94,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 15
+      },
+      {
+       "level": 2,
+       "hitpoints": 2450,
+       "dps": 98,
+       "upgrade_cost": {
+        "amount": 70000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 15
+      },
+      {
+       "level": 3,
+       "hitpoints": 2550,
+       "dps": 102,
+       "upgrade_cost": {
+        "amount": 85000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 15
+      },
+      {
+       "level": 4,
+       "hitpoints": 2650,
+       "dps": 106,
+       "upgrade_cost": {
+        "amount": 100000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 15
+      },
+      {
+       "level": 5,
+       "hitpoints": 2800,
+       "dps": 110,
+       "upgrade_cost": {
+        "amount": 115000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 15
+      },
+      {
+       "level": 6,
+       "hitpoints": 2900,
+       "dps": 114,
+       "upgrade_cost": {
+        "amount": 130000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "town_hall": 15
+      },
+      {
+       "level": 7,
+       "hitpoints": 3000,
+       "dps": 118,
+       "upgrade_cost": {
+        "amount": 145000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 15
+      },
+      {
+       "level": 8,
+       "hitpoints": 3100,
+       "dps": 122,
+       "upgrade_cost": {
+        "amount": 160000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "town_hall": 15
+      },
+      {
+       "level": 9,
+       "hitpoints": 3200,
+       "dps": 126,
+       "upgrade_cost": {
+        "amount": 170000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 10,
+       "hitpoints": 3300,
+       "dps": 130,
+       "upgrade_cost": {
+        "amount": 180000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "town_hall": 15
+      },
+      {
+       "level": 11,
+       "hitpoints": 3400,
+       "dps": 134,
+       "upgrade_cost": {
+        "amount": 200000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 12,
+       "hitpoints": 3500,
+       "dps": 138,
+       "upgrade_cost": {
+        "amount": 230000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      },
+      {
+       "level": 13,
+       "hitpoints": 3600,
+       "dps": 142,
+       "upgrade_cost": {
+        "amount": 260000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      },
+      {
+       "level": 14,
+       "hitpoints": 3700,
+       "dps": 146,
+       "upgrade_cost": {
+        "amount": 290000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      },
+      {
+       "level": 15,
+       "hitpoints": 3800,
+       "dps": 150,
+       "upgrade_cost": {
+        "amount": 320000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Greedy Raven",
+   "slug": "greedy-raven",
+   "url": "https://goblinsfarm.com/wiki/pets/greedy-raven.html",
+   "facts": {
+    "Unlocked at": "Pet House 12",
+    "Town Hall": "Town Hall 18",
+    "Levels": "10",
+    "Housing space": "20",
+    "Targets": "Ground and air",
+    "Range": "8 tiles",
+    "Moves": "Air"
+   },
+   "tables": [
+    {
+     "caption": "Greedy Raven stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "2,150",
+       "110",
+       "—",
+       "—",
+       "18"
+      ],
+      [
+       "2",
+       "2,300",
+       "115",
+       "260,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "3",
+       "2,450",
+       "120",
+       "280,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "4",
+       "2,600",
+       "125",
+       "300,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "5",
+       "2,750",
+       "130",
+       "320,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "6",
+       "2,900",
+       "135",
+       "340,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "7",
+       "3,050",
+       "140",
+       "360,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "8",
+       "3,200",
+       "145",
+       "380,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "9",
+       "3,350",
+       "150",
+       "400,000 Dark Elixir",
+       "8 d",
+       "18"
+      ],
+      [
+       "10",
+       "3,500",
+       "155",
+       "420,000 Dark Elixir",
+       "8 d",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 2150,
+       "dps": 110,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 18
+      },
+      {
+       "level": 2,
+       "hitpoints": 2300,
+       "dps": 115,
+       "upgrade_cost": {
+        "amount": 260000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 3,
+       "hitpoints": 2450,
+       "dps": 120,
+       "upgrade_cost": {
+        "amount": 280000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 4,
+       "hitpoints": 2600,
+       "dps": 125,
+       "upgrade_cost": {
+        "amount": 300000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 5,
+       "hitpoints": 2750,
+       "dps": 130,
+       "upgrade_cost": {
+        "amount": 320000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 6,
+       "hitpoints": 2900,
+       "dps": 135,
+       "upgrade_cost": {
+        "amount": 340000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 7,
+       "hitpoints": 3050,
+       "dps": 140,
+       "upgrade_cost": {
+        "amount": 360000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 8,
+       "hitpoints": 3200,
+       "dps": 145,
+       "upgrade_cost": {
+        "amount": 380000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 9,
+       "hitpoints": 3350,
+       "dps": 150,
+       "upgrade_cost": {
+        "amount": 400000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      },
+      {
+       "level": 10,
+       "hitpoints": 3500,
+       "dps": 155,
+       "upgrade_cost": {
+        "amount": 420000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 691200,
+       "town_hall": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "L.A.S.S.I",
+   "slug": "lassi",
+   "url": "https://goblinsfarm.com/wiki/pets/lassi.html",
+   "facts": {
+    "Unlocked at": "Pet House 1",
+    "Town Hall": "Town Hall 14",
+    "Levels": "15",
+    "Housing space": "20",
+    "Targets": "Ground only",
+    "Range": "0.6 tiles",
+    "Moves": "Ground"
+   },
+   "tables": [
+    {
+     "caption": "L.A.S.S.I stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "2,800",
+       "160",
+       "—",
+       "—",
+       "14"
+      ],
+      [
+       "2",
+       "2,900",
+       "170",
+       "20,000 Dark Elixir",
+       "1 d",
+       "14"
+      ],
+      [
+       "3",
+       "3,000",
+       "180",
+       "30,000 Dark Elixir",
+       "1 d 12 h",
+       "14"
+      ],
+      [
+       "4",
+       "3,100",
+       "190",
+       "40,000 Dark Elixir",
+       "2 d",
+       "14"
+      ],
+      [
+       "5",
+       "3,200",
+       "200",
+       "50,000 Dark Elixir",
+       "2 d 12 h",
+       "14"
+      ],
+      [
+       "6",
+       "3,300",
+       "210",
+       "60,000 Dark Elixir",
+       "3 d",
+       "14"
+      ],
+      [
+       "7",
+       "3,400",
+       "220",
+       "70,000 Dark Elixir",
+       "3 d 12 h",
+       "14"
+      ],
+      [
+       "8",
+       "3,500",
+       "230",
+       "80,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "9",
+       "3,600",
+       "240",
+       "90,000 Dark Elixir",
+       "4 d 12 h",
+       "14"
+      ],
+      [
+       "10",
+       "3,700",
+       "260",
+       "100,000 Dark Elixir",
+       "5 d",
+       "14"
+      ],
+      [
+       "11",
+       "3,850",
+       "290",
+       "110,000 Dark Elixir",
+       "5 d 12 h",
+       "15"
+      ],
+      [
+       "12",
+       "3,950",
+       "310",
+       "120,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "13",
+       "4,100",
+       "330",
+       "130,000 Dark Elixir",
+       "6 d 12 h",
+       "15"
+      ],
+      [
+       "14",
+       "4,300",
+       "360",
+       "140,000 Dark Elixir",
+       "7 d",
+       "15"
+      ],
+      [
+       "15",
+       "4,500",
+       "400",
+       "150,000 Dark Elixir",
+       "7 d 12 h",
+       "15"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 2800,
+       "dps": 160,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 14
+      },
+      {
+       "level": 2,
+       "hitpoints": 2900,
+       "dps": 170,
+       "upgrade_cost": {
+        "amount": 20000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 14
+      },
+      {
+       "level": 3,
+       "hitpoints": 3000,
+       "dps": 180,
+       "upgrade_cost": {
+        "amount": 30000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 14
+      },
+      {
+       "level": 4,
+       "hitpoints": 3100,
+       "dps": 190,
+       "upgrade_cost": {
+        "amount": 40000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 14
+      },
+      {
+       "level": 5,
+       "hitpoints": 3200,
+       "dps": 200,
+       "upgrade_cost": {
+        "amount": 50000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "town_hall": 14
+      },
+      {
+       "level": 6,
+       "hitpoints": 3300,
+       "dps": 210,
+       "upgrade_cost": {
+        "amount": 60000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 14
+      },
+      {
+       "level": 7,
+       "hitpoints": 3400,
+       "dps": 220,
+       "upgrade_cost": {
+        "amount": 70000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 302400,
+       "town_hall": 14
+      },
+      {
+       "level": 8,
+       "hitpoints": 3500,
+       "dps": 230,
+       "upgrade_cost": {
+        "amount": 80000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 9,
+       "hitpoints": 3600,
+       "dps": 240,
+       "upgrade_cost": {
+        "amount": 90000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "town_hall": 14
+      },
+      {
+       "level": 10,
+       "hitpoints": 3700,
+       "dps": 260,
+       "upgrade_cost": {
+        "amount": 100000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 14
+      },
+      {
+       "level": 11,
+       "hitpoints": 3850,
+       "dps": 290,
+       "upgrade_cost": {
+        "amount": 110000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "town_hall": 15
+      },
+      {
+       "level": 12,
+       "hitpoints": 3950,
+       "dps": 310,
+       "upgrade_cost": {
+        "amount": 120000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 13,
+       "hitpoints": 4100,
+       "dps": 330,
+       "upgrade_cost": {
+        "amount": 130000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "town_hall": 15
+      },
+      {
+       "level": 14,
+       "hitpoints": 4300,
+       "dps": 360,
+       "upgrade_cost": {
+        "amount": 140000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 15
+      },
+      {
+       "level": 15,
+       "hitpoints": 4500,
+       "dps": 400,
+       "upgrade_cost": {
+        "amount": 150000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mighty Yak",
+   "slug": "mighty-yak",
+   "url": "https://goblinsfarm.com/wiki/pets/mighty-yak.html",
+   "facts": {
+    "Unlocked at": "Pet House 3",
+    "Town Hall": "Town Hall 14",
+    "Levels": "15",
+    "Housing space": "20",
+    "Targets": "Ground only",
+    "Range": "1.2 tiles",
+    "Moves": "Ground"
+   },
+   "tables": [
+    {
+     "caption": "Mighty Yak stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "3,750",
+       "60",
+       "—",
+       "—",
+       "14"
+      ],
+      [
+       "2",
+       "4,000",
+       "64",
+       "40,000 Dark Elixir",
+       "1 d",
+       "14"
+      ],
+      [
+       "3",
+       "4,250",
+       "68",
+       "50,000 Dark Elixir",
+       "1 d 12 h",
+       "14"
+      ],
+      [
+       "4",
+       "4,500",
+       "72",
+       "60,000 Dark Elixir",
+       "2 d",
+       "14"
+      ],
+      [
+       "5",
+       "4,750",
+       "76",
+       "70,000 Dark Elixir",
+       "2 d 12 h",
+       "14"
+      ],
+      [
+       "6",
+       "4,950",
+       "80",
+       "80,000 Dark Elixir",
+       "3 d",
+       "14"
+      ],
+      [
+       "7",
+       "5,100",
+       "84",
+       "90,000 Dark Elixir",
+       "3 d 12 h",
+       "14"
+      ],
+      [
+       "8",
+       "5,250",
+       "88",
+       "100,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "9",
+       "5,400",
+       "92",
+       "110,000 Dark Elixir",
+       "4 d 12 h",
+       "14"
+      ],
+      [
+       "10",
+       "5,550",
+       "96",
+       "120,000 Dark Elixir",
+       "5 d",
+       "14"
+      ],
+      [
+       "11",
+       "5,700",
+       "100",
+       "130,000 Dark Elixir",
+       "5 d 12 h",
+       "15"
+      ],
+      [
+       "12",
+       "5,850",
+       "104",
+       "140,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "13",
+       "6,000",
+       "108",
+       "150,000 Dark Elixir",
+       "6 d 12 h",
+       "15"
+      ],
+      [
+       "14",
+       "6,150",
+       "112",
+       "160,000 Dark Elixir",
+       "7 d",
+       "15"
+      ],
+      [
+       "15",
+       "6,300",
+       "116",
+       "170,000 Dark Elixir",
+       "7 d 12 h",
+       "15"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 3750,
+       "dps": 60,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 14
+      },
+      {
+       "level": 2,
+       "hitpoints": 4000,
+       "dps": 64,
+       "upgrade_cost": {
+        "amount": 40000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 14
+      },
+      {
+       "level": 3,
+       "hitpoints": 4250,
+       "dps": 68,
+       "upgrade_cost": {
+        "amount": 50000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 14
+      },
+      {
+       "level": 4,
+       "hitpoints": 4500,
+       "dps": 72,
+       "upgrade_cost": {
+        "amount": 60000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 14
+      },
+      {
+       "level": 5,
+       "hitpoints": 4750,
+       "dps": 76,
+       "upgrade_cost": {
+        "amount": 70000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "town_hall": 14
+      },
+      {
+       "level": 6,
+       "hitpoints": 4950,
+       "dps": 80,
+       "upgrade_cost": {
+        "amount": 80000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 14
+      },
+      {
+       "level": 7,
+       "hitpoints": 5100,
+       "dps": 84,
+       "upgrade_cost": {
+        "amount": 90000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 302400,
+       "town_hall": 14
+      },
+      {
+       "level": 8,
+       "hitpoints": 5250,
+       "dps": 88,
+       "upgrade_cost": {
+        "amount": 100000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 9,
+       "hitpoints": 5400,
+       "dps": 92,
+       "upgrade_cost": {
+        "amount": 110000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "town_hall": 14
+      },
+      {
+       "level": 10,
+       "hitpoints": 5550,
+       "dps": 96,
+       "upgrade_cost": {
+        "amount": 120000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 14
+      },
+      {
+       "level": 11,
+       "hitpoints": 5700,
+       "dps": 100,
+       "upgrade_cost": {
+        "amount": 130000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "town_hall": 15
+      },
+      {
+       "level": 12,
+       "hitpoints": 5850,
+       "dps": 104,
+       "upgrade_cost": {
+        "amount": 140000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 13,
+       "hitpoints": 6000,
+       "dps": 108,
+       "upgrade_cost": {
+        "amount": 150000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "town_hall": 15
+      },
+      {
+       "level": 14,
+       "hitpoints": 6150,
+       "dps": 112,
+       "upgrade_cost": {
+        "amount": 160000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 15
+      },
+      {
+       "level": 15,
+       "hitpoints": 6300,
+       "dps": 116,
+       "upgrade_cost": {
+        "amount": 170000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Phoenix",
+   "slug": "phoenix",
+   "url": "https://goblinsfarm.com/wiki/pets/phoenix.html",
+   "facts": {
+    "Unlocked at": "Pet House 8",
+    "Town Hall": "Town Hall 15",
+    "Levels": "10",
+    "Housing space": "20",
+    "Targets": "Ground and air",
+    "Range": "2.5 tiles",
+    "Moves": "Air"
+   },
+   "tables": [
+    {
+     "caption": "Phoenix stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "3,120",
+       "178",
+       "—",
+       "—",
+       "15"
+      ],
+      [
+       "2",
+       "3,240",
+       "186",
+       "80,000 Dark Elixir",
+       "1 d 12 h",
+       "15"
+      ],
+      [
+       "3",
+       "3,360",
+       "194",
+       "95,000 Dark Elixir",
+       "2 d",
+       "15"
+      ],
+      [
+       "4",
+       "3,480",
+       "202",
+       "110,000 Dark Elixir",
+       "3 d",
+       "15"
+      ],
+      [
+       "5",
+       "3,600",
+       "210",
+       "125,000 Dark Elixir",
+       "4 d",
+       "15"
+      ],
+      [
+       "6",
+       "3,720",
+       "218",
+       "140,000 Dark Elixir",
+       "4 d 12 h",
+       "15"
+      ],
+      [
+       "7",
+       "3,840",
+       "226",
+       "155,000 Dark Elixir",
+       "5 d",
+       "15"
+      ],
+      [
+       "8",
+       "3,960",
+       "234",
+       "170,000 Dark Elixir",
+       "5 d 12 h",
+       "15"
+      ],
+      [
+       "9",
+       "4,080",
+       "242",
+       "180,000 Dark Elixir",
+       "6 d",
+       "15"
+      ],
+      [
+       "10",
+       "4,200",
+       "250",
+       "190,000 Dark Elixir",
+       "6 d 12 h",
+       "15"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 3120,
+       "dps": 178,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 15
+      },
+      {
+       "level": 2,
+       "hitpoints": 3240,
+       "dps": 186,
+       "upgrade_cost": {
+        "amount": 80000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 15
+      },
+      {
+       "level": 3,
+       "hitpoints": 3360,
+       "dps": 194,
+       "upgrade_cost": {
+        "amount": 95000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 15
+      },
+      {
+       "level": 4,
+       "hitpoints": 3480,
+       "dps": 202,
+       "upgrade_cost": {
+        "amount": 110000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 15
+      },
+      {
+       "level": 5,
+       "hitpoints": 3600,
+       "dps": 210,
+       "upgrade_cost": {
+        "amount": 125000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 15
+      },
+      {
+       "level": 6,
+       "hitpoints": 3720,
+       "dps": 218,
+       "upgrade_cost": {
+        "amount": 140000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "town_hall": 15
+      },
+      {
+       "level": 7,
+       "hitpoints": 3840,
+       "dps": 226,
+       "upgrade_cost": {
+        "amount": 155000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 15
+      },
+      {
+       "level": 8,
+       "hitpoints": 3960,
+       "dps": 234,
+       "upgrade_cost": {
+        "amount": 170000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "town_hall": 15
+      },
+      {
+       "level": 9,
+       "hitpoints": 4080,
+       "dps": 242,
+       "upgrade_cost": {
+        "amount": 180000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 15
+      },
+      {
+       "level": 10,
+       "hitpoints": 4200,
+       "dps": 250,
+       "upgrade_cost": {
+        "amount": 190000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "town_hall": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Poison Lizard",
+   "slug": "poison-lizard",
+   "url": "https://goblinsfarm.com/wiki/pets/poison-lizard.html",
+   "facts": {
+    "Unlocked at": "Pet House 7",
+    "Town Hall": "Town Hall 15",
+    "Levels": "15",
+    "Housing space": "20",
+    "Targets": "Ground and air",
+    "Range": "4.5 tiles",
+    "Moves": "Ground"
+   },
+   "tables": [
+    {
+     "caption": "Poison Lizard stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,400",
+       "181",
+       "—",
+       "—",
+       "15"
+      ],
+      [
+       "2",
+       "1,450",
+       "192",
+       "60,000 Dark Elixir",
+       "1 d",
+       "15"
+      ],
+      [
+       "3",
+       "1,500",
+       "203",
+       "75,000 Dark Elixir",
+       "1 d 12 h",
+       "15"
+      ],
+      [
+       "4",
+       "1,550",
+       "214",
+       "90,000 Dark Elixir",
+       "2 d",
+       "15"
+      ],
+      [
+       "5",
+       "1,600",
+       "225",
+       "100,000 Dark Elixir",
+       "2 d 12 h",
+       "15"
+      ],
+      [
+       "6",
+       "1,650",
+       "236",
+       "110,000 Dark Elixir",
+       "3 d",
+       "15"
+      ],
+      [
+       "7",
+       "1,700",
+       "247",
+       "120,000 Dark Elixir",
+       "3 d 12 h",
+       "15"
+      ],
+      [
+       "8",
+       "1,800",
+       "258",
+       "130,000 Dark Elixir",
+       "4 d",
+       "15"
+      ],
+      [
+       "9",
+       "1,900",
+       "269",
+       "140,000 Dark Elixir",
+       "4 d 12 h",
+       "15"
+      ],
+      [
+       "10",
+       "2,050",
+       "280",
+       "150,000 Dark Elixir",
+       "5 d",
+       "15"
+      ],
+      [
+       "11",
+       "2,100",
+       "291",
+       "180,000 Dark Elixir",
+       "6 d",
+       "17"
+      ],
+      [
+       "12",
+       "2,150",
+       "302",
+       "200,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "13",
+       "2,200",
+       "313",
+       "220,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ],
+      [
+       "14",
+       "2,250",
+       "324",
+       "240,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ],
+      [
+       "15",
+       "2,300",
+       "335",
+       "260,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1400,
+       "dps": 181,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 15
+      },
+      {
+       "level": 2,
+       "hitpoints": 1450,
+       "dps": 192,
+       "upgrade_cost": {
+        "amount": 60000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "town_hall": 15
+      },
+      {
+       "level": 3,
+       "hitpoints": 1500,
+       "dps": 203,
+       "upgrade_cost": {
+        "amount": 75000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 15
+      },
+      {
+       "level": 4,
+       "hitpoints": 1550,
+       "dps": 214,
+       "upgrade_cost": {
+        "amount": 90000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 15
+      },
+      {
+       "level": 5,
+       "hitpoints": 1600,
+       "dps": 225,
+       "upgrade_cost": {
+        "amount": 100000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "town_hall": 15
+      },
+      {
+       "level": 6,
+       "hitpoints": 1650,
+       "dps": 236,
+       "upgrade_cost": {
+        "amount": 110000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 15
+      },
+      {
+       "level": 7,
+       "hitpoints": 1700,
+       "dps": 247,
+       "upgrade_cost": {
+        "amount": 120000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 302400,
+       "town_hall": 15
+      },
+      {
+       "level": 8,
+       "hitpoints": 1800,
+       "dps": 258,
+       "upgrade_cost": {
+        "amount": 130000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 15
+      },
+      {
+       "level": 9,
+       "hitpoints": 1900,
+       "dps": 269,
+       "upgrade_cost": {
+        "amount": 140000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "town_hall": 15
+      },
+      {
+       "level": 10,
+       "hitpoints": 2050,
+       "dps": 280,
+       "upgrade_cost": {
+        "amount": 150000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 15
+      },
+      {
+       "level": 11,
+       "hitpoints": 2100,
+       "dps": 291,
+       "upgrade_cost": {
+        "amount": 180000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 17
+      },
+      {
+       "level": 12,
+       "hitpoints": 2150,
+       "dps": 302,
+       "upgrade_cost": {
+        "amount": 200000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 13,
+       "hitpoints": 2200,
+       "dps": 313,
+       "upgrade_cost": {
+        "amount": 220000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      },
+      {
+       "level": 14,
+       "hitpoints": 2250,
+       "dps": 324,
+       "upgrade_cost": {
+        "amount": 240000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      },
+      {
+       "level": 15,
+       "hitpoints": 2300,
+       "dps": 335,
+       "upgrade_cost": {
+        "amount": 260000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sneezy",
+   "slug": "sneezy",
+   "url": "https://goblinsfarm.com/wiki/pets/sneezy.html",
+   "facts": {
+    "Unlocked at": "Pet House 11",
+    "Town Hall": "Town Hall 17",
+    "Levels": "10",
+    "Housing space": "20",
+    "Targets": "Ground and air",
+    "Range": "2.5 tiles",
+    "Moves": "Air"
+   },
+   "tables": [
+    {
+     "caption": "Sneezy stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "3,300",
+       "270",
+       "—",
+       "—",
+       "17"
+      ],
+      [
+       "2",
+       "3,450",
+       "290",
+       "200,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ],
+      [
+       "3",
+       "3,600",
+       "310",
+       "220,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ],
+      [
+       "4",
+       "3,750",
+       "330",
+       "240,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ],
+      [
+       "5",
+       "3,900",
+       "350",
+       "260,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ],
+      [
+       "6",
+       "4,050",
+       "370",
+       "280,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ],
+      [
+       "7",
+       "4,200",
+       "390",
+       "300,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ],
+      [
+       "8",
+       "4,350",
+       "410",
+       "320,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ],
+      [
+       "9",
+       "4,500",
+       "430",
+       "340,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ],
+      [
+       "10",
+       "4,650",
+       "450",
+       "360,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 3300,
+       "dps": 270,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 17
+      },
+      {
+       "level": 2,
+       "hitpoints": 3450,
+       "dps": 290,
+       "upgrade_cost": {
+        "amount": 200000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      },
+      {
+       "level": 3,
+       "hitpoints": 3600,
+       "dps": 310,
+       "upgrade_cost": {
+        "amount": 220000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      },
+      {
+       "level": 4,
+       "hitpoints": 3750,
+       "dps": 330,
+       "upgrade_cost": {
+        "amount": 240000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      },
+      {
+       "level": 5,
+       "hitpoints": 3900,
+       "dps": 350,
+       "upgrade_cost": {
+        "amount": 260000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      },
+      {
+       "level": 6,
+       "hitpoints": 4050,
+       "dps": 370,
+       "upgrade_cost": {
+        "amount": 280000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      },
+      {
+       "level": 7,
+       "hitpoints": 4200,
+       "dps": 390,
+       "upgrade_cost": {
+        "amount": 300000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      },
+      {
+       "level": 8,
+       "hitpoints": 4350,
+       "dps": 410,
+       "upgrade_cost": {
+        "amount": 320000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      },
+      {
+       "level": 9,
+       "hitpoints": 4500,
+       "dps": 430,
+       "upgrade_cost": {
+        "amount": 340000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      },
+      {
+       "level": 10,
+       "hitpoints": 4650,
+       "dps": 450,
+       "upgrade_cost": {
+        "amount": 360000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Spirit Fox",
+   "slug": "spirit-fox",
+   "url": "https://goblinsfarm.com/wiki/pets/spirit-fox.html",
+   "facts": {
+    "Unlocked at": "Pet House 9",
+    "Town Hall": "Town Hall 16",
+    "Levels": "10",
+    "Housing space": "20",
+    "Targets": "Ground only",
+    "Range": "2.5 tiles",
+    "Moves": "Ground"
+   },
+   "tables": [
+    {
+     "caption": "Spirit Fox stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,900",
+       "108",
+       "—",
+       "—",
+       "16"
+      ],
+      [
+       "2",
+       "2,000",
+       "116",
+       "150,000 Dark Elixir",
+       "3 d",
+       "16"
+      ],
+      [
+       "3",
+       "2,100",
+       "124",
+       "160,000 Dark Elixir",
+       "4 d",
+       "16"
+      ],
+      [
+       "4",
+       "2,200",
+       "132",
+       "170,000 Dark Elixir",
+       "5 d",
+       "16"
+      ],
+      [
+       "5",
+       "2,300",
+       "140",
+       "180,000 Dark Elixir",
+       "5 d 12 h",
+       "16"
+      ],
+      [
+       "6",
+       "2,400",
+       "148",
+       "190,000 Dark Elixir",
+       "6 d",
+       "16"
+      ],
+      [
+       "7",
+       "2,500",
+       "156",
+       "200,000 Dark Elixir",
+       "6 d 12 h",
+       "16"
+      ],
+      [
+       "8",
+       "2,600",
+       "164",
+       "210,000 Dark Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "9",
+       "2,700",
+       "172",
+       "220,000 Dark Elixir",
+       "7 d 12 h",
+       "16"
+      ],
+      [
+       "10",
+       "2,800",
+       "180",
+       "230,000 Dark Elixir",
+       "7 d 12 h",
+       "16"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1900,
+       "dps": 108,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 16
+      },
+      {
+       "level": 2,
+       "hitpoints": 2000,
+       "dps": 116,
+       "upgrade_cost": {
+        "amount": 150000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 16
+      },
+      {
+       "level": 3,
+       "hitpoints": 2100,
+       "dps": 124,
+       "upgrade_cost": {
+        "amount": 160000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 16
+      },
+      {
+       "level": 4,
+       "hitpoints": 2200,
+       "dps": 132,
+       "upgrade_cost": {
+        "amount": 170000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 16
+      },
+      {
+       "level": 5,
+       "hitpoints": 2300,
+       "dps": 140,
+       "upgrade_cost": {
+        "amount": 180000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "town_hall": 16
+      },
+      {
+       "level": 6,
+       "hitpoints": 2400,
+       "dps": 148,
+       "upgrade_cost": {
+        "amount": 190000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 16
+      },
+      {
+       "level": 7,
+       "hitpoints": 2500,
+       "dps": 156,
+       "upgrade_cost": {
+        "amount": 200000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "town_hall": 16
+      },
+      {
+       "level": 8,
+       "hitpoints": 2600,
+       "dps": 164,
+       "upgrade_cost": {
+        "amount": 210000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 9,
+       "hitpoints": 2700,
+       "dps": 172,
+       "upgrade_cost": {
+        "amount": 220000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 16
+      },
+      {
+       "level": 10,
+       "hitpoints": 2800,
+       "dps": 180,
+       "upgrade_cost": {
+        "amount": 230000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unicorn",
+   "slug": "unicorn",
+   "url": "https://goblinsfarm.com/wiki/pets/unicorn.html",
+   "facts": {
+    "Unlocked at": "Pet House 4",
+    "Town Hall": "Town Hall 14",
+    "Levels": "15",
+    "Housing space": "20",
+    "Targets": "Ground and air",
+    "Range": "2.5 tiles",
+    "Moves": "Ground"
+   },
+   "tables": [
+    {
+     "caption": "Unicorn stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,400",
+       "-50",
+       "—",
+       "—",
+       "14"
+      ],
+      [
+       "2",
+       "1,450",
+       "-53",
+       "50,000 Dark Elixir",
+       "1 d 12 h",
+       "14"
+      ],
+      [
+       "3",
+       "1,500",
+       "-56",
+       "65,000 Dark Elixir",
+       "2 d",
+       "14"
+      ],
+      [
+       "4",
+       "1,550",
+       "-58",
+       "80,000 Dark Elixir",
+       "3 d",
+       "14"
+      ],
+      [
+       "5",
+       "1,600",
+       "-60",
+       "95,000 Dark Elixir",
+       "4 d",
+       "14"
+      ],
+      [
+       "6",
+       "1,675",
+       "-62",
+       "110,000 Dark Elixir",
+       "4 d 12 h",
+       "14"
+      ],
+      [
+       "7",
+       "1,725",
+       "-64",
+       "125,000 Dark Elixir",
+       "5 d",
+       "14"
+      ],
+      [
+       "8",
+       "1,800",
+       "-66",
+       "140,000 Dark Elixir",
+       "5 d 12 h",
+       "14"
+      ],
+      [
+       "9",
+       "1,875",
+       "-68",
+       "155,000 Dark Elixir",
+       "6 d",
+       "14"
+      ],
+      [
+       "10",
+       "1,950",
+       "-70",
+       "170,000 Dark Elixir",
+       "6 d 12 h",
+       "14"
+      ],
+      [
+       "11",
+       "2,025",
+       "-71",
+       "200,000 Dark Elixir",
+       "7 d",
+       "17"
+      ],
+      [
+       "12",
+       "2,100",
+       "-72",
+       "230,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ],
+      [
+       "13",
+       "2,175",
+       "-73",
+       "260,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ],
+      [
+       "14",
+       "2,250",
+       "-74",
+       "290,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ],
+      [
+       "15",
+       "2,325",
+       "-75",
+       "320,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1400,
+       "dps": -50,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 14
+      },
+      {
+       "level": 2,
+       "hitpoints": 1450,
+       "dps": -53,
+       "upgrade_cost": {
+        "amount": 50000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "town_hall": 14
+      },
+      {
+       "level": 3,
+       "hitpoints": 1500,
+       "dps": -56,
+       "upgrade_cost": {
+        "amount": 65000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "town_hall": 14
+      },
+      {
+       "level": 4,
+       "hitpoints": 1550,
+       "dps": -58,
+       "upgrade_cost": {
+        "amount": 80000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 259200,
+       "town_hall": 14
+      },
+      {
+       "level": 5,
+       "hitpoints": 1600,
+       "dps": -60,
+       "upgrade_cost": {
+        "amount": 95000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 345600,
+       "town_hall": 14
+      },
+      {
+       "level": 6,
+       "hitpoints": 1675,
+       "dps": -62,
+       "upgrade_cost": {
+        "amount": 110000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "town_hall": 14
+      },
+      {
+       "level": 7,
+       "hitpoints": 1725,
+       "dps": -64,
+       "upgrade_cost": {
+        "amount": 125000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 14
+      },
+      {
+       "level": 8,
+       "hitpoints": 1800,
+       "dps": -66,
+       "upgrade_cost": {
+        "amount": 140000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "town_hall": 14
+      },
+      {
+       "level": 9,
+       "hitpoints": 1875,
+       "dps": -68,
+       "upgrade_cost": {
+        "amount": 155000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "town_hall": 14
+      },
+      {
+       "level": 10,
+       "hitpoints": 1950,
+       "dps": -70,
+       "upgrade_cost": {
+        "amount": 170000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "town_hall": 14
+      },
+      {
+       "level": 11,
+       "hitpoints": 2025,
+       "dps": -71,
+       "upgrade_cost": {
+        "amount": 200000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 17
+      },
+      {
+       "level": 12,
+       "hitpoints": 2100,
+       "dps": -72,
+       "upgrade_cost": {
+        "amount": 230000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      },
+      {
+       "level": 13,
+       "hitpoints": 2175,
+       "dps": -73,
+       "upgrade_cost": {
+        "amount": 260000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      },
+      {
+       "level": 14,
+       "hitpoints": 2250,
+       "dps": -74,
+       "upgrade_cost": {
+        "amount": 290000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      },
+      {
+       "level": 15,
+       "hitpoints": 2325,
+       "dps": -75,
+       "upgrade_cost": {
+        "amount": 320000,
+        "resource": "Dark Elixir"
+       },
+       "upgrade_time_seconds": 648000,
+       "town_hall": 17
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

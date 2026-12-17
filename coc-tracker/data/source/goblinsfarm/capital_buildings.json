@@ -1,0 +1,6142 @@
+{
+ "collection": "capital_buildings",
+ "game_build": "19.32.5",
+ "read_on": "2026-11-27",
+ "wiki": "https://goblinsfarm.com/wiki/clan-capital/buildings/",
+ "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
+ "entries": [
+  {
+   "name": "Air Bombs",
+   "slug": "air-bombs",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/air-bombs.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "2x2",
+    "Village": "Clan Capital",
+    "Category": "Defense",
+    "Damage per second": "225",
+    "Targets": "Air only",
+    "Range": "8.5 tiles",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "3"
+   },
+   "tables": [
+    {
+     "caption": "Air Bombs stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "2,300",
+       "225 DPS",
+       "6,000 Capital Gold",
+       "1",
+       "3"
+      ],
+      [
+       "2",
+       "2,550",
+       "250 DPS",
+       "12,000 Capital Gold",
+       "2",
+       "4"
+      ],
+      [
+       "3",
+       "2,700",
+       "275 DPS",
+       "24,000 Capital Gold",
+       "3",
+       "6"
+      ],
+      [
+       "4",
+       "2,950",
+       "300 DPS",
+       "39,000 Capital Gold",
+       "4",
+       "8"
+      ],
+      [
+       "5",
+       "3,200",
+       "325 DPS",
+       "65,000 Capital Gold",
+       "5",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 2300,
+       "dps_or_effect": "225 DPS",
+       "build_cost": {
+        "amount": 6000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 3
+      },
+      {
+       "level": 2,
+       "hitpoints": 2550,
+       "dps_or_effect": "250 DPS",
+       "build_cost": {
+        "amount": 12000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 4
+      },
+      {
+       "level": 3,
+       "hitpoints": 2700,
+       "dps_or_effect": "275 DPS",
+       "build_cost": {
+        "amount": 24000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 6
+      },
+      {
+       "level": 4,
+       "hitpoints": 2950,
+       "dps_or_effect": "300 DPS",
+       "build_cost": {
+        "amount": 39000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 8
+      },
+      {
+       "level": 5,
+       "hitpoints": 3200,
+       "dps_or_effect": "325 DPS",
+       "build_cost": {
+        "amount": 65000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Air Defense",
+   "slug": "air-defense",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/air-defense.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "2x2",
+    "Village": "Clan Capital",
+    "Category": "Defense",
+    "Damage per second": "260",
+    "Targets": "Air only",
+    "Range": "10 tiles",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "1"
+   },
+   "tables": [
+    {
+     "caption": "Air Defense stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,400",
+       "260 DPS",
+       "3,500 Capital Gold",
+       "1",
+       "1"
+      ],
+      [
+       "2",
+       "1,500",
+       "290 DPS",
+       "7,000 Capital Gold",
+       "2",
+       "2"
+      ],
+      [
+       "3",
+       "1,600",
+       "320 DPS",
+       "14,000 Capital Gold",
+       "3",
+       "4"
+      ],
+      [
+       "4",
+       "1,700",
+       "350 DPS",
+       "24,000 Capital Gold",
+       "4",
+       "6"
+      ],
+      [
+       "5",
+       "1,800",
+       "380 DPS",
+       "40,000 Capital Gold",
+       "5",
+       "9"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1400,
+       "dps_or_effect": "260 DPS",
+       "build_cost": {
+        "amount": 3500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 1
+      },
+      {
+       "level": 2,
+       "hitpoints": 1500,
+       "dps_or_effect": "290 DPS",
+       "build_cost": {
+        "amount": 7000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 2
+      },
+      {
+       "level": 3,
+       "hitpoints": 1600,
+       "dps_or_effect": "320 DPS",
+       "build_cost": {
+        "amount": 14000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 4
+      },
+      {
+       "level": 4,
+       "hitpoints": 1700,
+       "dps_or_effect": "350 DPS",
+       "build_cost": {
+        "amount": 24000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 6
+      },
+      {
+       "level": 5,
+       "hitpoints": 1800,
+       "dps_or_effect": "380 DPS",
+       "build_cost": {
+        "amount": 40000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Army Camp",
+   "slug": "army-camp",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/army-camp.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "4x4",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Army Camp stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "600",
+       "—",
+       "10,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "750",
+       "—",
+       "25,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "900",
+       "—",
+       "50,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,050",
+       "—",
+       "75,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "1,200",
+       "—",
+       "150,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 750,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 25000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 900,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1050,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 75000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 1200,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 150000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Battle Ram Barracks",
+   "slug": "battle-ram-barracks",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/battle-ram-barracks.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Battle Ram Barracks stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,200",
+       "—",
+       "7,500 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,400",
+       "—",
+       "20,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,600",
+       "—",
+       "75,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,800",
+       "—",
+       "200,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "2,000",
+       "—",
+       "400,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1200,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 7500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 20000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 75000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 200000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 2000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 400000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Blast Bow",
+   "slug": "blast-bow",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/blast-bow.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "4x4",
+    "Village": "Clan Capital",
+    "Category": "Defense",
+    "Damage per second": "170",
+    "Targets": "Ground and air",
+    "Range": "14 tiles",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "6"
+   },
+   "tables": [
+    {
+     "caption": "Blast Bow stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "4,800",
+       "170 DPS",
+       "20,000 Capital Gold",
+       "1",
+       "6"
+      ],
+      [
+       "2",
+       "5,400",
+       "185 DPS",
+       "40,000 Capital Gold",
+       "2",
+       "7"
+      ],
+      [
+       "3",
+       "6,000",
+       "200 DPS",
+       "80,000 Capital Gold",
+       "3",
+       "8"
+      ],
+      [
+       "4",
+       "6,600",
+       "215 DPS",
+       "133,000 Capital Gold",
+       "4",
+       "9"
+      ],
+      [
+       "5",
+       "7,200",
+       "230 DPS",
+       "205,000 Capital Gold",
+       "5",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 4800,
+       "dps_or_effect": "170 DPS",
+       "build_cost": {
+        "amount": 20000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 6
+      },
+      {
+       "level": 2,
+       "hitpoints": 5400,
+       "dps_or_effect": "185 DPS",
+       "build_cost": {
+        "amount": 40000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 7
+      },
+      {
+       "level": 3,
+       "hitpoints": 6000,
+       "dps_or_effect": "200 DPS",
+       "build_cost": {
+        "amount": 80000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 8
+      },
+      {
+       "level": 4,
+       "hitpoints": 6600,
+       "dps_or_effect": "215 DPS",
+       "build_cost": {
+        "amount": 133000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 9
+      },
+      {
+       "level": 5,
+       "hitpoints": 7200,
+       "dps_or_effect": "230 DPS",
+       "build_cost": {
+        "amount": 205000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bomb Tower",
+   "slug": "bomb-tower",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/bomb-tower.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "2x2",
+    "Village": "Clan Capital",
+    "Category": "Defense",
+    "Damage per second": "65",
+    "Targets": "Ground only",
+    "Range": "5 tiles",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "2"
+   },
+   "tables": [
+    {
+     "caption": "Bomb Tower stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "2,000",
+       "65 DPS",
+       "4,500 Capital Gold",
+       "1",
+       "2"
+      ],
+      [
+       "2",
+       "2,250",
+       "75 DPS",
+       "9,000 Capital Gold",
+       "2",
+       "3"
+      ],
+      [
+       "3",
+       "2,500",
+       "85 DPS",
+       "18,000 Capital Gold",
+       "3",
+       "5"
+      ],
+      [
+       "4",
+       "2,750",
+       "95 DPS",
+       "30,000 Capital Gold",
+       "4",
+       "7"
+      ],
+      [
+       "5",
+       "3,000",
+       "105 DPS",
+       "50,000 Capital Gold",
+       "5",
+       "9"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 2000,
+       "dps_or_effect": "65 DPS",
+       "build_cost": {
+        "amount": 4500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 2
+      },
+      {
+       "level": 2,
+       "hitpoints": 2250,
+       "dps_or_effect": "75 DPS",
+       "build_cost": {
+        "amount": 9000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 2500,
+       "dps_or_effect": "85 DPS",
+       "build_cost": {
+        "amount": 18000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 5
+      },
+      {
+       "level": 4,
+       "hitpoints": 2750,
+       "dps_or_effect": "95 DPS",
+       "build_cost": {
+        "amount": 30000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 7
+      },
+      {
+       "level": 5,
+       "hitpoints": 3000,
+       "dps_or_effect": "105 DPS",
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cannon",
+   "slug": "cannon",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/cannon.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "2x2",
+    "Village": "Clan Capital",
+    "Category": "Defense",
+    "Damage per second": "130",
+    "Targets": "Ground only",
+    "Range": "8 tiles",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "1"
+   },
+   "tables": [
+    {
+     "caption": "Cannon stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,250",
+       "130 DPS",
+       "2,500 Capital Gold",
+       "1",
+       "1"
+      ],
+      [
+       "2",
+       "1,450",
+       "150 DPS",
+       "5,000 Capital Gold",
+       "2",
+       "2"
+      ],
+      [
+       "3",
+       "1,650",
+       "170 DPS",
+       "10,000 Capital Gold",
+       "3",
+       "4"
+      ],
+      [
+       "4",
+       "1,850",
+       "190 DPS",
+       "18,000 Capital Gold",
+       "4",
+       "6"
+      ],
+      [
+       "5",
+       "2,050",
+       "210 DPS",
+       "30,000 Capital Gold",
+       "5",
+       "9"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1250,
+       "dps_or_effect": "130 DPS",
+       "build_cost": {
+        "amount": 2500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 1
+      },
+      {
+       "level": 2,
+       "hitpoints": 1450,
+       "dps_or_effect": "150 DPS",
+       "build_cost": {
+        "amount": 5000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 2
+      },
+      {
+       "level": 3,
+       "hitpoints": 1650,
+       "dps_or_effect": "170 DPS",
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 4
+      },
+      {
+       "level": 4,
+       "hitpoints": 1850,
+       "dps_or_effect": "190 DPS",
+       "build_cost": {
+        "amount": 18000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 6
+      },
+      {
+       "level": 5,
+       "hitpoints": 2050,
+       "dps_or_effect": "210 DPS",
+       "build_cost": {
+        "amount": 30000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Capital Hall",
+   "slug": "capital-hall",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/capital-hall.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "6x6",
+    "Village": "Clan Capital",
+    "Category": "Other Building",
+    "Unlocked at": "District Hall 0"
+   },
+   "tables": [
+    {
+     "caption": "Capital Hall stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "10,000",
+       "—",
+       "25,000 Capital Gold",
+       "—",
+       "—"
+      ],
+      [
+       "2",
+       "14,000",
+       "80 DPS",
+       "50,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "3",
+       "18,000",
+       "100 DPS",
+       "75,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "4",
+       "22,000",
+       "120 DPS",
+       "100,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "5",
+       "25,000",
+       "140 DPS",
+       "150,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "6",
+       "28,000",
+       "160 DPS",
+       "200,000 Capital Gold",
+       "5",
+       "—"
+      ],
+      [
+       "7",
+       "31,000",
+       "190 DPS",
+       "400,000 Capital Gold",
+       "6",
+       "—"
+      ],
+      [
+       "8",
+       "34,000",
+       "220 DPS",
+       "600,000 Capital Gold",
+       "7",
+       "—"
+      ],
+      [
+       "9",
+       "37,000",
+       "250 DPS",
+       "800,000 Capital Gold",
+       "8",
+       "—"
+      ],
+      [
+       "10",
+       "40,000",
+       "280 DPS",
+       "1,000,000 Capital Gold",
+       "9",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 10000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 25000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": null,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 14000,
+       "dps_or_effect": "80 DPS",
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 18000,
+       "dps_or_effect": "100 DPS",
+       "build_cost": {
+        "amount": 75000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 22000,
+       "dps_or_effect": "120 DPS",
+       "build_cost": {
+        "amount": 100000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 25000,
+       "dps_or_effect": "140 DPS",
+       "build_cost": {
+        "amount": 150000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 6,
+       "hitpoints": 28000,
+       "dps_or_effect": "160 DPS",
+       "build_cost": {
+        "amount": 200000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      },
+      {
+       "level": 7,
+       "hitpoints": 31000,
+       "dps_or_effect": "190 DPS",
+       "build_cost": {
+        "amount": 400000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 6,
+       "capital_hall": null
+      },
+      {
+       "level": 8,
+       "hitpoints": 34000,
+       "dps_or_effect": "220 DPS",
+       "build_cost": {
+        "amount": 600000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 7,
+       "capital_hall": null
+      },
+      {
+       "level": 9,
+       "hitpoints": 37000,
+       "dps_or_effect": "250 DPS",
+       "build_cost": {
+        "amount": 800000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 8,
+       "capital_hall": null
+      },
+      {
+       "level": 10,
+       "hitpoints": 40000,
+       "dps_or_effect": "280 DPS",
+       "build_cost": {
+        "amount": 1000000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 9,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Clan House",
+   "slug": "clan-house",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/clan-house.html",
+   "facts": {
+    "Levels": "1",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Other Building",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "1"
+   },
+   "tables": [
+    {
+     "caption": "Clan House stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "800",
+       "—",
+       "—",
+       "1",
+       "1"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 800,
+       "dps_or_effect": null,
+       "build_cost": null,
+       "district_hall": 1,
+       "capital_hall": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Crusher",
+   "slug": "crusher",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/crusher.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "2x2",
+    "Village": "Clan Capital",
+    "Category": "Defense",
+    "Damage per second": "150",
+    "Targets": "Ground only",
+    "Range": "1.7 tiles",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "4"
+   },
+   "tables": [
+    {
+     "caption": "Crusher stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "2,300",
+       "150 DPS",
+       "4,000 Capital Gold",
+       "1",
+       "4"
+      ],
+      [
+       "2",
+       "2,550",
+       "175 DPS",
+       "8,000 Capital Gold",
+       "2",
+       "5"
+      ],
+      [
+       "3",
+       "2,700",
+       "200 DPS",
+       "16,000 Capital Gold",
+       "3",
+       "6"
+      ],
+      [
+       "4",
+       "2,950",
+       "225 DPS",
+       "27,000 Capital Gold",
+       "4",
+       "8"
+      ],
+      [
+       "5",
+       "3,200",
+       "250 DPS",
+       "45,000 Capital Gold",
+       "5",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 2300,
+       "dps_or_effect": "150 DPS",
+       "build_cost": {
+        "amount": 4000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 4
+      },
+      {
+       "level": 2,
+       "hitpoints": 2550,
+       "dps_or_effect": "175 DPS",
+       "build_cost": {
+        "amount": 8000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 5
+      },
+      {
+       "level": 3,
+       "hitpoints": 2700,
+       "dps_or_effect": "200 DPS",
+       "build_cost": {
+        "amount": 16000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 6
+      },
+      {
+       "level": 4,
+       "hitpoints": 2950,
+       "dps_or_effect": "225 DPS",
+       "build_cost": {
+        "amount": 27000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 8
+      },
+      {
+       "level": 5,
+       "hitpoints": 3200,
+       "dps_or_effect": "250 DPS",
+       "build_cost": {
+        "amount": 45000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "District Hall",
+   "slug": "district-hall",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/district-hall.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "4x4",
+    "Village": "Clan Capital",
+    "Category": "Other Building"
+   },
+   "tables": [
+    {
+     "caption": "District Hall stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "6,000",
+       "—",
+       "12,500 Capital Gold",
+       "—",
+       "—"
+      ],
+      [
+       "2",
+       "7,000",
+       "—",
+       "25,000 Capital Gold",
+       "—",
+       "—"
+      ],
+      [
+       "3",
+       "8,000",
+       "—",
+       "75,000 Capital Gold",
+       "—",
+       "—"
+      ],
+      [
+       "4",
+       "9,000",
+       "—",
+       "150,000 Capital Gold",
+       "—",
+       "—"
+      ],
+      [
+       "5",
+       "10,000",
+       "—",
+       "300,000 Capital Gold",
+       "—",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 6000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 12500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": null,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 7000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 25000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": null,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 8000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 75000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": null,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 9000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 150000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": null,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 10000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 300000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": null,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Endless Haste Spell Factory",
+   "slug": "endless-haste-spell-factory",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/endless-haste-spell-factory.html",
+   "facts": {
+    "Levels": "4",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Endless Haste Spell Factory stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,000",
+       "—",
+       "25,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,150",
+       "—",
+       "50,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,300",
+       "—",
+       "125,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,450",
+       "—",
+       "250,000 Capital Gold",
+       "4",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 25000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1300,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 125000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1450,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 250000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Flying Fortress Yard",
+   "slug": "flying-fortress-yard",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/flying-fortress-yard.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "4x4",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Flying Fortress Yard stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,500",
+       "—",
+       "25,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,750",
+       "—",
+       "50,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "2,000",
+       "—",
+       "150,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "2,250",
+       "—",
+       "300,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "2,500",
+       "—",
+       "600,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1500,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 25000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1750,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 2000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 150000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 2250,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 300000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 2500,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 600000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Frost Spell Factory",
+   "slug": "frost-spell-factory",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/frost-spell-factory.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Frost Spell Factory stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,000",
+       "—",
+       "15,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,150",
+       "—",
+       "30,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,300",
+       "—",
+       "60,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,450",
+       "—",
+       "120,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "1,600",
+       "—",
+       "250,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 15000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 30000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1300,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 60000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1450,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 120000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 250000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Giant Cannon",
+   "slug": "giant-cannon",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/giant-cannon.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Defense",
+    "Damage per second": "80",
+    "Targets": "Ground only",
+    "Range": "10 tiles",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "5"
+   },
+   "tables": [
+    {
+     "caption": "Giant Cannon stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "3,700",
+       "80 DPS",
+       "10,000 Capital Gold",
+       "1",
+       "5"
+      ],
+      [
+       "2",
+       "3,900",
+       "90 DPS",
+       "20,000 Capital Gold",
+       "2",
+       "6"
+      ],
+      [
+       "3",
+       "4,100",
+       "100 DPS",
+       "40,000 Capital Gold",
+       "3",
+       "7"
+      ],
+      [
+       "4",
+       "4,300",
+       "110 DPS",
+       "63,000 Capital Gold",
+       "4",
+       "8"
+      ],
+      [
+       "5",
+       "4,500",
+       "120 DPS",
+       "105,000 Capital Gold",
+       "5",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 3700,
+       "dps_or_effect": "80 DPS",
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 5
+      },
+      {
+       "level": 2,
+       "hitpoints": 3900,
+       "dps_or_effect": "90 DPS",
+       "build_cost": {
+        "amount": 20000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 6
+      },
+      {
+       "level": 3,
+       "hitpoints": 4100,
+       "dps_or_effect": "100 DPS",
+       "build_cost": {
+        "amount": 40000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 7
+      },
+      {
+       "level": 4,
+       "hitpoints": 4300,
+       "dps_or_effect": "110 DPS",
+       "build_cost": {
+        "amount": 63000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 8
+      },
+      {
+       "level": 5,
+       "hitpoints": 4500,
+       "dps_or_effect": "120 DPS",
+       "build_cost": {
+        "amount": 105000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Goblin Thrower",
+   "slug": "goblin-thrower",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/goblin-thrower.html",
+   "facts": {
+    "Levels": "4",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Defense",
+    "Damage per second": "19",
+    "Targets": "Ground only",
+    "Range": "9 tiles",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Goblin Thrower stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "3,100",
+       "19 DPS",
+       "16,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "3,400",
+       "21 DPS",
+       "32,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "3,700",
+       "23 DPS",
+       "64,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "4,000",
+       "25 DPS",
+       "99,000 Capital Gold",
+       "4",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 3100,
+       "dps_or_effect": "19 DPS",
+       "build_cost": {
+        "amount": 16000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 3400,
+       "dps_or_effect": "21 DPS",
+       "build_cost": {
+        "amount": 32000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 3700,
+       "dps_or_effect": "23 DPS",
+       "build_cost": {
+        "amount": 64000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 4000,
+       "dps_or_effect": "25 DPS",
+       "build_cost": {
+        "amount": 99000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Graveyard Spell Factory",
+   "slug": "graveyard-spell-factory",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/graveyard-spell-factory.html",
+   "facts": {
+    "Levels": "4",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Graveyard Spell Factory stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,000",
+       "—",
+       "20,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,150",
+       "—",
+       "40,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,300",
+       "—",
+       "75,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,450",
+       "—",
+       "150,000 Capital Gold",
+       "4",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 20000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 40000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1300,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 75000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1450,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 150000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Heal Spell Factory",
+   "slug": "heal-spell-factory",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/heal-spell-factory.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Heal Spell Factory stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,000",
+       "—",
+       "10,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,150",
+       "—",
+       "25,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,300",
+       "—",
+       "50,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,450",
+       "—",
+       "100,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "1,600",
+       "—",
+       "200,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 25000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1300,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1450,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 100000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 200000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hog Raider Barracks",
+   "slug": "hog-raider-barracks",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/hog-raider-barracks.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Hog Raider Barracks stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,200",
+       "—",
+       "10,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,400",
+       "—",
+       "25,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,600",
+       "—",
+       "100,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,800",
+       "—",
+       "250,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "2,000",
+       "—",
+       "500,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1200,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 25000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 100000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 250000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 2000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 500000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Inferno Dragon Barracks",
+   "slug": "inferno-dragon-barracks",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/inferno-dragon-barracks.html",
+   "facts": {
+    "Levels": "4",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Inferno Dragon Barracks stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,200",
+       "—",
+       "15,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,400",
+       "—",
+       "35,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,600",
+       "—",
+       "125,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,800",
+       "—",
+       "275,000 Capital Gold",
+       "4",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1200,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 15000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 35000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 125000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 275000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Inferno Tower",
+   "slug": "inferno-tower",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/inferno-tower.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Defense",
+    "Damage per second": "200",
+    "Targets": "Ground and air",
+    "Range": "9 tiles",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "6"
+   },
+   "tables": [
+    {
+     "caption": "Inferno Tower stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "3,600",
+       "200 DPS",
+       "15,000 Capital Gold",
+       "1",
+       "6"
+      ],
+      [
+       "2",
+       "4,000",
+       "230 DPS",
+       "30,000 Capital Gold",
+       "2",
+       "7"
+      ],
+      [
+       "3",
+       "4,400",
+       "260 DPS",
+       "60,000 Capital Gold",
+       "3",
+       "8"
+      ],
+      [
+       "4",
+       "4,800",
+       "290 DPS",
+       "93,000 Capital Gold",
+       "4",
+       "9"
+      ],
+      [
+       "5",
+       "5,200",
+       "320 DPS",
+       "155,000 Capital Gold",
+       "5",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 3600,
+       "dps_or_effect": "200 DPS",
+       "build_cost": {
+        "amount": 15000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 6
+      },
+      {
+       "level": 2,
+       "hitpoints": 4000,
+       "dps_or_effect": "230 DPS",
+       "build_cost": {
+        "amount": 30000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 7
+      },
+      {
+       "level": 3,
+       "hitpoints": 4400,
+       "dps_or_effect": "260 DPS",
+       "build_cost": {
+        "amount": 60000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 8
+      },
+      {
+       "level": 4,
+       "hitpoints": 4800,
+       "dps_or_effect": "290 DPS",
+       "build_cost": {
+        "amount": 93000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 9
+      },
+      {
+       "level": 5,
+       "hitpoints": 5200,
+       "dps_or_effect": "320 DPS",
+       "build_cost": {
+        "amount": 155000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jump Spell Factory",
+   "slug": "jump-spell-factory",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/jump-spell-factory.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Jump Spell Factory stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,000",
+       "—",
+       "10,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,150",
+       "—",
+       "20,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,300",
+       "—",
+       "40,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,450",
+       "—",
+       "80,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "1,600",
+       "—",
+       "160,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 20000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1300,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 40000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1450,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 80000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 160000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lightning Spell Factory",
+   "slug": "lightning-spell-factory",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/lightning-spell-factory.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Lightning Spell Factory stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,000",
+       "—",
+       "10,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,150",
+       "—",
+       "20,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,300",
+       "—",
+       "40,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,450",
+       "—",
+       "80,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "1,600",
+       "—",
+       "160,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 20000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1300,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 40000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1450,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 80000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 160000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mega Sparky Workshop",
+   "slug": "mega-sparky-workshop",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/mega-sparky-workshop.html",
+   "facts": {
+    "Levels": "4",
+    "Size": "4x4",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Mega Sparky Workshop stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,500",
+       "—",
+       "37,500 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,750",
+       "—",
+       "75,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "2,000",
+       "—",
+       "200,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "2,250",
+       "—",
+       "400,000 Capital Gold",
+       "4",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1500,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 37500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1750,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 75000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 2000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 200000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 2250,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 400000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mini-Minion Hive",
+   "slug": "mini-minion-hive",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/mini-minion-hive.html",
+   "facts": {
+    "Levels": "4",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Defense",
+    "Damage per second": "75",
+    "Targets": "Ground and air",
+    "Range": "14 tiles",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Mini-Minion Hive stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "4,400",
+       "75 DPS",
+       "17,500 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "4,800",
+       "90 DPS",
+       "35,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "5,200",
+       "105 DPS",
+       "70,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "5,600",
+       "120 DPS",
+       "113,000 Capital Gold",
+       "4",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 4400,
+       "dps_or_effect": "75 DPS",
+       "build_cost": {
+        "amount": 17500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 4800,
+       "dps_or_effect": "90 DPS",
+       "build_cost": {
+        "amount": 35000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 5200,
+       "dps_or_effect": "105 DPS",
+       "build_cost": {
+        "amount": 70000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 5600,
+       "dps_or_effect": "120 DPS",
+       "build_cost": {
+        "amount": 113000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Minion Barracks",
+   "slug": "minion-barracks",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/minion-barracks.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Minion Barracks stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,200",
+       "—",
+       "5,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,400",
+       "—",
+       "12,500 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,600",
+       "—",
+       "50,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,800",
+       "—",
+       "125,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "2,000",
+       "—",
+       "250,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1200,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 5000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 12500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 125000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 2000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 250000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mountain Golem Quarry",
+   "slug": "mountain-golem-quarry",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/mountain-golem-quarry.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "5x5",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Mountain Golem Quarry stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,500",
+       "—",
+       "25,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,750",
+       "—",
+       "50,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "2,000",
+       "—",
+       "150,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "2,250",
+       "—",
+       "300,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "2,500",
+       "—",
+       "600,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1500,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 25000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1750,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 2000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 150000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 2250,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 300000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 2500,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 600000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Multi Cannon",
+   "slug": "multi-cannon",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/multi-cannon.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "2x2",
+    "Village": "Clan Capital",
+    "Category": "Defense",
+    "Damage per second": "80",
+    "Targets": "Ground only",
+    "Range": "6 tiles",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "2"
+   },
+   "tables": [
+    {
+     "caption": "Multi Cannon stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,800",
+       "80 DPS",
+       "4,000 Capital Gold",
+       "1",
+       "2"
+      ],
+      [
+       "2",
+       "2,050",
+       "90 DPS",
+       "8,000 Capital Gold",
+       "2",
+       "3"
+      ],
+      [
+       "3",
+       "2,300",
+       "100 DPS",
+       "16,000 Capital Gold",
+       "3",
+       "5"
+      ],
+      [
+       "4",
+       "2,550",
+       "110 DPS",
+       "27,000 Capital Gold",
+       "4",
+       "7"
+      ],
+      [
+       "5",
+       "2,800",
+       "120 DPS",
+       "45,000 Capital Gold",
+       "5",
+       "9"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1800,
+       "dps_or_effect": "80 DPS",
+       "build_cost": {
+        "amount": 4000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 2
+      },
+      {
+       "level": 2,
+       "hitpoints": 2050,
+       "dps_or_effect": "90 DPS",
+       "build_cost": {
+        "amount": 8000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 2300,
+       "dps_or_effect": "100 DPS",
+       "build_cost": {
+        "amount": 16000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 5
+      },
+      {
+       "level": 4,
+       "hitpoints": 2550,
+       "dps_or_effect": "110 DPS",
+       "build_cost": {
+        "amount": 27000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 7
+      },
+      {
+       "level": 5,
+       "hitpoints": 2800,
+       "dps_or_effect": "120 DPS",
+       "build_cost": {
+        "amount": 45000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Multi Mortar",
+   "slug": "multi-mortar",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/multi-mortar.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "2x2",
+    "Village": "Clan Capital",
+    "Category": "Defense",
+    "Damage per second": "80",
+    "Targets": "Ground only",
+    "Range": "10 tiles",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "2"
+   },
+   "tables": [
+    {
+     "caption": "Multi Mortar stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,700",
+       "80 DPS",
+       "5,000 Capital Gold",
+       "1",
+       "2"
+      ],
+      [
+       "2",
+       "1,900",
+       "90 DPS",
+       "10,000 Capital Gold",
+       "2",
+       "3"
+      ],
+      [
+       "3",
+       "2,100",
+       "100 DPS",
+       "20,000 Capital Gold",
+       "3",
+       "5"
+      ],
+      [
+       "4",
+       "2,300",
+       "110 DPS",
+       "33,000 Capital Gold",
+       "4",
+       "7"
+      ],
+      [
+       "5",
+       "2,500",
+       "120 DPS",
+       "55,000 Capital Gold",
+       "5",
+       "9"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1700,
+       "dps_or_effect": "80 DPS",
+       "build_cost": {
+        "amount": 5000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 2
+      },
+      {
+       "level": 2,
+       "hitpoints": 1900,
+       "dps_or_effect": "90 DPS",
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 2100,
+       "dps_or_effect": "100 DPS",
+       "build_cost": {
+        "amount": 20000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 5
+      },
+      {
+       "level": 4,
+       "hitpoints": 2300,
+       "dps_or_effect": "110 DPS",
+       "build_cost": {
+        "amount": 33000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 7
+      },
+      {
+       "level": 5,
+       "hitpoints": 2500,
+       "dps_or_effect": "120 DPS",
+       "build_cost": {
+        "amount": 55000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Power P.E.K.K.A Barracks",
+   "slug": "power-pekka-barracks",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/power-pekka-barracks.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Power P.E.K.K.A Barracks stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,200",
+       "—",
+       "10,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,400",
+       "—",
+       "25,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,600",
+       "—",
+       "100,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,800",
+       "—",
+       "250,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "2,000",
+       "—",
+       "500,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1200,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 25000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 100000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 250000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 2000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 500000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rage Spell Factory",
+   "slug": "rage-spell-factory",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/rage-spell-factory.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Rage Spell Factory stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,000",
+       "—",
+       "15,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,150",
+       "—",
+       "30,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,300",
+       "—",
+       "60,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,450",
+       "—",
+       "120,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "1,600",
+       "—",
+       "250,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 15000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 30000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1300,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 60000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1450,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 120000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 250000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Raid Cart Barracks",
+   "slug": "raid-cart-barracks",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/raid-cart-barracks.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Raid Cart Barracks stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,200",
+       "—",
+       "10,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,400",
+       "—",
+       "25,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,600",
+       "—",
+       "100,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,800",
+       "—",
+       "250,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "2,000",
+       "—",
+       "500,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1200,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 25000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 100000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 250000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 2000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 500000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Raid Cart Post",
+   "slug": "raid-cart-post",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/raid-cart-post.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "6"
+   },
+   "tables": [
+    {
+     "caption": "Raid Cart Post stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "800",
+       "—",
+       "9,000 Capital Gold",
+       "1",
+       "6"
+      ],
+      [
+       "2",
+       "920",
+       "—",
+       "18,000 Capital Gold",
+       "2",
+       "7"
+      ],
+      [
+       "3",
+       "1,065",
+       "—",
+       "36,000 Capital Gold",
+       "3",
+       "8"
+      ],
+      [
+       "4",
+       "1,225",
+       "—",
+       "57,000 Capital Gold",
+       "4",
+       "9"
+      ],
+      [
+       "5",
+       "1,400",
+       "—",
+       "95,000 Capital Gold",
+       "5",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 9000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 6
+      },
+      {
+       "level": 2,
+       "hitpoints": 920,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 18000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 7
+      },
+      {
+       "level": 3,
+       "hitpoints": 1065,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 36000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 8
+      },
+      {
+       "level": 4,
+       "hitpoints": 1225,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 57000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 9
+      },
+      {
+       "level": 5,
+       "hitpoints": 1400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 95000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rapid Rockets",
+   "slug": "rapid-rockets",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/rapid-rockets.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "2x2",
+    "Village": "Clan Capital",
+    "Category": "Defense",
+    "Damage per second": "143",
+    "Targets": "Air only",
+    "Range": "7 tiles",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "4"
+   },
+   "tables": [
+    {
+     "caption": "Rapid Rockets stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,400",
+       "143 DPS",
+       "5,500 Capital Gold",
+       "1",
+       "4"
+      ],
+      [
+       "2",
+       "1,500",
+       "162 DPS",
+       "11,000 Capital Gold",
+       "2",
+       "5"
+      ],
+      [
+       "3",
+       "1,600",
+       "181 DPS",
+       "22,000 Capital Gold",
+       "3",
+       "6"
+      ],
+      [
+       "4",
+       "1,700",
+       "200 DPS",
+       "36,000 Capital Gold",
+       "4",
+       "8"
+      ],
+      [
+       "5",
+       "1,900",
+       "220 DPS",
+       "60,000 Capital Gold",
+       "5",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1400,
+       "dps_or_effect": "143 DPS",
+       "build_cost": {
+        "amount": 5500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 4
+      },
+      {
+       "level": 2,
+       "hitpoints": 1500,
+       "dps_or_effect": "162 DPS",
+       "build_cost": {
+        "amount": 11000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 5
+      },
+      {
+       "level": 3,
+       "hitpoints": 1600,
+       "dps_or_effect": "181 DPS",
+       "build_cost": {
+        "amount": 22000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 6
+      },
+      {
+       "level": 4,
+       "hitpoints": 1700,
+       "dps_or_effect": "200 DPS",
+       "build_cost": {
+        "amount": 36000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 8
+      },
+      {
+       "level": 5,
+       "hitpoints": 1900,
+       "dps_or_effect": "220 DPS",
+       "build_cost": {
+        "amount": 60000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Reflector",
+   "slug": "reflector",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/reflector.html",
+   "facts": {
+    "Levels": "4",
+    "Size": "2x2",
+    "Village": "Clan Capital",
+    "Category": "Defense",
+    "Damage per second": "260",
+    "Targets": "Ground and air",
+    "Range": "10 tiles",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Reflector stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "3,300",
+       "260 DPS",
+       "7,500 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "3,600",
+       "290 DPS",
+       "15,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "3,900",
+       "320 DPS",
+       "30,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "4,200",
+       "350 DPS",
+       "48,000 Capital Gold",
+       "4",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 3300,
+       "dps_or_effect": "260 DPS",
+       "build_cost": {
+        "amount": 7500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 3600,
+       "dps_or_effect": "290 DPS",
+       "build_cost": {
+        "amount": 15000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 3900,
+       "dps_or_effect": "320 DPS",
+       "build_cost": {
+        "amount": 30000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 4200,
+       "dps_or_effect": "350 DPS",
+       "build_cost": {
+        "amount": 48000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rocket Artillery",
+   "slug": "rocket-artillery",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/rocket-artillery.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Defense",
+    "Damage per second": "140",
+    "Targets": "Ground and air",
+    "Range": "12 tiles",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "5"
+   },
+   "tables": [
+    {
+     "caption": "Rocket Artillery stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "2,400",
+       "140 DPS",
+       "12,500 Capital Gold",
+       "1",
+       "5"
+      ],
+      [
+       "2",
+       "2,800",
+       "160 DPS",
+       "25,000 Capital Gold",
+       "2",
+       "6"
+      ],
+      [
+       "3",
+       "3,200",
+       "180 DPS",
+       "50,000 Capital Gold",
+       "3",
+       "7"
+      ],
+      [
+       "4",
+       "3,600",
+       "200 DPS",
+       "78,000 Capital Gold",
+       "4",
+       "8"
+      ],
+      [
+       "5",
+       "4,000",
+       "220 DPS",
+       "130,000 Capital Gold",
+       "5",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 2400,
+       "dps_or_effect": "140 DPS",
+       "build_cost": {
+        "amount": 12500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 5
+      },
+      {
+       "level": 2,
+       "hitpoints": 2800,
+       "dps_or_effect": "160 DPS",
+       "build_cost": {
+        "amount": 25000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 6
+      },
+      {
+       "level": 3,
+       "hitpoints": 3200,
+       "dps_or_effect": "180 DPS",
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 7
+      },
+      {
+       "level": 4,
+       "hitpoints": 3600,
+       "dps_or_effect": "200 DPS",
+       "build_cost": {
+        "amount": 78000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 8
+      },
+      {
+       "level": 5,
+       "hitpoints": 4000,
+       "dps_or_effect": "220 DPS",
+       "build_cost": {
+        "amount": 130000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rocket Balloon Barracks",
+   "slug": "rocket-balloon-barracks",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/rocket-balloon-barracks.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Rocket Balloon Barracks stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,200",
+       "—",
+       "10,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,400",
+       "—",
+       "25,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,600",
+       "—",
+       "100,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,800",
+       "—",
+       "250,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "2,000",
+       "—",
+       "500,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1200,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 25000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 100000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 250000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 2000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 500000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Skeleton Barrel Barracks",
+   "slug": "skeleton-barrel-barracks",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/skeleton-barrel-barracks.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Skeleton Barrel Barracks stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,200",
+       "—",
+       "10,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,400",
+       "—",
+       "25,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,600",
+       "—",
+       "100,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,800",
+       "—",
+       "250,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "2,000",
+       "—",
+       "500,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1200,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 25000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 100000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 250000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 2000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 500000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sneaky Archer Barracks",
+   "slug": "sneaky-archer-barracks",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/sneaky-archer-barracks.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Sneaky Archer Barracks stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,200",
+       "—",
+       "5,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,400",
+       "—",
+       "12,500 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,600",
+       "—",
+       "50,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,800",
+       "—",
+       "125,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "2,000",
+       "—",
+       "250,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1200,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 5000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 12500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 125000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 2000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 250000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Spear Thrower",
+   "slug": "spear-thrower",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/spear-thrower.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "2x2",
+    "Village": "Clan Capital",
+    "Category": "Defense",
+    "Damage per second": "90",
+    "Targets": "Ground and air",
+    "Range": "9 tiles",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "1"
+   },
+   "tables": [
+    {
+     "caption": "Spear Thrower stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,200",
+       "90 DPS",
+       "3,000 Capital Gold",
+       "1",
+       "1"
+      ],
+      [
+       "2",
+       "1,350",
+       "105 DPS",
+       "6,000 Capital Gold",
+       "2",
+       "2"
+      ],
+      [
+       "3",
+       "1,500",
+       "120 DPS",
+       "12,000 Capital Gold",
+       "3",
+       "4"
+      ],
+      [
+       "4",
+       "1,650",
+       "135 DPS",
+       "21,000 Capital Gold",
+       "4",
+       "6"
+      ],
+      [
+       "5",
+       "1,800",
+       "150 DPS",
+       "35,000 Capital Gold",
+       "5",
+       "9"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1200,
+       "dps_or_effect": "90 DPS",
+       "build_cost": {
+        "amount": 3000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 1
+      },
+      {
+       "level": 2,
+       "hitpoints": 1350,
+       "dps_or_effect": "105 DPS",
+       "build_cost": {
+        "amount": 6000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 2
+      },
+      {
+       "level": 3,
+       "hitpoints": 1500,
+       "dps_or_effect": "120 DPS",
+       "build_cost": {
+        "amount": 12000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 4
+      },
+      {
+       "level": 4,
+       "hitpoints": 1650,
+       "dps_or_effect": "135 DPS",
+       "build_cost": {
+        "amount": 21000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 6
+      },
+      {
+       "level": 5,
+       "hitpoints": 1800,
+       "dps_or_effect": "150 DPS",
+       "build_cost": {
+        "amount": 35000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Spell Storage",
+   "slug": "spell-storage",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/spell-storage.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Spell Storage stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,000",
+       "—",
+       "25,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,150",
+       "—",
+       "50,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,350",
+       "—",
+       "100,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,550",
+       "—",
+       "200,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "1,750",
+       "—",
+       "400,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 25000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1350,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 100000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1550,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 200000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 1750,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 400000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Super Barbarian Barracks",
+   "slug": "super-barbarian-barracks",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/super-barbarian-barracks.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Super Barbarian Barracks stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,200",
+       "—",
+       "5,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,400",
+       "—",
+       "12,500 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,600",
+       "—",
+       "50,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,800",
+       "—",
+       "125,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "2,000",
+       "—",
+       "250,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1200,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 5000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 12500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 125000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 2000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 250000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Super Dragon Barracks",
+   "slug": "super-dragon-barracks",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/super-dragon-barracks.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Super Dragon Barracks stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,200",
+       "—",
+       "10,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,400",
+       "—",
+       "25,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,600",
+       "—",
+       "100,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,800",
+       "—",
+       "250,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "2,000",
+       "—",
+       "500,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1200,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 25000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 100000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 250000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 2000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 500000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Super Dragon Post",
+   "slug": "super-dragon-post",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/super-dragon-post.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "6"
+   },
+   "tables": [
+    {
+     "caption": "Super Dragon Post stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "800",
+       "—",
+       "12,000 Capital Gold",
+       "1",
+       "6"
+      ],
+      [
+       "2",
+       "920",
+       "—",
+       "24,000 Capital Gold",
+       "2",
+       "7"
+      ],
+      [
+       "3",
+       "1,065",
+       "—",
+       "48,000 Capital Gold",
+       "3",
+       "8"
+      ],
+      [
+       "4",
+       "1,225",
+       "—",
+       "75,000 Capital Gold",
+       "4",
+       "9"
+      ],
+      [
+       "5",
+       "1,400",
+       "—",
+       "125,000 Capital Gold",
+       "5",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 12000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 6
+      },
+      {
+       "level": 2,
+       "hitpoints": 920,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 24000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 7
+      },
+      {
+       "level": 3,
+       "hitpoints": 1065,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 48000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 8
+      },
+      {
+       "level": 4,
+       "hitpoints": 1225,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 75000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 9
+      },
+      {
+       "level": 5,
+       "hitpoints": 1400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 125000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Super Giant Barracks",
+   "slug": "super-giant-barracks",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/super-giant-barracks.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Super Giant Barracks stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,200",
+       "—",
+       "7,500 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,400",
+       "—",
+       "20,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,600",
+       "—",
+       "75,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,800",
+       "—",
+       "200,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "2,000",
+       "—",
+       "400,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1200,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 7500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 20000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 75000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 200000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 2000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 400000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Super Giant Post",
+   "slug": "super-giant-post",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/super-giant-post.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "6"
+   },
+   "tables": [
+    {
+     "caption": "Super Giant Post stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "800",
+       "—",
+       "7,500 Capital Gold",
+       "1",
+       "6"
+      ],
+      [
+       "2",
+       "920",
+       "—",
+       "15,000 Capital Gold",
+       "2",
+       "7"
+      ],
+      [
+       "3",
+       "1,065",
+       "—",
+       "30,000 Capital Gold",
+       "3",
+       "8"
+      ],
+      [
+       "4",
+       "1,225",
+       "—",
+       "48,000 Capital Gold",
+       "4",
+       "9"
+      ],
+      [
+       "5",
+       "1,400",
+       "—",
+       "80,000 Capital Gold",
+       "5",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 7500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 6
+      },
+      {
+       "level": 2,
+       "hitpoints": 920,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 15000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 7
+      },
+      {
+       "level": 3,
+       "hitpoints": 1065,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 30000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 8
+      },
+      {
+       "level": 4,
+       "hitpoints": 1225,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 48000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 9
+      },
+      {
+       "level": 5,
+       "hitpoints": 1400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 80000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Super Miner Barracks",
+   "slug": "super-miner-barracks",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/super-miner-barracks.html",
+   "facts": {
+    "Levels": "4",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Super Miner Barracks stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,200",
+       "—",
+       "17,500 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,400",
+       "—",
+       "50,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,600",
+       "—",
+       "150,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,800",
+       "—",
+       "300,000 Capital Gold",
+       "4",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1200,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 17500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 150000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 300000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Super Wizard Barracks",
+   "slug": "super-wizard-barracks",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/super-wizard-barracks.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Clan Capital",
+    "Category": "Army Building",
+    "Unlocked at": "District Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Super Wizard Barracks stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,200",
+       "—",
+       "10,000 Capital Gold",
+       "1",
+       "—"
+      ],
+      [
+       "2",
+       "1,400",
+       "—",
+       "25,000 Capital Gold",
+       "2",
+       "—"
+      ],
+      [
+       "3",
+       "1,600",
+       "—",
+       "100,000 Capital Gold",
+       "3",
+       "—"
+      ],
+      [
+       "4",
+       "1,800",
+       "—",
+       "250,000 Capital Gold",
+       "4",
+       "—"
+      ],
+      [
+       "5",
+       "2,000",
+       "—",
+       "500,000 Capital Gold",
+       "5",
+       "—"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1200,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": null
+      },
+      {
+       "level": 2,
+       "hitpoints": 1400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 25000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": null
+      },
+      {
+       "level": 3,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 100000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": null
+      },
+      {
+       "level": 4,
+       "hitpoints": 1800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 250000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": null
+      },
+      {
+       "level": 5,
+       "hitpoints": 2000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 500000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Super Wizard Tower",
+   "slug": "super-wizard-tower",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/super-wizard-tower.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "2x2",
+    "Village": "Clan Capital",
+    "Category": "Defense",
+    "Damage per second": "60",
+    "Targets": "Ground and air",
+    "Range": "5.5 tiles",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "3"
+   },
+   "tables": [
+    {
+     "caption": "Super Wizard Tower stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,800",
+       "60 DPS",
+       "6,500 Capital Gold",
+       "1",
+       "3"
+      ],
+      [
+       "2",
+       "2,100",
+       "70 DPS",
+       "13,000 Capital Gold",
+       "2",
+       "4"
+      ],
+      [
+       "3",
+       "2,400",
+       "80 DPS",
+       "26,000 Capital Gold",
+       "3",
+       "6"
+      ],
+      [
+       "4",
+       "2,700",
+       "90 DPS",
+       "42,000 Capital Gold",
+       "4",
+       "8"
+      ],
+      [
+       "5",
+       "3,000",
+       "100 DPS",
+       "70,000 Capital Gold",
+       "5",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1800,
+       "dps_or_effect": "60 DPS",
+       "build_cost": {
+        "amount": 6500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 3
+      },
+      {
+       "level": 2,
+       "hitpoints": 2100,
+       "dps_or_effect": "70 DPS",
+       "build_cost": {
+        "amount": 13000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 4
+      },
+      {
+       "level": 3,
+       "hitpoints": 2400,
+       "dps_or_effect": "80 DPS",
+       "build_cost": {
+        "amount": 26000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 6
+      },
+      {
+       "level": 4,
+       "hitpoints": 2700,
+       "dps_or_effect": "90 DPS",
+       "build_cost": {
+        "amount": 42000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 8
+      },
+      {
+       "level": 5,
+       "hitpoints": 3000,
+       "dps_or_effect": "100 DPS",
+       "build_cost": {
+        "amount": 70000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall",
+   "slug": "wall",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/buildings/wall.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "1x1",
+    "Village": "Clan Capital",
+    "Category": "Wall",
+    "Unlocked at": "District Hall 1",
+    "Capital Hall needed": "1"
+   },
+   "tables": [
+    {
+     "caption": "Wall stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "District Hall",
+      "Capital Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "5,000",
+       "—",
+       "250 Capital Gold",
+       "1",
+       "1"
+      ],
+      [
+       "2",
+       "6,500",
+       "—",
+       "500 Capital Gold",
+       "2",
+       "3"
+      ],
+      [
+       "3",
+       "8,000",
+       "—",
+       "1,500 Capital Gold",
+       "3",
+       "5"
+      ],
+      [
+       "4",
+       "9,500",
+       "—",
+       "3,500 Capital Gold",
+       "4",
+       "7"
+      ],
+      [
+       "5",
+       "11,000",
+       "—",
+       "6,000 Capital Gold",
+       "5",
+       "9"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 5000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 250,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 1,
+       "capital_hall": 1
+      },
+      {
+       "level": 2,
+       "hitpoints": 6500,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 2,
+       "capital_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 8000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 3,
+       "capital_hall": 5
+      },
+      {
+       "level": 4,
+       "hitpoints": 9500,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 3500,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 4,
+       "capital_hall": 7
+      },
+      {
+       "level": 5,
+       "hitpoints": 11000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 6000,
+        "resource": "Capital Gold"
+       },
+       "district_hall": 5,
+       "capital_hall": 9
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

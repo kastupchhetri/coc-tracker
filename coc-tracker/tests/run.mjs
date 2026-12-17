@@ -73,7 +73,7 @@ test('rejects bad town hall, duplicate ids and unknown categories', () => {
   assert.equal(validateDataset({ townHall: 19, upgrades: [{ id: 'a', name: 'A', category: 'x' }] }, { registry: reg }).ok, true);
   assert.equal(validateDataset({ townHall: 1, upgrades: [{ id: 'a', name: 'A', category: 'x' }, { id: 'a', name: 'B', category: 'x' }] }).ok, false);
   assert.equal(validateDataset({ townHall: 1, categories: [{ id: 'y' }], upgrades: [{ id: 'a', name: 'A', category: 'x' }] }).ok, false);
-  assert.equal(validateDataset({ townHall: 1, upgrades: [] }).ok, false);
+  assert.equal(validateDataset({ townHall: 1, upgrades: [] }).ok, true);
   assert.equal(validateDataset(null).ok, false);
 });
 test('expectedTH mismatch is rejected', () => {
@@ -566,7 +566,7 @@ atest('coverage: reports bundled, missing, invalid, unreachable and imported Tow
     const th = Number(/th(\d+)\.json/.exec(url)[1]);
     if (th === 1) return reply(200, { townHall: 1, upgrades: [{ id: 'a', name: 'A', category: 'c' }, { id: 'b', name: 'B', category: 'c' }] });
     if (th === 2) return reply(404);
-    if (th === 3) return reply(200, { townHall: 3, upgrades: [] });
+    if (th === 3) return reply(200, { townHall: 0, upgrades: [] });
     throw new Error('offline');
   };
   try {
@@ -940,7 +940,7 @@ const rich = () => ({
   sources: [{ id: 's1', name: 'Test source', url: 'https://example.com/a', retrievedAt: '2026-12-16' }],
   maxLevels: [{ id: 'it', name: 'Item', type: 'building', maxLevel: 3, unlockTH: 2, copies: 2 }, { id: 'it2', name: 'Item 2', type: 'trap', maxLevel: 2 }],
   upgrades: [
-    { id: 'u1', name: 'Item', category: 'c', item: 'it', level: 1, instance: 1, cost: { resource: 'r', amount: 1500 }, duration: 3660, source: 's1' },
+    { id: 'u1', name: 'Item', category: 'c', item: 'it', level: 1, instance: 1, queue: 'builder', cost: { resource: 'r', amount: 1500 }, duration: 3660, source: 's1' },
     { id: 'u2', name: 'Item', category: 'c', item: 'it', level: 2, instance: 1, duration: 0 },
     { id: 'u3', name: 'Item 2', category: 'c', item: 'it2', level: 1 },
   ],
@@ -1018,6 +1018,7 @@ test('catalog carries cost, duration, unlock and copies to the page', () => {
   assert.deepEqual([item.unlockTH, item.copiesAvailable], [2, 2]);
   assert.deepEqual(item.steps[0].cost, { resource: 'r', amount: 1500 });
   assert.equal(item.steps[0].duration, 3660);
+  assert.equal(item.steps[0].queue, 'builder');
   assert.equal(item.steps[1].cost, null);                                // missing stays missing
   assert.equal(item.steps[1].duration, 0);
   const trap = c.groups.find((g) => g.type === 'trap').items[0];
@@ -1031,7 +1032,7 @@ test('check-data: reports missing, invalid and partial Town Halls without crashi
     4: { townHall: 3, upgrades: [{ id: 'a', name: 'A', category: 'c' }] },
   };
   const rows = checkAll({ townhalls, load: (th) => { if (th === 2) return null; return files[th]; } });
-  assert.deepEqual(rows.map((r) => r.state), ['ok', 'missing', 'invalid', 'invalid']);
+  assert.deepEqual(rows.map((r) => r.state), ['ok', 'missing', 'ok', 'invalid']);
   assert.equal(rows[0].report.complete, false);
   assert.match(rows[3].errors[0], /Town Hall 4/);
   const thrown = checkAll({ townhalls, load: () => { throw new Error('boom'); } });

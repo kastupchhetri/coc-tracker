@@ -1,0 +1,3411 @@
+{
+ "collection": "bb_troops",
+ "game_build": "19.32.5",
+ "read_on": "2026-11-27",
+ "wiki": "https://goblinsfarm.com/wiki/builder-base/troops/",
+ "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
+ "entries": [
+  {
+   "name": "Baby Dragon",
+   "slug": "baby-dragon",
+   "url": "https://goblinsfarm.com/wiki/builder-base/troops/baby-dragon.html",
+   "facts": {
+    "Housing space": "12",
+    "Levels": "16",
+    "Village": "Builder Base",
+    "Targets": "Ground and air",
+    "Range": "2 tiles",
+    "Moves": "Air"
+   },
+   "tables": [
+    {
+     "caption": "Baby Dragon stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,331",
+       "62",
+       "—",
+       "—",
+       "4"
+      ],
+      [
+       "2",
+       "1,331",
+       "62",
+       "360,000 Builder Elixir",
+       "16 h",
+       "4"
+      ],
+      [
+       "3",
+       "1,464",
+       "68",
+       "380,000 Builder Elixir",
+       "20 h",
+       "4"
+      ],
+      [
+       "4",
+       "1,464",
+       "68",
+       "400,000 Builder Elixir",
+       "1 d",
+       "4"
+      ],
+      [
+       "5",
+       "1,611",
+       "75",
+       "1,000,000 Builder Elixir",
+       "1 d 12 h",
+       "5"
+      ],
+      [
+       "6",
+       "1,611",
+       "75",
+       "1,200,000 Builder Elixir",
+       "2 d",
+       "5"
+      ],
+      [
+       "7",
+       "1,772",
+       "83",
+       "1,400,000 Builder Elixir",
+       "2 d",
+       "6"
+      ],
+      [
+       "8",
+       "1,772",
+       "83",
+       "1,600,000 Builder Elixir",
+       "2 d 12 h",
+       "6"
+      ],
+      [
+       "9",
+       "1,949",
+       "91",
+       "2,400,000 Builder Elixir",
+       "3 d 12 h",
+       "7"
+      ],
+      [
+       "10",
+       "1,949",
+       "91",
+       "2,600,000 Builder Elixir",
+       "4 d 12 h",
+       "7"
+      ],
+      [
+       "11",
+       "2,144",
+       "100",
+       "3,400,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "12",
+       "2,144",
+       "100",
+       "3,600,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "13",
+       "2,358",
+       "110",
+       "4,100,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "14",
+       "2,358",
+       "110",
+       "4,300,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "15",
+       "2,358",
+       "120",
+       "5,100,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ],
+      [
+       "16",
+       "2,358",
+       "120",
+       "5,500,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1331,
+       "dps": 62,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "builder_hall": 4
+      },
+      {
+       "level": 2,
+       "hitpoints": 1331,
+       "dps": 62,
+       "upgrade_cost": {
+        "amount": 360000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 57600,
+       "builder_hall": 4
+      },
+      {
+       "level": 3,
+       "hitpoints": 1464,
+       "dps": 68,
+       "upgrade_cost": {
+        "amount": 380000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 72000,
+       "builder_hall": 4
+      },
+      {
+       "level": 4,
+       "hitpoints": 1464,
+       "dps": 68,
+       "upgrade_cost": {
+        "amount": 400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 1611,
+       "dps": 75,
+       "upgrade_cost": {
+        "amount": 1000000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 1611,
+       "dps": 75,
+       "upgrade_cost": {
+        "amount": 1200000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "builder_hall": 5
+      },
+      {
+       "level": 7,
+       "hitpoints": 1772,
+       "dps": 83,
+       "upgrade_cost": {
+        "amount": 1400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 8,
+       "hitpoints": 1772,
+       "dps": 83,
+       "upgrade_cost": {
+        "amount": 1600000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "builder_hall": 6
+      },
+      {
+       "level": 9,
+       "hitpoints": 1949,
+       "dps": 91,
+       "upgrade_cost": {
+        "amount": 2400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 302400,
+       "builder_hall": 7
+      },
+      {
+       "level": 10,
+       "hitpoints": 1949,
+       "dps": 91,
+       "upgrade_cost": {
+        "amount": 2600000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "builder_hall": 7
+      },
+      {
+       "level": 11,
+       "hitpoints": 2144,
+       "dps": 100,
+       "upgrade_cost": {
+        "amount": 3400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 12,
+       "hitpoints": 2144,
+       "dps": 100,
+       "upgrade_cost": {
+        "amount": 3600000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 13,
+       "hitpoints": 2358,
+       "dps": 110,
+       "upgrade_cost": {
+        "amount": 4100000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 14,
+       "hitpoints": 2358,
+       "dps": 110,
+       "upgrade_cost": {
+        "amount": 4300000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 15,
+       "hitpoints": 2358,
+       "dps": 120,
+       "upgrade_cost": {
+        "amount": 5100000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      },
+      {
+       "level": 16,
+       "hitpoints": 2358,
+       "dps": 120,
+       "upgrade_cost": {
+        "amount": 5500000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Beta Minion",
+   "slug": "beta-minion",
+   "url": "https://goblinsfarm.com/wiki/builder-base/troops/beta-minion.html",
+   "facts": {
+    "Housing space": "3",
+    "Levels": "18",
+    "Village": "Builder Base",
+    "Targets": "Ground and air",
+    "Range": "3.5 tiles",
+    "Moves": "Air"
+   },
+   "tables": [
+    {
+     "caption": "Beta Minion stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "200",
+       "60",
+       "—",
+       "—",
+       "3"
+      ],
+      [
+       "2",
+       "200",
+       "60",
+       "50,000 Builder Elixir",
+       "4 h",
+       "3"
+      ],
+      [
+       "3",
+       "220",
+       "65",
+       "110,000 Builder Elixir",
+       "8 h",
+       "3"
+      ],
+      [
+       "4",
+       "220",
+       "65",
+       "220,000 Builder Elixir",
+       "12 h",
+       "3"
+      ],
+      [
+       "5",
+       "242",
+       "72",
+       "330,000 Builder Elixir",
+       "18 h",
+       "4"
+      ],
+      [
+       "6",
+       "242",
+       "72",
+       "360,000 Builder Elixir",
+       "1 d",
+       "4"
+      ],
+      [
+       "7",
+       "266",
+       "81",
+       "900,000 Builder Elixir",
+       "1 d 12 h",
+       "5"
+      ],
+      [
+       "8",
+       "266",
+       "81",
+       "1,100,000 Builder Elixir",
+       "2 d",
+       "5"
+      ],
+      [
+       "9",
+       "293",
+       "90",
+       "1,300,000 Builder Elixir",
+       "2 d",
+       "6"
+      ],
+      [
+       "10",
+       "293",
+       "90",
+       "1,500,000 Builder Elixir",
+       "2 d 12 h",
+       "6"
+      ],
+      [
+       "11",
+       "322",
+       "99",
+       "2,300,000 Builder Elixir",
+       "3 d 12 h",
+       "7"
+      ],
+      [
+       "12",
+       "322",
+       "99",
+       "2,500,000 Builder Elixir",
+       "4 d 12 h",
+       "7"
+      ],
+      [
+       "13",
+       "355",
+       "108",
+       "3,300,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "14",
+       "355",
+       "108",
+       "3,500,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "15",
+       "390",
+       "117",
+       "4,000,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "16",
+       "390",
+       "117",
+       "4,200,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "17",
+       "429",
+       "126",
+       "4,800,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ],
+      [
+       "18",
+       "429",
+       "126",
+       "5,400,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 200,
+       "dps": 60,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "builder_hall": 3
+      },
+      {
+       "level": 2,
+       "hitpoints": 200,
+       "dps": 60,
+       "upgrade_cost": {
+        "amount": 50000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 14400,
+       "builder_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 220,
+       "dps": 65,
+       "upgrade_cost": {
+        "amount": 110000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 28800,
+       "builder_hall": 3
+      },
+      {
+       "level": 4,
+       "hitpoints": 220,
+       "dps": 65,
+       "upgrade_cost": {
+        "amount": 220000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 43200,
+       "builder_hall": 3
+      },
+      {
+       "level": 5,
+       "hitpoints": 242,
+       "dps": 72,
+       "upgrade_cost": {
+        "amount": 330000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 64800,
+       "builder_hall": 4
+      },
+      {
+       "level": 6,
+       "hitpoints": 242,
+       "dps": 72,
+       "upgrade_cost": {
+        "amount": 360000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "builder_hall": 4
+      },
+      {
+       "level": 7,
+       "hitpoints": 266,
+       "dps": 81,
+       "upgrade_cost": {
+        "amount": 900000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "builder_hall": 5
+      },
+      {
+       "level": 8,
+       "hitpoints": 266,
+       "dps": 81,
+       "upgrade_cost": {
+        "amount": 1100000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "builder_hall": 5
+      },
+      {
+       "level": 9,
+       "hitpoints": 293,
+       "dps": 90,
+       "upgrade_cost": {
+        "amount": 1300000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 10,
+       "hitpoints": 293,
+       "dps": 90,
+       "upgrade_cost": {
+        "amount": 1500000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "builder_hall": 6
+      },
+      {
+       "level": 11,
+       "hitpoints": 322,
+       "dps": 99,
+       "upgrade_cost": {
+        "amount": 2300000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 302400,
+       "builder_hall": 7
+      },
+      {
+       "level": 12,
+       "hitpoints": 322,
+       "dps": 99,
+       "upgrade_cost": {
+        "amount": 2500000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "builder_hall": 7
+      },
+      {
+       "level": 13,
+       "hitpoints": 355,
+       "dps": 108,
+       "upgrade_cost": {
+        "amount": 3300000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 14,
+       "hitpoints": 355,
+       "dps": 108,
+       "upgrade_cost": {
+        "amount": 3500000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 15,
+       "hitpoints": 390,
+       "dps": 117,
+       "upgrade_cost": {
+        "amount": 4000000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 16,
+       "hitpoints": 390,
+       "dps": 117,
+       "upgrade_cost": {
+        "amount": 4200000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 17,
+       "hitpoints": 429,
+       "dps": 126,
+       "upgrade_cost": {
+        "amount": 4800000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      },
+      {
+       "level": 18,
+       "hitpoints": 429,
+       "dps": 126,
+       "upgrade_cost": {
+        "amount": 5400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bomber",
+   "slug": "bomber",
+   "url": "https://goblinsfarm.com/wiki/builder-base/troops/bomber.html",
+   "facts": {
+    "Housing space": "12",
+    "Levels": "16",
+    "Village": "Builder Base",
+    "Targets": "Ground only",
+    "Range": "3.5 tiles",
+    "Moves": "Ground"
+   },
+   "tables": [
+    {
+     "caption": "Bomber stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "605",
+       "80",
+       "—",
+       "—",
+       "4"
+      ],
+      [
+       "2",
+       "605",
+       "80",
+       "320,000 Builder Elixir",
+       "16 h",
+       "4"
+      ],
+      [
+       "3",
+       "666",
+       "90",
+       "340,000 Builder Elixir",
+       "20 h",
+       "4"
+      ],
+      [
+       "4",
+       "666",
+       "90",
+       "360,000 Builder Elixir",
+       "1 d",
+       "4"
+      ],
+      [
+       "5",
+       "732",
+       "100",
+       "900,000 Builder Elixir",
+       "1 d 12 h",
+       "5"
+      ],
+      [
+       "6",
+       "732",
+       "100",
+       "1,000,000 Builder Elixir",
+       "2 d",
+       "5"
+      ],
+      [
+       "7",
+       "805",
+       "110",
+       "1,200,000 Builder Elixir",
+       "2 d",
+       "6"
+      ],
+      [
+       "8",
+       "805",
+       "110",
+       "1,400,000 Builder Elixir",
+       "2 d 12 h",
+       "6"
+      ],
+      [
+       "9",
+       "886",
+       "120",
+       "2,200,000 Builder Elixir",
+       "3 d 12 h",
+       "7"
+      ],
+      [
+       "10",
+       "886",
+       "120",
+       "2,400,000 Builder Elixir",
+       "4 d 12 h",
+       "7"
+      ],
+      [
+       "11",
+       "974",
+       "130",
+       "3,200,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "12",
+       "974",
+       "130",
+       "3,400,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "13",
+       "1,072",
+       "140",
+       "3,900,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "14",
+       "1,072",
+       "140",
+       "4,100,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "15",
+       "1,179",
+       "150",
+       "4,700,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ],
+      [
+       "16",
+       "1,179",
+       "150",
+       "5,300,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 605,
+       "dps": 80,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "builder_hall": 4
+      },
+      {
+       "level": 2,
+       "hitpoints": 605,
+       "dps": 80,
+       "upgrade_cost": {
+        "amount": 320000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 57600,
+       "builder_hall": 4
+      },
+      {
+       "level": 3,
+       "hitpoints": 666,
+       "dps": 90,
+       "upgrade_cost": {
+        "amount": 340000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 72000,
+       "builder_hall": 4
+      },
+      {
+       "level": 4,
+       "hitpoints": 666,
+       "dps": 90,
+       "upgrade_cost": {
+        "amount": 360000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 732,
+       "dps": 100,
+       "upgrade_cost": {
+        "amount": 900000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 732,
+       "dps": 100,
+       "upgrade_cost": {
+        "amount": 1000000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "builder_hall": 5
+      },
+      {
+       "level": 7,
+       "hitpoints": 805,
+       "dps": 110,
+       "upgrade_cost": {
+        "amount": 1200000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 8,
+       "hitpoints": 805,
+       "dps": 110,
+       "upgrade_cost": {
+        "amount": 1400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "builder_hall": 6
+      },
+      {
+       "level": 9,
+       "hitpoints": 886,
+       "dps": 120,
+       "upgrade_cost": {
+        "amount": 2200000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 302400,
+       "builder_hall": 7
+      },
+      {
+       "level": 10,
+       "hitpoints": 886,
+       "dps": 120,
+       "upgrade_cost": {
+        "amount": 2400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "builder_hall": 7
+      },
+      {
+       "level": 11,
+       "hitpoints": 974,
+       "dps": 130,
+       "upgrade_cost": {
+        "amount": 3200000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 12,
+       "hitpoints": 974,
+       "dps": 130,
+       "upgrade_cost": {
+        "amount": 3400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 13,
+       "hitpoints": 1072,
+       "dps": 140,
+       "upgrade_cost": {
+        "amount": 3900000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 14,
+       "hitpoints": 1072,
+       "dps": 140,
+       "upgrade_cost": {
+        "amount": 4100000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 15,
+       "hitpoints": 1179,
+       "dps": 150,
+       "upgrade_cost": {
+        "amount": 4700000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      },
+      {
+       "level": 16,
+       "hitpoints": 1179,
+       "dps": 150,
+       "upgrade_cost": {
+        "amount": 5300000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Boxer Giant",
+   "slug": "boxer-giant",
+   "url": "https://goblinsfarm.com/wiki/builder-base/troops/boxer-giant.html",
+   "facts": {
+    "Housing space": "18",
+    "Levels": "18",
+    "Village": "Builder Base",
+    "Targets": "Ground only",
+    "Range": "1 tiles",
+    "Moves": "Ground"
+   },
+   "tables": [
+    {
+     "caption": "Boxer Giant stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "2,530",
+       "65",
+       "—",
+       "—",
+       "3"
+      ],
+      [
+       "2",
+       "2,530",
+       "65",
+       "60,000 Builder Elixir",
+       "5 h",
+       "3"
+      ],
+      [
+       "3",
+       "2,783",
+       "70",
+       "120,000 Builder Elixir",
+       "10 h",
+       "3"
+      ],
+      [
+       "4",
+       "2,783",
+       "70",
+       "240,000 Builder Elixir",
+       "16 h",
+       "3"
+      ],
+      [
+       "5",
+       "3,061",
+       "76",
+       "350,000 Builder Elixir",
+       "20 h",
+       "4"
+      ],
+      [
+       "6",
+       "3,061",
+       "76",
+       "380,000 Builder Elixir",
+       "1 d",
+       "4"
+      ],
+      [
+       "7",
+       "3,367",
+       "83",
+       "1,000,000 Builder Elixir",
+       "1 d 12 h",
+       "5"
+      ],
+      [
+       "8",
+       "3,367",
+       "83",
+       "1,200,000 Builder Elixir",
+       "2 d",
+       "5"
+      ],
+      [
+       "9",
+       "3,704",
+       "91",
+       "1,300,000 Builder Elixir",
+       "2 d",
+       "6"
+      ],
+      [
+       "10",
+       "3,704",
+       "91",
+       "1,500,000 Builder Elixir",
+       "2 d 12 h",
+       "6"
+      ],
+      [
+       "11",
+       "4,075",
+       "100",
+       "2,300,000 Builder Elixir",
+       "3 d 12 h",
+       "7"
+      ],
+      [
+       "12",
+       "4,075",
+       "100",
+       "2,500,000 Builder Elixir",
+       "4 d 12 h",
+       "7"
+      ],
+      [
+       "13",
+       "4,482",
+       "109",
+       "3,300,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "14",
+       "4,482",
+       "109",
+       "3,500,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "15",
+       "4,930",
+       "119",
+       "4,000,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "16",
+       "4,930",
+       "119",
+       "4,200,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "17",
+       "5,423",
+       "129",
+       "4,800,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ],
+      [
+       "18",
+       "5,423",
+       "129",
+       "5,400,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 2530,
+       "dps": 65,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "builder_hall": 3
+      },
+      {
+       "level": 2,
+       "hitpoints": 2530,
+       "dps": 65,
+       "upgrade_cost": {
+        "amount": 60000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 18000,
+       "builder_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 2783,
+       "dps": 70,
+       "upgrade_cost": {
+        "amount": 120000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 36000,
+       "builder_hall": 3
+      },
+      {
+       "level": 4,
+       "hitpoints": 2783,
+       "dps": 70,
+       "upgrade_cost": {
+        "amount": 240000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 57600,
+       "builder_hall": 3
+      },
+      {
+       "level": 5,
+       "hitpoints": 3061,
+       "dps": 76,
+       "upgrade_cost": {
+        "amount": 350000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 72000,
+       "builder_hall": 4
+      },
+      {
+       "level": 6,
+       "hitpoints": 3061,
+       "dps": 76,
+       "upgrade_cost": {
+        "amount": 380000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "builder_hall": 4
+      },
+      {
+       "level": 7,
+       "hitpoints": 3367,
+       "dps": 83,
+       "upgrade_cost": {
+        "amount": 1000000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "builder_hall": 5
+      },
+      {
+       "level": 8,
+       "hitpoints": 3367,
+       "dps": 83,
+       "upgrade_cost": {
+        "amount": 1200000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "builder_hall": 5
+      },
+      {
+       "level": 9,
+       "hitpoints": 3704,
+       "dps": 91,
+       "upgrade_cost": {
+        "amount": 1300000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 10,
+       "hitpoints": 3704,
+       "dps": 91,
+       "upgrade_cost": {
+        "amount": 1500000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "builder_hall": 6
+      },
+      {
+       "level": 11,
+       "hitpoints": 4075,
+       "dps": 100,
+       "upgrade_cost": {
+        "amount": 2300000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 302400,
+       "builder_hall": 7
+      },
+      {
+       "level": 12,
+       "hitpoints": 4075,
+       "dps": 100,
+       "upgrade_cost": {
+        "amount": 2500000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "builder_hall": 7
+      },
+      {
+       "level": 13,
+       "hitpoints": 4482,
+       "dps": 109,
+       "upgrade_cost": {
+        "amount": 3300000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 14,
+       "hitpoints": 4482,
+       "dps": 109,
+       "upgrade_cost": {
+        "amount": 3500000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 15,
+       "hitpoints": 4930,
+       "dps": 119,
+       "upgrade_cost": {
+        "amount": 4000000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 16,
+       "hitpoints": 4930,
+       "dps": 119,
+       "upgrade_cost": {
+        "amount": 4200000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 17,
+       "hitpoints": 5423,
+       "dps": 129,
+       "upgrade_cost": {
+        "amount": 4800000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      },
+      {
+       "level": 18,
+       "hitpoints": 5423,
+       "dps": 129,
+       "upgrade_cost": {
+        "amount": 5400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cannon Cart",
+   "slug": "cannon-cart",
+   "url": "https://goblinsfarm.com/wiki/builder-base/troops/cannon-cart.html",
+   "facts": {
+    "Housing space": "16",
+    "Levels": "14",
+    "Village": "Builder Base",
+    "Targets": "Ground only",
+    "Range": "4.5 tiles",
+    "Moves": "Ground"
+   },
+   "tables": [
+    {
+     "caption": "Cannon Cart stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "666",
+       "115",
+       "—",
+       "—",
+       "5"
+      ],
+      [
+       "2",
+       "666",
+       "115",
+       "1,000,000 Builder Elixir",
+       "1 d",
+       "5"
+      ],
+      [
+       "3",
+       "732",
+       "130",
+       "1,100,000 Builder Elixir",
+       "1 d 12 h",
+       "5"
+      ],
+      [
+       "4",
+       "732",
+       "130",
+       "1,200,000 Builder Elixir",
+       "2 d",
+       "5"
+      ],
+      [
+       "5",
+       "805",
+       "150",
+       "1,400,000 Builder Elixir",
+       "2 d",
+       "6"
+      ],
+      [
+       "6",
+       "805",
+       "150",
+       "1,600,000 Builder Elixir",
+       "2 d 12 h",
+       "6"
+      ],
+      [
+       "7",
+       "886",
+       "170",
+       "2,400,000 Builder Elixir",
+       "3 d 12 h",
+       "7"
+      ],
+      [
+       "8",
+       "886",
+       "170",
+       "2,600,000 Builder Elixir",
+       "4 d 12 h",
+       "7"
+      ],
+      [
+       "9",
+       "974",
+       "190",
+       "3,400,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "10",
+       "974",
+       "190",
+       "3,600,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "11",
+       "1,072",
+       "215",
+       "4,100,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "12",
+       "1,072",
+       "215",
+       "4,300,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "13",
+       "1,179",
+       "240",
+       "5,300,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ],
+      [
+       "14",
+       "1,179",
+       "240",
+       "5,700,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 666,
+       "dps": 115,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "builder_hall": 5
+      },
+      {
+       "level": 2,
+       "hitpoints": 666,
+       "dps": 115,
+       "upgrade_cost": {
+        "amount": 1000000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "builder_hall": 5
+      },
+      {
+       "level": 3,
+       "hitpoints": 732,
+       "dps": 130,
+       "upgrade_cost": {
+        "amount": 1100000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "builder_hall": 5
+      },
+      {
+       "level": 4,
+       "hitpoints": 732,
+       "dps": 130,
+       "upgrade_cost": {
+        "amount": 1200000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "builder_hall": 5
+      },
+      {
+       "level": 5,
+       "hitpoints": 805,
+       "dps": 150,
+       "upgrade_cost": {
+        "amount": 1400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 6,
+       "hitpoints": 805,
+       "dps": 150,
+       "upgrade_cost": {
+        "amount": 1600000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 886,
+       "dps": 170,
+       "upgrade_cost": {
+        "amount": 2400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 302400,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 886,
+       "dps": 170,
+       "upgrade_cost": {
+        "amount": 2600000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "builder_hall": 7
+      },
+      {
+       "level": 9,
+       "hitpoints": 974,
+       "dps": 190,
+       "upgrade_cost": {
+        "amount": 3400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 10,
+       "hitpoints": 974,
+       "dps": 190,
+       "upgrade_cost": {
+        "amount": 3600000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 11,
+       "hitpoints": 1072,
+       "dps": 215,
+       "upgrade_cost": {
+        "amount": 4100000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 12,
+       "hitpoints": 1072,
+       "dps": 215,
+       "upgrade_cost": {
+        "amount": 4300000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 13,
+       "hitpoints": 1179,
+       "dps": 240,
+       "upgrade_cost": {
+        "amount": 5300000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      },
+      {
+       "level": 14,
+       "hitpoints": 1179,
+       "dps": 240,
+       "upgrade_cost": {
+        "amount": 5700000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Drop Ship",
+   "slug": "drop-ship",
+   "url": "https://goblinsfarm.com/wiki/builder-base/troops/drop-ship.html",
+   "facts": {
+    "Housing space": "15",
+    "Levels": "10",
+    "Village": "Builder Base",
+    "Targets": "Ground only",
+    "Range": "Melee",
+    "Moves": "Air"
+   },
+   "tables": [
+    {
+     "caption": "Drop Ship stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "3,400",
+       "10",
+       "—",
+       "—",
+       "7"
+      ],
+      [
+       "2",
+       "3,400",
+       "10",
+       "2,400,000 Builder Elixir",
+       "2 d 12 h",
+       "7"
+      ],
+      [
+       "3",
+       "3,740",
+       "10",
+       "2,600,000 Builder Elixir",
+       "3 d 12 h",
+       "7"
+      ],
+      [
+       "4",
+       "3,740",
+       "10",
+       "2,800,000 Builder Elixir",
+       "4 d 12 h",
+       "7"
+      ],
+      [
+       "5",
+       "4,114",
+       "10",
+       "3,600,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "6",
+       "4,114",
+       "10",
+       "3,800,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "7",
+       "4,525",
+       "10",
+       "4,300,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "8",
+       "4,525",
+       "10",
+       "4,500,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "9",
+       "4,978",
+       "10",
+       "5,500,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ],
+      [
+       "10",
+       "4,978",
+       "10",
+       "5,700,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 3400,
+       "dps": 10,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "builder_hall": 7
+      },
+      {
+       "level": 2,
+       "hitpoints": 3400,
+       "dps": 10,
+       "upgrade_cost": {
+        "amount": 2400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "builder_hall": 7
+      },
+      {
+       "level": 3,
+       "hitpoints": 3740,
+       "dps": 10,
+       "upgrade_cost": {
+        "amount": 2600000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 302400,
+       "builder_hall": 7
+      },
+      {
+       "level": 4,
+       "hitpoints": 3740,
+       "dps": 10,
+       "upgrade_cost": {
+        "amount": 2800000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "builder_hall": 7
+      },
+      {
+       "level": 5,
+       "hitpoints": 4114,
+       "dps": 10,
+       "upgrade_cost": {
+        "amount": 3600000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 6,
+       "hitpoints": 4114,
+       "dps": 10,
+       "upgrade_cost": {
+        "amount": 3800000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 7,
+       "hitpoints": 4525,
+       "dps": 10,
+       "upgrade_cost": {
+        "amount": 4300000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 8,
+       "hitpoints": 4525,
+       "dps": 10,
+       "upgrade_cost": {
+        "amount": 4500000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 9,
+       "hitpoints": 4978,
+       "dps": 10,
+       "upgrade_cost": {
+        "amount": 5500000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      },
+      {
+       "level": 10,
+       "hitpoints": 4978,
+       "dps": 10,
+       "upgrade_cost": {
+        "amount": 5700000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Electrofire Wizard",
+   "slug": "electrofire-wizard",
+   "url": "https://goblinsfarm.com/wiki/builder-base/troops/electrofire-wizard.html",
+   "facts": {
+    "Housing space": "14",
+    "Levels": "4",
+    "Village": "Builder Base",
+    "Targets": "Ground and air",
+    "Range": "3.5 tiles",
+    "Moves": "Ground"
+   },
+   "tables": [
+    {
+     "caption": "Electrofire Wizard stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,100",
+       "220",
+       "—",
+       "—",
+       "10"
+      ],
+      [
+       "2",
+       "1,100",
+       "220",
+       "4,400,000 Builder Elixir",
+       "6 d",
+       "10"
+      ],
+      [
+       "3",
+       "1,210",
+       "253",
+       "5,400,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ],
+      [
+       "4",
+       "1,210",
+       "253",
+       "5,800,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1100,
+       "dps": 220,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "builder_hall": 10
+      },
+      {
+       "level": 2,
+       "hitpoints": 1100,
+       "dps": 220,
+       "upgrade_cost": {
+        "amount": 4400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 10
+      },
+      {
+       "level": 3,
+       "hitpoints": 1210,
+       "dps": 253,
+       "upgrade_cost": {
+        "amount": 5400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      },
+      {
+       "level": 4,
+       "hitpoints": 1210,
+       "dps": 253,
+       "upgrade_cost": {
+        "amount": 5800000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hog Glider",
+   "slug": "hog-glider",
+   "url": "https://goblinsfarm.com/wiki/builder-base/troops/hog-glider.html",
+   "facts": {
+    "Housing space": "12",
+    "Levels": "6",
+    "Village": "Builder Base",
+    "Targets": "Ground only",
+    "Range": "Melee",
+    "Moves": "Air"
+   },
+   "tables": [
+    {
+     "caption": "Hog Glider stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "600",
+       "900",
+       "—",
+       "—",
+       "9"
+      ],
+      [
+       "2",
+       "650",
+       "1,100",
+       "4,000,000 Builder Elixir",
+       "5 d 12 h",
+       "9"
+      ],
+      [
+       "3",
+       "650",
+       "1,100",
+       "4,200,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "4",
+       "650",
+       "1,100",
+       "4,400,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "5",
+       "650",
+       "1,100",
+       "5,400,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ],
+      [
+       "6",
+       "700",
+       "1,300",
+       "5,800,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 600,
+       "dps": 900,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "builder_hall": 9
+      },
+      {
+       "level": 2,
+       "hitpoints": 650,
+       "dps": 1100,
+       "upgrade_cost": {
+        "amount": 4000000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 9
+      },
+      {
+       "level": 3,
+       "hitpoints": 650,
+       "dps": 1100,
+       "upgrade_cost": {
+        "amount": 4200000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 4,
+       "hitpoints": 650,
+       "dps": 1100,
+       "upgrade_cost": {
+        "amount": 4400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 5,
+       "hitpoints": 650,
+       "dps": 1100,
+       "upgrade_cost": {
+        "amount": 5400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      },
+      {
+       "level": 6,
+       "hitpoints": 700,
+       "dps": 1300,
+       "upgrade_cost": {
+        "amount": 5800000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Night Witch",
+   "slug": "night-witch",
+   "url": "https://goblinsfarm.com/wiki/builder-base/troops/night-witch.html",
+   "facts": {
+    "Housing space": "14",
+    "Levels": "12",
+    "Village": "Builder Base",
+    "Targets": "Ground and air",
+    "Range": "4 tiles",
+    "Moves": "Ground"
+   },
+   "tables": [
+    {
+     "caption": "Night Witch stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "750",
+       "176",
+       "—",
+       "—",
+       "6"
+      ],
+      [
+       "2",
+       "750",
+       "176",
+       "1,400,000 Builder Elixir",
+       "2 d",
+       "6"
+      ],
+      [
+       "3",
+       "830",
+       "193",
+       "1,600,000 Builder Elixir",
+       "2 d",
+       "6"
+      ],
+      [
+       "4",
+       "830",
+       "193",
+       "1,800,000 Builder Elixir",
+       "2 d 12 h",
+       "6"
+      ],
+      [
+       "5",
+       "915",
+       "216",
+       "2,500,000 Builder Elixir",
+       "3 d 12 h",
+       "7"
+      ],
+      [
+       "6",
+       "915",
+       "216",
+       "2,700,000 Builder Elixir",
+       "4 d 12 h",
+       "7"
+      ],
+      [
+       "7",
+       "1,000",
+       "234",
+       "3,500,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "8",
+       "1,000",
+       "234",
+       "3,700,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "9",
+       "1,100",
+       "257",
+       "4,200,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "10",
+       "1,100",
+       "257",
+       "4,400,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "11",
+       "1,220",
+       "278",
+       "5,200,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ],
+      [
+       "12",
+       "1,220",
+       "278",
+       "5,600,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 750,
+       "dps": 176,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "builder_hall": 6
+      },
+      {
+       "level": 2,
+       "hitpoints": 750,
+       "dps": 176,
+       "upgrade_cost": {
+        "amount": 1400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 3,
+       "hitpoints": 830,
+       "dps": 193,
+       "upgrade_cost": {
+        "amount": 1600000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 4,
+       "hitpoints": 830,
+       "dps": 193,
+       "upgrade_cost": {
+        "amount": 1800000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "builder_hall": 6
+      },
+      {
+       "level": 5,
+       "hitpoints": 915,
+       "dps": 216,
+       "upgrade_cost": {
+        "amount": 2500000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 302400,
+       "builder_hall": 7
+      },
+      {
+       "level": 6,
+       "hitpoints": 915,
+       "dps": 216,
+       "upgrade_cost": {
+        "amount": 2700000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "builder_hall": 7
+      },
+      {
+       "level": 7,
+       "hitpoints": 1000,
+       "dps": 234,
+       "upgrade_cost": {
+        "amount": 3500000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 8,
+       "hitpoints": 1000,
+       "dps": 234,
+       "upgrade_cost": {
+        "amount": 3700000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 1100,
+       "dps": 257,
+       "upgrade_cost": {
+        "amount": 4200000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 1100,
+       "dps": 257,
+       "upgrade_cost": {
+        "amount": 4400000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 11,
+       "hitpoints": 1220,
+       "dps": 278,
+       "upgrade_cost": {
+        "amount": 5200000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      },
+      {
+       "level": 12,
+       "hitpoints": 1220,
+       "dps": 278,
+       "upgrade_cost": {
+        "amount": 5600000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Power P.E.K.K.A",
+   "slug": "power-pekka",
+   "url": "https://goblinsfarm.com/wiki/builder-base/troops/power-pekka.html",
+   "facts": {
+    "Housing space": "22",
+    "Levels": "8",
+    "Village": "Builder Base",
+    "Targets": "Ground only",
+    "Range": "0.8 tiles",
+    "Moves": "Ground"
+   },
+   "tables": [
+    {
+     "caption": "Power P.E.K.K.A stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "3,900",
+       "420",
+       "—",
+       "—",
+       "8"
+      ],
+      [
+       "2",
+       "3,900",
+       "420",
+       "3,600,000 Builder Elixir",
+       "4 d 12 h",
+       "8"
+      ],
+      [
+       "3",
+       "4,290",
+       "460",
+       "3,800,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "4",
+       "4,290",
+       "460",
+       "4,000,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "5",
+       "4,719",
+       "500",
+       "4,600,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "6",
+       "4,719",
+       "500",
+       "4,800,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "7",
+       "5,191",
+       "560",
+       "5,600,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ],
+      [
+       "8",
+       "5,191",
+       "560",
+       "5,800,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 3900,
+       "dps": 420,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "builder_hall": 8
+      },
+      {
+       "level": 2,
+       "hitpoints": 3900,
+       "dps": 420,
+       "upgrade_cost": {
+        "amount": 3600000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "builder_hall": 8
+      },
+      {
+       "level": 3,
+       "hitpoints": 4290,
+       "dps": 460,
+       "upgrade_cost": {
+        "amount": 3800000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 4,
+       "hitpoints": 4290,
+       "dps": 460,
+       "upgrade_cost": {
+        "amount": 4000000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 5,
+       "hitpoints": 4719,
+       "dps": 500,
+       "upgrade_cost": {
+        "amount": 4600000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 6,
+       "hitpoints": 4719,
+       "dps": 500,
+       "upgrade_cost": {
+        "amount": 4800000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 7,
+       "hitpoints": 5191,
+       "dps": 560,
+       "upgrade_cost": {
+        "amount": 5600000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      },
+      {
+       "level": 8,
+       "hitpoints": 5191,
+       "dps": 560,
+       "upgrade_cost": {
+        "amount": 5800000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Raged Barbarian",
+   "slug": "raged-barbarian",
+   "url": "https://goblinsfarm.com/wiki/builder-base/troops/raged-barbarian.html",
+   "facts": {
+    "Housing space": "4",
+    "Levels": "20",
+    "Village": "Builder Base",
+    "Targets": "Ground only",
+    "Range": "Melee",
+    "Moves": "Ground"
+   },
+   "tables": [
+    {
+     "caption": "Raged Barbarian stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "500",
+       "45",
+       "—",
+       "—",
+       "1"
+      ],
+      [
+       "2",
+       "500",
+       "45",
+       "3,500 Builder Elixir",
+       "Instant",
+       "1"
+      ],
+      [
+       "3",
+       "550",
+       "58",
+       "7,000 Builder Elixir",
+       "5 m",
+       "2"
+      ],
+      [
+       "4",
+       "550",
+       "58",
+       "10,000 Builder Elixir",
+       "15 m",
+       "2"
+      ],
+      [
+       "5",
+       "605",
+       "70",
+       "90,000 Builder Elixir",
+       "5 h",
+       "3"
+      ],
+      [
+       "6",
+       "605",
+       "70",
+       "180,000 Builder Elixir",
+       "10 h",
+       "3"
+      ],
+      [
+       "7",
+       "666",
+       "83",
+       "300,000 Builder Elixir",
+       "15 h",
+       "4"
+      ],
+      [
+       "8",
+       "666",
+       "83",
+       "330,000 Builder Elixir",
+       "20 h",
+       "4"
+      ],
+      [
+       "9",
+       "732",
+       "93",
+       "700,000 Builder Elixir",
+       "1 d",
+       "5"
+      ],
+      [
+       "10",
+       "732",
+       "93",
+       "900,000 Builder Elixir",
+       "1 d 12 h",
+       "5"
+      ],
+      [
+       "11",
+       "805",
+       "103",
+       "1,000,000 Builder Elixir",
+       "2 d",
+       "6"
+      ],
+      [
+       "12",
+       "805",
+       "103",
+       "1,200,000 Builder Elixir",
+       "2 d 12 h",
+       "6"
+      ],
+      [
+       "13",
+       "886",
+       "112",
+       "2,000,000 Builder Elixir",
+       "3 d 12 h",
+       "7"
+      ],
+      [
+       "14",
+       "886",
+       "112",
+       "2,200,000 Builder Elixir",
+       "4 d 12 h",
+       "7"
+      ],
+      [
+       "15",
+       "974",
+       "120",
+       "3,000,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "16",
+       "974",
+       "120",
+       "3,200,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "17",
+       "1,072",
+       "128",
+       "3,800,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "18",
+       "1,072",
+       "128",
+       "4,000,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "19",
+       "1,179",
+       "136",
+       "4,600,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ],
+      [
+       "20",
+       "1,179",
+       "136",
+       "5,200,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 500,
+       "dps": 45,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "builder_hall": 1
+      },
+      {
+       "level": 2,
+       "hitpoints": 500,
+       "dps": 45,
+       "upgrade_cost": {
+        "amount": 3500,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 0,
+       "builder_hall": 1
+      },
+      {
+       "level": 3,
+       "hitpoints": 550,
+       "dps": 58,
+       "upgrade_cost": {
+        "amount": 7000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 300,
+       "builder_hall": 2
+      },
+      {
+       "level": 4,
+       "hitpoints": 550,
+       "dps": 58,
+       "upgrade_cost": {
+        "amount": 10000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 900,
+       "builder_hall": 2
+      },
+      {
+       "level": 5,
+       "hitpoints": 605,
+       "dps": 70,
+       "upgrade_cost": {
+        "amount": 90000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 18000,
+       "builder_hall": 3
+      },
+      {
+       "level": 6,
+       "hitpoints": 605,
+       "dps": 70,
+       "upgrade_cost": {
+        "amount": 180000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 36000,
+       "builder_hall": 3
+      },
+      {
+       "level": 7,
+       "hitpoints": 666,
+       "dps": 83,
+       "upgrade_cost": {
+        "amount": 300000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 54000,
+       "builder_hall": 4
+      },
+      {
+       "level": 8,
+       "hitpoints": 666,
+       "dps": 83,
+       "upgrade_cost": {
+        "amount": 330000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 72000,
+       "builder_hall": 4
+      },
+      {
+       "level": 9,
+       "hitpoints": 732,
+       "dps": 93,
+       "upgrade_cost": {
+        "amount": 700000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "builder_hall": 5
+      },
+      {
+       "level": 10,
+       "hitpoints": 732,
+       "dps": 93,
+       "upgrade_cost": {
+        "amount": 900000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "builder_hall": 5
+      },
+      {
+       "level": 11,
+       "hitpoints": 805,
+       "dps": 103,
+       "upgrade_cost": {
+        "amount": 1000000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 12,
+       "hitpoints": 805,
+       "dps": 103,
+       "upgrade_cost": {
+        "amount": 1200000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "builder_hall": 6
+      },
+      {
+       "level": 13,
+       "hitpoints": 886,
+       "dps": 112,
+       "upgrade_cost": {
+        "amount": 2000000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 302400,
+       "builder_hall": 7
+      },
+      {
+       "level": 14,
+       "hitpoints": 886,
+       "dps": 112,
+       "upgrade_cost": {
+        "amount": 2200000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "builder_hall": 7
+      },
+      {
+       "level": 15,
+       "hitpoints": 974,
+       "dps": 120,
+       "upgrade_cost": {
+        "amount": 3000000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 16,
+       "hitpoints": 974,
+       "dps": 120,
+       "upgrade_cost": {
+        "amount": 3200000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 17,
+       "hitpoints": 1072,
+       "dps": 128,
+       "upgrade_cost": {
+        "amount": 3800000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 18,
+       "hitpoints": 1072,
+       "dps": 128,
+       "upgrade_cost": {
+        "amount": 4000000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 19,
+       "hitpoints": 1179,
+       "dps": 136,
+       "upgrade_cost": {
+        "amount": 4600000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      },
+      {
+       "level": 20,
+       "hitpoints": 1179,
+       "dps": 136,
+       "upgrade_cost": {
+        "amount": 5200000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sneaky Archer",
+   "slug": "sneaky-archer",
+   "url": "https://goblinsfarm.com/wiki/builder-base/troops/sneaky-archer.html",
+   "facts": {
+    "Housing space": "3",
+    "Levels": "20",
+    "Village": "Builder Base",
+    "Targets": "Ground and air",
+    "Range": "3.5 tiles",
+    "Moves": "Ground"
+   },
+   "tables": [
+    {
+     "caption": "Sneaky Archer stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "196",
+       "60",
+       "—",
+       "—",
+       "2"
+      ],
+      [
+       "2",
+       "196",
+       "60",
+       "5,000 Builder Elixir",
+       "3 m",
+       "1"
+      ],
+      [
+       "3",
+       "216",
+       "66",
+       "8,000 Builder Elixir",
+       "10 m",
+       "2"
+      ],
+      [
+       "4",
+       "216",
+       "66",
+       "12,000 Builder Elixir",
+       "30 m",
+       "2"
+      ],
+      [
+       "5",
+       "237",
+       "72",
+       "100,000 Builder Elixir",
+       "6 h",
+       "3"
+      ],
+      [
+       "6",
+       "237",
+       "72",
+       "200,000 Builder Elixir",
+       "11 h",
+       "3"
+      ],
+      [
+       "7",
+       "261",
+       "79",
+       "320,000 Builder Elixir",
+       "16 h",
+       "4"
+      ],
+      [
+       "8",
+       "261",
+       "79",
+       "350,000 Builder Elixir",
+       "21 h",
+       "4"
+      ],
+      [
+       "9",
+       "287",
+       "86",
+       "800,000 Builder Elixir",
+       "1 d",
+       "5"
+      ],
+      [
+       "10",
+       "287",
+       "86",
+       "1,000,000 Builder Elixir",
+       "1 d 12 h",
+       "5"
+      ],
+      [
+       "11",
+       "316",
+       "95",
+       "1,100,000 Builder Elixir",
+       "2 d",
+       "6"
+      ],
+      [
+       "12",
+       "316",
+       "95",
+       "1,300,000 Builder Elixir",
+       "2 d 12 h",
+       "6"
+      ],
+      [
+       "13",
+       "347",
+       "104",
+       "2,100,000 Builder Elixir",
+       "3 d 12 h",
+       "7"
+      ],
+      [
+       "14",
+       "347",
+       "104",
+       "2,300,000 Builder Elixir",
+       "4 d 12 h",
+       "7"
+      ],
+      [
+       "15",
+       "382",
+       "112",
+       "3,100,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "16",
+       "382",
+       "112",
+       "3,300,000 Builder Elixir",
+       "5 d 12 h",
+       "8"
+      ],
+      [
+       "17",
+       "420",
+       "119",
+       "3,900,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "18",
+       "420",
+       "119",
+       "4,100,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "19",
+       "462",
+       "125",
+       "4,700,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ],
+      [
+       "20",
+       "462",
+       "125",
+       "5,300,000 Builder Elixir",
+       "6 d 12 h",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 196,
+       "dps": 60,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "builder_hall": 2
+      },
+      {
+       "level": 2,
+       "hitpoints": 196,
+       "dps": 60,
+       "upgrade_cost": {
+        "amount": 5000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 180,
+       "builder_hall": 1
+      },
+      {
+       "level": 3,
+       "hitpoints": 216,
+       "dps": 66,
+       "upgrade_cost": {
+        "amount": 8000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 600,
+       "builder_hall": 2
+      },
+      {
+       "level": 4,
+       "hitpoints": 216,
+       "dps": 66,
+       "upgrade_cost": {
+        "amount": 12000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 1800,
+       "builder_hall": 2
+      },
+      {
+       "level": 5,
+       "hitpoints": 237,
+       "dps": 72,
+       "upgrade_cost": {
+        "amount": 100000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 21600,
+       "builder_hall": 3
+      },
+      {
+       "level": 6,
+       "hitpoints": 237,
+       "dps": 72,
+       "upgrade_cost": {
+        "amount": 200000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 39600,
+       "builder_hall": 3
+      },
+      {
+       "level": 7,
+       "hitpoints": 261,
+       "dps": 79,
+       "upgrade_cost": {
+        "amount": 320000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 57600,
+       "builder_hall": 4
+      },
+      {
+       "level": 8,
+       "hitpoints": 261,
+       "dps": 79,
+       "upgrade_cost": {
+        "amount": 350000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 75600,
+       "builder_hall": 4
+      },
+      {
+       "level": 9,
+       "hitpoints": 287,
+       "dps": 86,
+       "upgrade_cost": {
+        "amount": 800000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 86400,
+       "builder_hall": 5
+      },
+      {
+       "level": 10,
+       "hitpoints": 287,
+       "dps": 86,
+       "upgrade_cost": {
+        "amount": 1000000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 129600,
+       "builder_hall": 5
+      },
+      {
+       "level": 11,
+       "hitpoints": 316,
+       "dps": 95,
+       "upgrade_cost": {
+        "amount": 1100000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 12,
+       "hitpoints": 316,
+       "dps": 95,
+       "upgrade_cost": {
+        "amount": 1300000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 216000,
+       "builder_hall": 6
+      },
+      {
+       "level": 13,
+       "hitpoints": 347,
+       "dps": 104,
+       "upgrade_cost": {
+        "amount": 2100000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 302400,
+       "builder_hall": 7
+      },
+      {
+       "level": 14,
+       "hitpoints": 347,
+       "dps": 104,
+       "upgrade_cost": {
+        "amount": 2300000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 388800,
+       "builder_hall": 7
+      },
+      {
+       "level": 15,
+       "hitpoints": 382,
+       "dps": 112,
+       "upgrade_cost": {
+        "amount": 3100000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 16,
+       "hitpoints": 382,
+       "dps": 112,
+       "upgrade_cost": {
+        "amount": 3300000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 475200,
+       "builder_hall": 8
+      },
+      {
+       "level": 17,
+       "hitpoints": 420,
+       "dps": 119,
+       "upgrade_cost": {
+        "amount": 3900000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 18,
+       "hitpoints": 420,
+       "dps": 119,
+       "upgrade_cost": {
+        "amount": 4100000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 19,
+       "hitpoints": 462,
+       "dps": 125,
+       "upgrade_cost": {
+        "amount": 4700000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      },
+      {
+       "level": 20,
+       "hitpoints": 462,
+       "dps": 125,
+       "upgrade_cost": {
+        "amount": 5300000,
+        "resource": "Builder Elixir"
+       },
+       "upgrade_time_seconds": 561600,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

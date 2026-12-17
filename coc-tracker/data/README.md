@@ -1,6 +1,6 @@
 # Game data
 
-All game data lives in this folder and **nowhere in the JavaScript**. The code has no built-in list of Town Halls, no highest level and no max levels. The app ships with no upgrade data on purpose: nothing here was invented or recalled from memory. Add verified data from the game (or import it in the app), one file per Town Hall.
+All game data lives in this folder and **nowhere in the JavaScript**. The code has no built-in list of Town Halls, no highest level and no max levels. Generated upgrade data is stored one file per Town Hall in `upgrades/`. The original Goblins Farm JSON export is retained in `source/goblinsfarm/` so the conversion is reproducible. Unknown values remain absent; the generator does not estimate or interpolate them.
 
 ## Which Town Halls exist: `townhalls.json`
 
@@ -84,3 +84,26 @@ The Upgrades page groups steps into Buildings, Traps, Troops, Spells, Heroes, Pe
 ## Sample file
 
 `examples/sample.json` contains clearly-labelled placeholder names so you can try the interface. It is flagged as sample data in the app and can be removed in one click. It is not real game data.
+
+
+## Generate the bundled upgrade data
+
+Run:
+
+```bash
+npm run generate-data
+npm run check-data
+npm test
+```
+
+The generator reads `data/source/goblinsfarm/` by default. To use another extracted source folder:
+
+```bash
+node tools/generate-upgrades.mjs /path/to/extracted/data
+```
+
+It creates `data/upgrades/th1.json` through `th19.json`. It uses the source level records for per-level costs, durations and Town Hall requirements. The Town Hall building's individual costs are derived as differences between the source's cumulative Town Hall totals. Upgrade entries preserve their queue as `builder`, `laboratory` or `pet`.
+
+The current conversion includes Home Village buildings, traps, troops, spells, heroes, pets and siege machines. Hero equipment, guardians, squads, Builder Base and Clan Capital collections are deliberately excluded. Equipment/Blacksmith requirements can be added in a later stage.
+
+The source export reports game build `19.32.5` and read date `2026-11-27`. It is a single named source and has not yet been independently cross-checked, so generated files deliberately omit `verifiedAt`. Missing costs, durations, unlock requirements or copy counts remain absent rather than guessed.

@@ -1,0 +1,3178 @@
+{
+  "schemaVersion": 1,
+  "townHall": 3,
+  "name": "Town Hall 3 upgrades",
+  "source": null,
+  "categories": [
+    {
+      "id": "building",
+      "label": "Buildings"
+    },
+    {
+      "id": "trap",
+      "label": "Traps"
+    },
+    {
+      "id": "troop",
+      "label": "Troops"
+    },
+    {
+      "id": "spell",
+      "label": "Spells"
+    },
+    {
+      "id": "hero",
+      "label": "Heroes"
+    },
+    {
+      "id": "pet",
+      "label": "Pets"
+    },
+    {
+      "id": "siege",
+      "label": "Siege Machines"
+    }
+  ],
+  "maxLevels": [
+    {
+      "id": "archer-tower",
+      "name": "Archer Tower",
+      "type": "building",
+      "maxLevel": 3,
+      "unlockTH": 2,
+      "copies": 1
+    },
+    {
+      "id": "army-camp",
+      "name": "Army Camp",
+      "type": "building",
+      "maxLevel": 3,
+      "unlockTH": 1,
+      "copies": 2
+    },
+    {
+      "id": "barracks",
+      "name": "Barracks",
+      "type": "building",
+      "maxLevel": 5,
+      "unlockTH": 1,
+      "copies": 1
+    },
+    {
+      "id": "builders-hut",
+      "name": "Builder's Hut",
+      "type": "building",
+      "maxLevel": 1,
+      "unlockTH": 1,
+      "copies": 5
+    },
+    {
+      "id": "cannon",
+      "name": "Cannon",
+      "type": "building",
+      "maxLevel": 4,
+      "unlockTH": 1,
+      "copies": 2
+    },
+    {
+      "id": "clan-castle",
+      "name": "Clan Castle",
+      "type": "building",
+      "maxLevel": 1,
+      "unlockTH": 3,
+      "copies": 1
+    },
+    {
+      "id": "elixir-collector",
+      "name": "Elixir Collector",
+      "type": "building",
+      "maxLevel": 6,
+      "unlockTH": 1,
+      "copies": 3
+    },
+    {
+      "id": "elixir-storage",
+      "name": "Elixir Storage",
+      "type": "building",
+      "maxLevel": 6,
+      "unlockTH": 1,
+      "copies": 2
+    },
+    {
+      "id": "gold-mine",
+      "name": "Gold Mine",
+      "type": "building",
+      "maxLevel": 6,
+      "unlockTH": 1,
+      "copies": 3
+    },
+    {
+      "id": "gold-storage",
+      "name": "Gold Storage",
+      "type": "building",
+      "maxLevel": 6,
+      "unlockTH": 1,
+      "copies": 2
+    },
+    {
+      "id": "laboratory",
+      "name": "Laboratory",
+      "type": "building",
+      "maxLevel": 1,
+      "unlockTH": 3,
+      "copies": 1
+    },
+    {
+      "id": "mortar",
+      "name": "Mortar",
+      "type": "building",
+      "maxLevel": 1,
+      "unlockTH": 3,
+      "copies": 1
+    },
+    {
+      "id": "wall",
+      "name": "Wall",
+      "type": "building",
+      "maxLevel": 3,
+      "unlockTH": 2,
+      "copies": 50
+    },
+    {
+      "id": "bomb",
+      "name": "Bomb",
+      "type": "trap",
+      "maxLevel": 2,
+      "unlockTH": 3,
+      "copies": 2
+    },
+    {
+      "id": "archer",
+      "name": "Archer",
+      "type": "troop",
+      "maxLevel": 2,
+      "unlockTH": 2
+    },
+    {
+      "id": "barbarian",
+      "name": "Barbarian",
+      "type": "troop",
+      "maxLevel": 2,
+      "unlockTH": 1
+    },
+    {
+      "id": "giant",
+      "name": "Giant",
+      "type": "troop",
+      "maxLevel": 1,
+      "unlockTH": 2
+    },
+    {
+      "id": "goblin",
+      "name": "Goblin",
+      "type": "troop",
+      "maxLevel": 2,
+      "unlockTH": 2
+    },
+    {
+      "id": "wall-breaker",
+      "name": "Wall Breaker",
+      "type": "troop",
+      "maxLevel": 1,
+      "unlockTH": 3
+    },
+    {
+      "id": "town-hall",
+      "name": "Town Hall",
+      "type": "building",
+      "maxLevel": 3,
+      "unlockTH": 1,
+      "copies": 1
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "building-archer-tower-copy-1-level-2",
+      "name": "Archer Tower",
+      "category": "building",
+      "type": "building",
+      "item": "archer-tower",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 2000
+      },
+      "duration": 120
+    },
+    {
+      "id": "building-archer-tower-copy-1-level-3",
+      "name": "Archer Tower",
+      "category": "building",
+      "type": "building",
+      "item": "archer-tower",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 1200
+    },
+    {
+      "id": "building-army-camp-copy-1-level-2",
+      "name": "Army Camp",
+      "category": "building",
+      "type": "building",
+      "item": "army-camp",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 2000
+      },
+      "duration": 300
+    },
+    {
+      "id": "building-army-camp-copy-1-level-3",
+      "name": "Army Camp",
+      "category": "building",
+      "type": "building",
+      "item": "army-camp",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 10000
+      },
+      "duration": 1800
+    },
+    {
+      "id": "building-army-camp-copy-2-level-2",
+      "name": "Army Camp",
+      "category": "building",
+      "type": "building",
+      "item": "army-camp",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 2000
+      },
+      "duration": 300
+    },
+    {
+      "id": "building-army-camp-copy-2-level-3",
+      "name": "Army Camp",
+      "category": "building",
+      "type": "building",
+      "item": "army-camp",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 10000
+      },
+      "duration": 1800
+    },
+    {
+      "id": "building-barracks-copy-1-level-2",
+      "name": "Barracks",
+      "category": "building",
+      "type": "building",
+      "item": "barracks",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 500
+      },
+      "duration": 15
+    },
+    {
+      "id": "building-barracks-copy-1-level-3",
+      "name": "Barracks",
+      "category": "building",
+      "type": "building",
+      "item": "barracks",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 2500
+      },
+      "duration": 120
+    },
+    {
+      "id": "building-barracks-copy-1-level-4",
+      "name": "Barracks",
+      "category": "building",
+      "type": "building",
+      "item": "barracks",
+      "level": 4,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 5000
+      },
+      "duration": 1800
+    },
+    {
+      "id": "building-barracks-copy-1-level-5",
+      "name": "Barracks",
+      "category": "building",
+      "type": "building",
+      "item": "barracks",
+      "level": 5,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 20000
+      },
+      "duration": 7200
+    },
+    {
+      "id": "building-cannon-copy-1-level-2",
+      "name": "Cannon",
+      "category": "building",
+      "type": "building",
+      "item": "cannon",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 30
+    },
+    {
+      "id": "building-cannon-copy-1-level-3",
+      "name": "Cannon",
+      "category": "building",
+      "type": "building",
+      "item": "cannon",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 4000
+      },
+      "duration": 120
+    },
+    {
+      "id": "building-cannon-copy-1-level-4",
+      "name": "Cannon",
+      "category": "building",
+      "type": "building",
+      "item": "cannon",
+      "level": 4,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 16000
+      },
+      "duration": 1200
+    },
+    {
+      "id": "building-cannon-copy-2-level-2",
+      "name": "Cannon",
+      "category": "building",
+      "type": "building",
+      "item": "cannon",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 30
+    },
+    {
+      "id": "building-cannon-copy-2-level-3",
+      "name": "Cannon",
+      "category": "building",
+      "type": "building",
+      "item": "cannon",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Gold",
+        "amount": 4000
+      },
+      "duration": 120
+    },
+    {
+      "id": "building-cannon-copy-2-level-4",
+      "name": "Cannon",
+      "category": "building",
+      "type": "building",
+      "item": "cannon",
+      "level": 4,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Gold",
+        "amount": 16000
+      },
+      "duration": 1200
+    },
+    {
+      "id": "building-elixir-collector-copy-1-level-2",
+      "name": "Elixir Collector",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-collector",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 300
+      },
+      "duration": 15
+    },
+    {
+      "id": "building-elixir-collector-copy-1-level-3",
+      "name": "Elixir Collector",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-collector",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 700
+      },
+      "duration": 60
+    },
+    {
+      "id": "building-elixir-collector-copy-1-level-4",
+      "name": "Elixir Collector",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-collector",
+      "level": 4,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1400
+      },
+      "duration": 120
+    },
+    {
+      "id": "building-elixir-collector-copy-1-level-5",
+      "name": "Elixir Collector",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-collector",
+      "level": 5,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 3000
+      },
+      "duration": 300
+    },
+    {
+      "id": "building-elixir-collector-copy-1-level-6",
+      "name": "Elixir Collector",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-collector",
+      "level": 6,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 7000
+      },
+      "duration": 900
+    },
+    {
+      "id": "building-elixir-collector-copy-2-level-2",
+      "name": "Elixir Collector",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-collector",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Gold",
+        "amount": 300
+      },
+      "duration": 15
+    },
+    {
+      "id": "building-elixir-collector-copy-2-level-3",
+      "name": "Elixir Collector",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-collector",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Gold",
+        "amount": 700
+      },
+      "duration": 60
+    },
+    {
+      "id": "building-elixir-collector-copy-2-level-4",
+      "name": "Elixir Collector",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-collector",
+      "level": 4,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1400
+      },
+      "duration": 120
+    },
+    {
+      "id": "building-elixir-collector-copy-2-level-5",
+      "name": "Elixir Collector",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-collector",
+      "level": 5,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Gold",
+        "amount": 3000
+      },
+      "duration": 300
+    },
+    {
+      "id": "building-elixir-collector-copy-2-level-6",
+      "name": "Elixir Collector",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-collector",
+      "level": 6,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Gold",
+        "amount": 7000
+      },
+      "duration": 900
+    },
+    {
+      "id": "building-elixir-collector-copy-3-level-2",
+      "name": "Elixir Collector",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-collector",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 3,
+      "cost": {
+        "resource": "Gold",
+        "amount": 300
+      },
+      "duration": 15
+    },
+    {
+      "id": "building-elixir-collector-copy-3-level-3",
+      "name": "Elixir Collector",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-collector",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 3,
+      "cost": {
+        "resource": "Gold",
+        "amount": 700
+      },
+      "duration": 60
+    },
+    {
+      "id": "building-elixir-collector-copy-3-level-4",
+      "name": "Elixir Collector",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-collector",
+      "level": 4,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 3,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1400
+      },
+      "duration": 120
+    },
+    {
+      "id": "building-elixir-collector-copy-3-level-5",
+      "name": "Elixir Collector",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-collector",
+      "level": 5,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 3,
+      "cost": {
+        "resource": "Gold",
+        "amount": 3000
+      },
+      "duration": 300
+    },
+    {
+      "id": "building-elixir-collector-copy-3-level-6",
+      "name": "Elixir Collector",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-collector",
+      "level": 6,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 3,
+      "cost": {
+        "resource": "Gold",
+        "amount": 7000
+      },
+      "duration": 900
+    },
+    {
+      "id": "building-elixir-storage-copy-1-level-2",
+      "name": "Elixir Storage",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-storage",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 750
+      },
+      "duration": 120
+    },
+    {
+      "id": "building-elixir-storage-copy-1-level-3",
+      "name": "Elixir Storage",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-storage",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1500
+      },
+      "duration": 300
+    },
+    {
+      "id": "building-elixir-storage-copy-1-level-4",
+      "name": "Elixir Storage",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-storage",
+      "level": 4,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 3000
+      },
+      "duration": 900
+    },
+    {
+      "id": "building-elixir-storage-copy-1-level-5",
+      "name": "Elixir Storage",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-storage",
+      "level": 5,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 6000
+      },
+      "duration": 1800
+    },
+    {
+      "id": "building-elixir-storage-copy-1-level-6",
+      "name": "Elixir Storage",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-storage",
+      "level": 6,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 12000
+      },
+      "duration": 3600
+    },
+    {
+      "id": "building-elixir-storage-copy-2-level-2",
+      "name": "Elixir Storage",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-storage",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Gold",
+        "amount": 750
+      },
+      "duration": 120
+    },
+    {
+      "id": "building-elixir-storage-copy-2-level-3",
+      "name": "Elixir Storage",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-storage",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1500
+      },
+      "duration": 300
+    },
+    {
+      "id": "building-elixir-storage-copy-2-level-4",
+      "name": "Elixir Storage",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-storage",
+      "level": 4,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Gold",
+        "amount": 3000
+      },
+      "duration": 900
+    },
+    {
+      "id": "building-elixir-storage-copy-2-level-5",
+      "name": "Elixir Storage",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-storage",
+      "level": 5,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Gold",
+        "amount": 6000
+      },
+      "duration": 1800
+    },
+    {
+      "id": "building-elixir-storage-copy-2-level-6",
+      "name": "Elixir Storage",
+      "category": "building",
+      "type": "building",
+      "item": "elixir-storage",
+      "level": 6,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Gold",
+        "amount": 12000
+      },
+      "duration": 3600
+    },
+    {
+      "id": "building-gold-mine-copy-1-level-2",
+      "name": "Gold Mine",
+      "category": "building",
+      "type": "building",
+      "item": "gold-mine",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 300
+      },
+      "duration": 15
+    },
+    {
+      "id": "building-gold-mine-copy-1-level-3",
+      "name": "Gold Mine",
+      "category": "building",
+      "type": "building",
+      "item": "gold-mine",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 700
+      },
+      "duration": 60
+    },
+    {
+      "id": "building-gold-mine-copy-1-level-4",
+      "name": "Gold Mine",
+      "category": "building",
+      "type": "building",
+      "item": "gold-mine",
+      "level": 4,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 1400
+      },
+      "duration": 120
+    },
+    {
+      "id": "building-gold-mine-copy-1-level-5",
+      "name": "Gold Mine",
+      "category": "building",
+      "type": "building",
+      "item": "gold-mine",
+      "level": 5,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 3000
+      },
+      "duration": 300
+    },
+    {
+      "id": "building-gold-mine-copy-1-level-6",
+      "name": "Gold Mine",
+      "category": "building",
+      "type": "building",
+      "item": "gold-mine",
+      "level": 6,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 7000
+      },
+      "duration": 900
+    },
+    {
+      "id": "building-gold-mine-copy-2-level-2",
+      "name": "Gold Mine",
+      "category": "building",
+      "type": "building",
+      "item": "gold-mine",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 300
+      },
+      "duration": 15
+    },
+    {
+      "id": "building-gold-mine-copy-2-level-3",
+      "name": "Gold Mine",
+      "category": "building",
+      "type": "building",
+      "item": "gold-mine",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 700
+      },
+      "duration": 60
+    },
+    {
+      "id": "building-gold-mine-copy-2-level-4",
+      "name": "Gold Mine",
+      "category": "building",
+      "type": "building",
+      "item": "gold-mine",
+      "level": 4,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 1400
+      },
+      "duration": 120
+    },
+    {
+      "id": "building-gold-mine-copy-2-level-5",
+      "name": "Gold Mine",
+      "category": "building",
+      "type": "building",
+      "item": "gold-mine",
+      "level": 5,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 3000
+      },
+      "duration": 300
+    },
+    {
+      "id": "building-gold-mine-copy-2-level-6",
+      "name": "Gold Mine",
+      "category": "building",
+      "type": "building",
+      "item": "gold-mine",
+      "level": 6,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 7000
+      },
+      "duration": 900
+    },
+    {
+      "id": "building-gold-mine-copy-3-level-2",
+      "name": "Gold Mine",
+      "category": "building",
+      "type": "building",
+      "item": "gold-mine",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 3,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 300
+      },
+      "duration": 15
+    },
+    {
+      "id": "building-gold-mine-copy-3-level-3",
+      "name": "Gold Mine",
+      "category": "building",
+      "type": "building",
+      "item": "gold-mine",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 3,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 700
+      },
+      "duration": 60
+    },
+    {
+      "id": "building-gold-mine-copy-3-level-4",
+      "name": "Gold Mine",
+      "category": "building",
+      "type": "building",
+      "item": "gold-mine",
+      "level": 4,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 3,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 1400
+      },
+      "duration": 120
+    },
+    {
+      "id": "building-gold-mine-copy-3-level-5",
+      "name": "Gold Mine",
+      "category": "building",
+      "type": "building",
+      "item": "gold-mine",
+      "level": 5,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 3,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 3000
+      },
+      "duration": 300
+    },
+    {
+      "id": "building-gold-mine-copy-3-level-6",
+      "name": "Gold Mine",
+      "category": "building",
+      "type": "building",
+      "item": "gold-mine",
+      "level": 6,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 3,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 7000
+      },
+      "duration": 900
+    },
+    {
+      "id": "building-gold-storage-copy-1-level-2",
+      "name": "Gold Storage",
+      "category": "building",
+      "type": "building",
+      "item": "gold-storage",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 750
+      },
+      "duration": 120
+    },
+    {
+      "id": "building-gold-storage-copy-1-level-3",
+      "name": "Gold Storage",
+      "category": "building",
+      "type": "building",
+      "item": "gold-storage",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 1500
+      },
+      "duration": 300
+    },
+    {
+      "id": "building-gold-storage-copy-1-level-4",
+      "name": "Gold Storage",
+      "category": "building",
+      "type": "building",
+      "item": "gold-storage",
+      "level": 4,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 3000
+      },
+      "duration": 900
+    },
+    {
+      "id": "building-gold-storage-copy-1-level-5",
+      "name": "Gold Storage",
+      "category": "building",
+      "type": "building",
+      "item": "gold-storage",
+      "level": 5,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 6000
+      },
+      "duration": 1800
+    },
+    {
+      "id": "building-gold-storage-copy-1-level-6",
+      "name": "Gold Storage",
+      "category": "building",
+      "type": "building",
+      "item": "gold-storage",
+      "level": 6,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 12000
+      },
+      "duration": 3600
+    },
+    {
+      "id": "building-gold-storage-copy-2-level-2",
+      "name": "Gold Storage",
+      "category": "building",
+      "type": "building",
+      "item": "gold-storage",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 750
+      },
+      "duration": 120
+    },
+    {
+      "id": "building-gold-storage-copy-2-level-3",
+      "name": "Gold Storage",
+      "category": "building",
+      "type": "building",
+      "item": "gold-storage",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 1500
+      },
+      "duration": 300
+    },
+    {
+      "id": "building-gold-storage-copy-2-level-4",
+      "name": "Gold Storage",
+      "category": "building",
+      "type": "building",
+      "item": "gold-storage",
+      "level": 4,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 3000
+      },
+      "duration": 900
+    },
+    {
+      "id": "building-gold-storage-copy-2-level-5",
+      "name": "Gold Storage",
+      "category": "building",
+      "type": "building",
+      "item": "gold-storage",
+      "level": 5,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 6000
+      },
+      "duration": 1800
+    },
+    {
+      "id": "building-gold-storage-copy-2-level-6",
+      "name": "Gold Storage",
+      "category": "building",
+      "type": "building",
+      "item": "gold-storage",
+      "level": 6,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Elixir",
+        "amount": 12000
+      },
+      "duration": 3600
+    },
+    {
+      "id": "building-wall-copy-1-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-1-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-2-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-2-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 2,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-3-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 3,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-3-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 3,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-4-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 4,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-4-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 4,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-5-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 5,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-5-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 5,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-6-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 6,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-6-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 6,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-7-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 7,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-7-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 7,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-8-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 8,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-8-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 8,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-9-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 9,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-9-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 9,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-10-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 10,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-10-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 10,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-11-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 11,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-11-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 11,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-12-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 12,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-12-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 12,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-13-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 13,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-13-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 13,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-14-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 14,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-14-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 14,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-15-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 15,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-15-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 15,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-16-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 16,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-16-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 16,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-17-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 17,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-17-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 17,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-18-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 18,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-18-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 18,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-19-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 19,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-19-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 19,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-20-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 20,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-20-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 20,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-21-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 21,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-21-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 21,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-22-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 22,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-22-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 22,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-23-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 23,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-23-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 23,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-24-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 24,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-24-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 24,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-25-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 25,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-25-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 25,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-26-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 26,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-26-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 26,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-27-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 27,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-27-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 27,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-28-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 28,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-28-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 28,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-29-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 29,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-29-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 29,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-30-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 30,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-30-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 30,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-31-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 31,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-31-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 31,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-32-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 32,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-32-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 32,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-33-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 33,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-33-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 33,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-34-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 34,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-34-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 34,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-35-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 35,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-35-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 35,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-36-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 36,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-36-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 36,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-37-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 37,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-37-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 37,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-38-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 38,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-38-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 38,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-39-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 39,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-39-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 39,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-40-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 40,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-40-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 40,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-41-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 41,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-41-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 41,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-42-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 42,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-42-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 42,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-43-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 43,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-43-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 43,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-44-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 44,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-44-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 44,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-45-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 45,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-45-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 45,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-46-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 46,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-46-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 46,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-47-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 47,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-47-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 47,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-48-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 48,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-48-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 48,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-49-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 49,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-49-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 49,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-50-level-2",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-buildings",
+      "instance": 50,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 0
+    },
+    {
+      "id": "building-wall-copy-50-level-3",
+      "name": "Wall",
+      "category": "building",
+      "type": "building",
+      "item": "wall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-buildings",
+      "instance": 50,
+      "cost": {
+        "resource": "Gold",
+        "amount": 5000
+      },
+      "duration": 0
+    },
+    {
+      "id": "trap-bomb-copy-1-level-2",
+      "name": "Bomb",
+      "category": "trap",
+      "type": "trap",
+      "item": "bomb",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-traps",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 60
+    },
+    {
+      "id": "trap-bomb-copy-2-level-2",
+      "name": "Bomb",
+      "category": "trap",
+      "type": "trap",
+      "item": "bomb",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-traps",
+      "instance": 2,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 60
+    },
+    {
+      "id": "troop-archer-level-2",
+      "name": "Archer",
+      "category": "troop",
+      "type": "troop",
+      "item": "archer",
+      "level": 2,
+      "queue": "laboratory",
+      "unlockTH": 3,
+      "source": "goblinsfarm-troops",
+      "cost": {
+        "resource": "Elixir",
+        "amount": 20000
+      },
+      "duration": 3600
+    },
+    {
+      "id": "troop-barbarian-level-2",
+      "name": "Barbarian",
+      "category": "troop",
+      "type": "troop",
+      "item": "barbarian",
+      "level": 2,
+      "queue": "laboratory",
+      "unlockTH": 3,
+      "source": "goblinsfarm-troops",
+      "cost": {
+        "resource": "Elixir",
+        "amount": 10000
+      },
+      "duration": 1800
+    },
+    {
+      "id": "troop-goblin-level-2",
+      "name": "Goblin",
+      "category": "troop",
+      "type": "troop",
+      "item": "goblin",
+      "level": 2,
+      "queue": "laboratory",
+      "unlockTH": 3,
+      "source": "goblinsfarm-troops",
+      "cost": {
+        "resource": "Elixir",
+        "amount": 45000
+      },
+      "duration": 7200
+    },
+    {
+      "id": "building-town-hall-copy-1-level-2",
+      "name": "Town Hall",
+      "category": "building",
+      "type": "building",
+      "item": "town-hall",
+      "level": 2,
+      "queue": "builder",
+      "unlockTH": 2,
+      "source": "goblinsfarm-upgrade-costs",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 1000
+      },
+      "duration": 10
+    },
+    {
+      "id": "building-town-hall-copy-1-level-3",
+      "name": "Town Hall",
+      "category": "building",
+      "type": "building",
+      "item": "town-hall",
+      "level": 3,
+      "queue": "builder",
+      "unlockTH": 3,
+      "source": "goblinsfarm-upgrade-costs",
+      "instance": 1,
+      "cost": {
+        "resource": "Gold",
+        "amount": 4000
+      },
+      "duration": 1800
+    }
+  ],
+  "sources": [
+    {
+      "id": "goblinsfarm-buildings",
+      "name": "Goblins Farm — buildings",
+      "url": "https://goblinsfarm.com/wiki/buildings/",
+      "retrievedAt": "2026-11-27"
+    },
+    {
+      "id": "goblinsfarm-traps",
+      "name": "Goblins Farm — traps",
+      "url": "https://goblinsfarm.com/wiki/traps/",
+      "retrievedAt": "2026-11-27"
+    },
+    {
+      "id": "goblinsfarm-troops",
+      "name": "Goblins Farm — troops",
+      "url": "https://goblinsfarm.com/wiki/troops/",
+      "retrievedAt": "2026-11-27"
+    },
+    {
+      "id": "goblinsfarm-spells",
+      "name": "Goblins Farm — spells",
+      "url": "https://goblinsfarm.com/wiki/spells/",
+      "retrievedAt": "2026-11-27"
+    },
+    {
+      "id": "goblinsfarm-heroes",
+      "name": "Goblins Farm — heroes",
+      "url": "https://goblinsfarm.com/wiki/heroes/",
+      "retrievedAt": "2026-11-27"
+    },
+    {
+      "id": "goblinsfarm-pets",
+      "name": "Goblins Farm — pets",
+      "url": "https://goblinsfarm.com/wiki/pets/",
+      "retrievedAt": "2026-11-27"
+    },
+    {
+      "id": "goblinsfarm-upgrade-costs",
+      "name": "Goblins Farm — upgrade cost calculator data",
+      "url": "https://goblinsfarm.com/tools/upgrade-calculator/",
+      "retrievedAt": null
+    }
+  ],
+  "verifiedAt": null
+}

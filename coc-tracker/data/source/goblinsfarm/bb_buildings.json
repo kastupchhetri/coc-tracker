@@ -1,0 +1,5754 @@
+{
+ "collection": "bb_buildings",
+ "game_build": "19.32.5",
+ "read_on": "2026-11-27",
+ "wiki": "https://goblinsfarm.com/wiki/builder-base/buildings/",
+ "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
+ "entries": [
+  {
+   "name": "Air Bombs",
+   "slug": "air-bombs",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/air-bombs.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Defense",
+    "Damage per second": "270",
+    "Targets": "Air only",
+    "Range": "7.5 tiles",
+    "Unlocked at": "Builder Hall 4"
+   },
+   "tables": [
+    {
+     "caption": "Air Bombs stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,000",
+       "270 DPS",
+       "300,000 Builder Gold",
+       "6 h",
+       "4"
+      ],
+      [
+       "2",
+       "1,100",
+       "297 DPS",
+       "320,000 Builder Gold",
+       "12 h",
+       "4"
+      ],
+      [
+       "3",
+       "1,250",
+       "327 DPS",
+       "340,000 Builder Gold",
+       "1 d",
+       "4"
+      ],
+      [
+       "4",
+       "1,400",
+       "359 DPS",
+       "360,000 Builder Gold",
+       "2 d",
+       "4"
+      ],
+      [
+       "5",
+       "1,600",
+       "395 DPS",
+       "1,200,000 Builder Gold",
+       "3 d",
+       "5"
+      ],
+      [
+       "6",
+       "1,850",
+       "435 DPS",
+       "1,500,000 Builder Gold",
+       "5 d",
+       "6"
+      ],
+      [
+       "7",
+       "2,100",
+       "478 DPS",
+       "2,400,000 Builder Gold",
+       "7 d",
+       "7"
+      ],
+      [
+       "8",
+       "2,350",
+       "526 DPS",
+       "3,400,000 Builder Gold",
+       "8 d",
+       "8"
+      ],
+      [
+       "9",
+       "2,600",
+       "579 DPS",
+       "4,400,000 Builder Gold",
+       "10 d",
+       "9"
+      ],
+      [
+       "10",
+       "2,900",
+       "637 DPS",
+       "5,400,000 Builder Gold",
+       "12 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1000,
+       "dps_or_effect": "270 DPS",
+       "build_cost": {
+        "amount": 300000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 21600,
+       "builder_hall": 4
+      },
+      {
+       "level": 2,
+       "hitpoints": 1100,
+       "dps_or_effect": "297 DPS",
+       "build_cost": {
+        "amount": 320000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 43200,
+       "builder_hall": 4
+      },
+      {
+       "level": 3,
+       "hitpoints": 1250,
+       "dps_or_effect": "327 DPS",
+       "build_cost": {
+        "amount": 340000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 4
+      },
+      {
+       "level": 4,
+       "hitpoints": 1400,
+       "dps_or_effect": "359 DPS",
+       "build_cost": {
+        "amount": 360000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 1600,
+       "dps_or_effect": "395 DPS",
+       "build_cost": {
+        "amount": 1200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 259200,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 1850,
+       "dps_or_effect": "435 DPS",
+       "build_cost": {
+        "amount": 1500000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 432000,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 2100,
+       "dps_or_effect": "478 DPS",
+       "build_cost": {
+        "amount": 2400000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 604800,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 2350,
+       "dps_or_effect": "526 DPS",
+       "build_cost": {
+        "amount": 3400000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 691200,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 2600,
+       "dps_or_effect": "579 DPS",
+       "build_cost": {
+        "amount": 4400000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 864000,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 2900,
+       "dps_or_effect": "637 DPS",
+       "build_cost": {
+        "amount": 5400000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 1036800,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Archer Tower",
+   "slug": "archer-tower",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/archer-tower.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Defense",
+    "Damage per second": "40",
+    "Targets": "Ground and air",
+    "Range": "10 tiles",
+    "Unlocked at": "Builder Hall 2"
+   },
+   "tables": [
+    {
+     "caption": "Archer Tower stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "500",
+       "40 DPS",
+       "12,000 Builder Gold",
+       "5 m",
+       "2"
+      ],
+      [
+       "2",
+       "575",
+       "44 DPS",
+       "30,000 Builder Gold",
+       "15 m",
+       "3"
+      ],
+      [
+       "3",
+       "660",
+       "48 DPS",
+       "60,000 Builder Gold",
+       "2 h",
+       "3"
+      ],
+      [
+       "4",
+       "760",
+       "53 DPS",
+       "250,000 Builder Gold",
+       "8 h",
+       "4"
+      ],
+      [
+       "5",
+       "875",
+       "59 DPS",
+       "800,000 Builder Gold",
+       "1 d",
+       "5"
+      ],
+      [
+       "6",
+       "1,050",
+       "64 DPS",
+       "1,200,000 Builder Gold",
+       "2 d",
+       "6"
+      ],
+      [
+       "7",
+       "1,250",
+       "71 DPS",
+       "2,000,000 Builder Gold",
+       "4 d",
+       "7"
+      ],
+      [
+       "8",
+       "1,450",
+       "78 DPS",
+       "2,800,000 Builder Gold",
+       "6 d",
+       "8"
+      ],
+      [
+       "9",
+       "1,650",
+       "86 DPS",
+       "3,600,000 Builder Gold",
+       "8 d",
+       "9"
+      ],
+      [
+       "10",
+       "1,850",
+       "94 DPS",
+       "4,600,000 Builder Gold",
+       "9 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 500,
+       "dps_or_effect": "40 DPS",
+       "build_cost": {
+        "amount": 12000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 300,
+       "builder_hall": 2
+      },
+      {
+       "level": 2,
+       "hitpoints": 575,
+       "dps_or_effect": "44 DPS",
+       "build_cost": {
+        "amount": 30000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 900,
+       "builder_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 660,
+       "dps_or_effect": "48 DPS",
+       "build_cost": {
+        "amount": 60000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 7200,
+       "builder_hall": 3
+      },
+      {
+       "level": 4,
+       "hitpoints": 760,
+       "dps_or_effect": "53 DPS",
+       "build_cost": {
+        "amount": 250000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 28800,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 875,
+       "dps_or_effect": "59 DPS",
+       "build_cost": {
+        "amount": 800000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 1050,
+       "dps_or_effect": "64 DPS",
+       "build_cost": {
+        "amount": 1200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 1250,
+       "dps_or_effect": "71 DPS",
+       "build_cost": {
+        "amount": 2000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 1450,
+       "dps_or_effect": "78 DPS",
+       "build_cost": {
+        "amount": 2800000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 518400,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 1650,
+       "dps_or_effect": "86 DPS",
+       "build_cost": {
+        "amount": 3600000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 691200,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 1850,
+       "dps_or_effect": "94 DPS",
+       "build_cost": {
+        "amount": 4600000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 777600,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Army Camp",
+   "slug": "army-camp",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/army-camp.html",
+   "facts": {
+    "Levels": "1",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Army Building",
+    "Unlocked at": "Builder Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Army Camp stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "300",
+       "—",
+       "0 Builder Elixir",
+       "—",
+       "1"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 300,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 0,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": null,
+       "builder_hall": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "B.O.B Control",
+   "slug": "bob-control",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/bob-control.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "2x2",
+    "Village": "Builder Base",
+    "Category": "Resource Building",
+    "Unlocked at": "Builder Hall 9"
+   },
+   "tables": [
+    {
+     "caption": "B.O.B Control stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "250",
+       "—",
+       "100,000 Builder Gold",
+       "Instant",
+       "9"
+      ],
+      [
+       "2",
+       "250",
+       "—",
+       "500,000 Builder Gold",
+       "—",
+       "9"
+      ],
+      [
+       "3",
+       "250",
+       "—",
+       "1,000,000 Builder Gold",
+       "—",
+       "9"
+      ],
+      [
+       "4",
+       "250",
+       "—",
+       "2,000,000 Builder Gold",
+       "—",
+       "9"
+      ],
+      [
+       "5",
+       "250",
+       "—",
+       "3,000,000 Builder Gold",
+       "—",
+       "9"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 250,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 100000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 0,
+       "builder_hall": 9
+      },
+      {
+       "level": 2,
+       "hitpoints": 250,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 500000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": null,
+       "builder_hall": 9
+      },
+      {
+       "level": 3,
+       "hitpoints": 250,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": null,
+       "builder_hall": 9
+      },
+      {
+       "level": 4,
+       "hitpoints": 250,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 2000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": null,
+       "builder_hall": 9
+      },
+      {
+       "level": 5,
+       "hitpoints": 250,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 3000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": null,
+       "builder_hall": 9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "B.O.T.O’s Shack",
+   "slug": "boto-s-shack",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/boto-s-shack.html",
+   "facts": {
+    "Levels": "1",
+    "Size": "2x2",
+    "Village": "Builder Base",
+    "Category": "Other Building",
+    "Unlocked at": "Builder Hall 2"
+   },
+   "tables": [
+    {
+     "caption": "B.O.T.O’s Shack stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "300",
+       "—",
+       "1,000 Gems",
+       "Instant",
+       "2"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 300,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1000,
+        "resource": "Gems"
+       },
+       "build_time_seconds": 0,
+       "builder_hall": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Battle Copter",
+   "slug": "battle-copter",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/battle-copter.html",
+   "facts": {
+    "Levels": "1",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Army Building",
+    "Unlocked at": "Builder Hall 5"
+   },
+   "tables": [
+    {
+     "caption": "Battle Copter stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "250",
+       "—",
+       "2,500,000 Builder Elixir",
+       "Instant",
+       "5"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 250,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 2500000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 0,
+       "builder_hall": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Battle Machine",
+   "slug": "battle-machine",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/battle-machine.html",
+   "facts": {
+    "Levels": "1",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Army Building",
+    "Unlocked at": "Builder Hall 5"
+   },
+   "tables": [
+    {
+     "caption": "Battle Machine stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "250",
+       "—",
+       "900,000 Builder Elixir",
+       "12 h",
+       "5"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 250,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 900000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 43200,
+       "builder_hall": 5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Builder Barracks",
+   "slug": "builder-barracks",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/builder-barracks.html",
+   "facts": {
+    "Levels": "12",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Army Building",
+    "Unlocked at": "Builder Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Builder Barracks stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "300",
+       "—",
+       "1,000 Builder Elixir",
+       "Instant",
+       "1"
+      ],
+      [
+       "2",
+       "350",
+       "—",
+       "4,000 Builder Elixir",
+       "1 m",
+       "2"
+      ],
+      [
+       "3",
+       "400",
+       "—",
+       "10,000 Builder Elixir",
+       "10 m",
+       "3"
+      ],
+      [
+       "4",
+       "460",
+       "—",
+       "25,000 Builder Elixir",
+       "30 m",
+       "3"
+      ],
+      [
+       "5",
+       "550",
+       "—",
+       "100,000 Builder Elixir",
+       "3 h",
+       "4"
+      ],
+      [
+       "6",
+       "650",
+       "—",
+       "150,000 Builder Elixir",
+       "6 h",
+       "4"
+      ],
+      [
+       "7",
+       "750",
+       "—",
+       "300,000 Builder Elixir",
+       "9 h",
+       "5"
+      ],
+      [
+       "8",
+       "850",
+       "—",
+       "500,000 Builder Elixir",
+       "1 d",
+       "6"
+      ],
+      [
+       "9",
+       "1,000",
+       "—",
+       "1,000,000 Builder Elixir",
+       "2 d",
+       "7"
+      ],
+      [
+       "10",
+       "1,150",
+       "—",
+       "1,500,000 Builder Elixir",
+       "3 d",
+       "8"
+      ],
+      [
+       "11",
+       "1,300",
+       "—",
+       "2,000,000 Builder Elixir",
+       "4 d",
+       "9"
+      ],
+      [
+       "12",
+       "1,450",
+       "—",
+       "3,000,000 Builder Elixir",
+       "5 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 300,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 0,
+       "builder_hall": 1
+      },
+      {
+       "level": 2,
+       "hitpoints": 350,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 4000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 60,
+       "builder_hall": 2
+      },
+      {
+       "level": 3,
+       "hitpoints": 400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 600,
+       "builder_hall": 3
+      },
+      {
+       "level": 4,
+       "hitpoints": 460,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 25000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 1800,
+       "builder_hall": 3
+      },
+      {
+       "level": 5,
+       "hitpoints": 550,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 100000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 10800,
+       "builder_hall": 4
+      },
+      {
+       "level": 6,
+       "hitpoints": 650,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 150000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 21600,
+       "builder_hall": 4
+      },
+      {
+       "level": 7,
+       "hitpoints": 750,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 300000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 32400,
+       "builder_hall": 5
+      },
+      {
+       "level": 8,
+       "hitpoints": 850,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 500000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 6
+      },
+      {
+       "level": 9,
+       "hitpoints": 1000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1000000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 7
+      },
+      {
+       "level": 10,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1500000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 259200,
+       "builder_hall": 8
+      },
+      {
+       "level": 11,
+       "hitpoints": 1300,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 2000000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 9
+      },
+      {
+       "level": 12,
+       "hitpoints": 1450,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 3000000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 432000,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Cannon",
+   "slug": "cannon",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/cannon.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Defense",
+    "Damage per second": "56",
+    "Targets": "Ground only",
+    "Range": "8.5 tiles",
+    "Unlocked at": "Builder Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Cannon stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "500",
+       "56 DPS",
+       "10,000 Builder Gold",
+       "1 m",
+       "1"
+      ],
+      [
+       "2",
+       "575",
+       "62 DPS",
+       "20,000 Builder Gold",
+       "5 m",
+       "3"
+      ],
+      [
+       "3",
+       "660",
+       "68 DPS",
+       "50,000 Builder Gold",
+       "2 h",
+       "3"
+      ],
+      [
+       "4",
+       "760",
+       "75 DPS",
+       "200,000 Builder Gold",
+       "8 h",
+       "4"
+      ],
+      [
+       "5",
+       "875",
+       "82 DPS",
+       "600,000 Builder Gold",
+       "1 d",
+       "5"
+      ],
+      [
+       "6",
+       "1,050",
+       "90 DPS",
+       "1,000,000 Builder Gold",
+       "2 d",
+       "6"
+      ],
+      [
+       "7",
+       "1,250",
+       "99 DPS",
+       "1,800,000 Builder Gold",
+       "4 d",
+       "7"
+      ],
+      [
+       "8",
+       "1,450",
+       "109 DPS",
+       "2,500,000 Builder Gold",
+       "6 d",
+       "8"
+      ],
+      [
+       "9",
+       "1,650",
+       "120 DPS",
+       "3,300,000 Builder Gold",
+       "8 d",
+       "9"
+      ],
+      [
+       "10",
+       "1,850",
+       "132 DPS",
+       "4,500,000 Builder Gold",
+       "9 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 500,
+       "dps_or_effect": "56 DPS",
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 60,
+       "builder_hall": 1
+      },
+      {
+       "level": 2,
+       "hitpoints": 575,
+       "dps_or_effect": "62 DPS",
+       "build_cost": {
+        "amount": 20000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 300,
+       "builder_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 660,
+       "dps_or_effect": "68 DPS",
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 7200,
+       "builder_hall": 3
+      },
+      {
+       "level": 4,
+       "hitpoints": 760,
+       "dps_or_effect": "75 DPS",
+       "build_cost": {
+        "amount": 200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 28800,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 875,
+       "dps_or_effect": "82 DPS",
+       "build_cost": {
+        "amount": 600000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 1050,
+       "dps_or_effect": "90 DPS",
+       "build_cost": {
+        "amount": 1000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 1250,
+       "dps_or_effect": "99 DPS",
+       "build_cost": {
+        "amount": 1800000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 1450,
+       "dps_or_effect": "109 DPS",
+       "build_cost": {
+        "amount": 2500000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 518400,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 1650,
+       "dps_or_effect": "120 DPS",
+       "build_cost": {
+        "amount": 3300000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 691200,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 1850,
+       "dps_or_effect": "132 DPS",
+       "build_cost": {
+        "amount": 4500000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 777600,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Clock Tower",
+   "slug": "clock-tower",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/clock-tower.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "4x4",
+    "Village": "Builder Base",
+    "Category": "Resource Building",
+    "Unlocked at": "Builder Hall 4"
+   },
+   "tables": [
+    {
+     "caption": "Clock Tower stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "650",
+       "—",
+       "150,000 Builder Gold",
+       "2 h",
+       "4"
+      ],
+      [
+       "2",
+       "800",
+       "—",
+       "180,000 Builder Gold",
+       "3 h",
+       "4"
+      ],
+      [
+       "3",
+       "975",
+       "—",
+       "220,000 Builder Gold",
+       "4 h",
+       "4"
+      ],
+      [
+       "4",
+       "1,150",
+       "—",
+       "300,000 Builder Gold",
+       "6 h",
+       "4"
+      ],
+      [
+       "5",
+       "1,350",
+       "—",
+       "700,000 Builder Gold",
+       "12 h",
+       "5"
+      ],
+      [
+       "6",
+       "1,600",
+       "—",
+       "1,200,000 Builder Gold",
+       "1 d",
+       "6"
+      ],
+      [
+       "7",
+       "1,850",
+       "—",
+       "1,700,000 Builder Gold",
+       "2 d",
+       "7"
+      ],
+      [
+       "8",
+       "2,150",
+       "—",
+       "2,200,000 Builder Gold",
+       "3 d",
+       "8"
+      ],
+      [
+       "9",
+       "2,450",
+       "—",
+       "2,700,000 Builder Gold",
+       "4 d",
+       "9"
+      ],
+      [
+       "10",
+       "2,750",
+       "—",
+       "3,700,000 Builder Gold",
+       "5 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 650,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 150000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 7200,
+       "builder_hall": 4
+      },
+      {
+       "level": 2,
+       "hitpoints": 800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 180000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 10800,
+       "builder_hall": 4
+      },
+      {
+       "level": 3,
+       "hitpoints": 975,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 220000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 14400,
+       "builder_hall": 4
+      },
+      {
+       "level": 4,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 300000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 21600,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 1350,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 700000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 43200,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 1850,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1700000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 2150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 2200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 259200,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 2450,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 2700000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 2750,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 3700000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 432000,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Crusher",
+   "slug": "crusher",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/crusher.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Defense",
+    "Damage per second": "440",
+    "Targets": "Ground only",
+    "Range": "2.3 tiles",
+    "Unlocked at": "Builder Hall 3"
+   },
+   "tables": [
+    {
+     "caption": "Crusher stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,000",
+       "440 DPS",
+       "120,000 Builder Gold",
+       "2 h",
+       "3"
+      ],
+      [
+       "2",
+       "1,100",
+       "484 DPS",
+       "180,000 Builder Gold",
+       "5 h",
+       "3"
+      ],
+      [
+       "3",
+       "1,250",
+       "532 DPS",
+       "220,000 Builder Gold",
+       "12 h",
+       "3"
+      ],
+      [
+       "4",
+       "1,400",
+       "586 DPS",
+       "350,000 Builder Gold",
+       "1 d",
+       "4"
+      ],
+      [
+       "5",
+       "1,600",
+       "644 DPS",
+       "1,200,000 Builder Gold",
+       "2 d",
+       "5"
+      ],
+      [
+       "6",
+       "1,850",
+       "709 DPS",
+       "1,500,000 Builder Gold",
+       "4 d",
+       "6"
+      ],
+      [
+       "7",
+       "2,100",
+       "779 DPS",
+       "2,400,000 Builder Gold",
+       "6 d",
+       "7"
+      ],
+      [
+       "8",
+       "2,350",
+       "857 DPS",
+       "3,400,000 Builder Gold",
+       "8 d",
+       "8"
+      ],
+      [
+       "9",
+       "2,600",
+       "943 DPS",
+       "4,400,000 Builder Gold",
+       "10 d",
+       "9"
+      ],
+      [
+       "10",
+       "2,900",
+       "1,037 DPS",
+       "5,400,000 Builder Gold",
+       "12 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1000,
+       "dps_or_effect": "440 DPS",
+       "build_cost": {
+        "amount": 120000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 7200,
+       "builder_hall": 3
+      },
+      {
+       "level": 2,
+       "hitpoints": 1100,
+       "dps_or_effect": "484 DPS",
+       "build_cost": {
+        "amount": 180000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 18000,
+       "builder_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 1250,
+       "dps_or_effect": "532 DPS",
+       "build_cost": {
+        "amount": 220000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 43200,
+       "builder_hall": 3
+      },
+      {
+       "level": 4,
+       "hitpoints": 1400,
+       "dps_or_effect": "586 DPS",
+       "build_cost": {
+        "amount": 350000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 1600,
+       "dps_or_effect": "644 DPS",
+       "build_cost": {
+        "amount": 1200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 1850,
+       "dps_or_effect": "709 DPS",
+       "build_cost": {
+        "amount": 1500000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 2100,
+       "dps_or_effect": "779 DPS",
+       "build_cost": {
+        "amount": 2400000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 518400,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 2350,
+       "dps_or_effect": "857 DPS",
+       "build_cost": {
+        "amount": 3400000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 691200,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 2600,
+       "dps_or_effect": "943 DPS",
+       "build_cost": {
+        "amount": 4400000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 864000,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 2900,
+       "dps_or_effect": "1,037 DPS",
+       "build_cost": {
+        "amount": 5400000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 1036800,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Double Cannon",
+   "slug": "double-cannon",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/double-cannon.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Defense",
+    "Damage per second": "50",
+    "Targets": "Ground only",
+    "Range": "7 tiles",
+    "Unlocked at": "Builder Hall 2"
+   },
+   "tables": [
+    {
+     "caption": "Double Cannon stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "600",
+       "50 DPS",
+       "20,000 Builder Gold",
+       "10 m",
+       "2"
+      ],
+      [
+       "2",
+       "690",
+       "55 DPS",
+       "50,000 Builder Gold",
+       "1 h",
+       "3"
+      ],
+      [
+       "3",
+       "800",
+       "61 DPS",
+       "80,000 Builder Gold",
+       "3 h",
+       "3"
+      ],
+      [
+       "4",
+       "910",
+       "67 DPS",
+       "300,000 Builder Gold",
+       "12 h",
+       "4"
+      ],
+      [
+       "5",
+       "1,050",
+       "74 DPS",
+       "900,000 Builder Gold",
+       "1 d",
+       "5"
+      ],
+      [
+       "6",
+       "1,250",
+       "81 DPS",
+       "1,400,000 Builder Gold",
+       "2 d",
+       "6"
+      ],
+      [
+       "7",
+       "1,450",
+       "89 DPS",
+       "2,200,000 Builder Gold",
+       "4 d",
+       "7"
+      ],
+      [
+       "8",
+       "1,700",
+       "98 DPS",
+       "3,200,000 Builder Gold",
+       "6 d",
+       "8"
+      ],
+      [
+       "9",
+       "1,950",
+       "108 DPS",
+       "4,200,000 Builder Gold",
+       "8 d",
+       "9"
+      ],
+      [
+       "10",
+       "2,200",
+       "120 DPS",
+       "5,200,000 Builder Gold",
+       "10 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 600,
+       "dps_or_effect": "50 DPS",
+       "build_cost": {
+        "amount": 20000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 600,
+       "builder_hall": 2
+      },
+      {
+       "level": 2,
+       "hitpoints": 690,
+       "dps_or_effect": "55 DPS",
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 3600,
+       "builder_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 800,
+       "dps_or_effect": "61 DPS",
+       "build_cost": {
+        "amount": 80000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 10800,
+       "builder_hall": 3
+      },
+      {
+       "level": 4,
+       "hitpoints": 910,
+       "dps_or_effect": "67 DPS",
+       "build_cost": {
+        "amount": 300000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 43200,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 1050,
+       "dps_or_effect": "74 DPS",
+       "build_cost": {
+        "amount": 900000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 1250,
+       "dps_or_effect": "81 DPS",
+       "build_cost": {
+        "amount": 1400000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 1450,
+       "dps_or_effect": "89 DPS",
+       "build_cost": {
+        "amount": 2200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 1700,
+       "dps_or_effect": "98 DPS",
+       "build_cost": {
+        "amount": 3200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 518400,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 1950,
+       "dps_or_effect": "108 DPS",
+       "build_cost": {
+        "amount": 4200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 691200,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 2200,
+       "dps_or_effect": "120 DPS",
+       "build_cost": {
+        "amount": 5200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 864000,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Elixir Collector",
+   "slug": "elixir-collector",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/elixir-collector.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Resource Building",
+    "Unlocked at": "Builder Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Elixir Collector stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "300",
+       "—",
+       "1,000 Builder Gold",
+       "10 m",
+       "1"
+      ],
+      [
+       "2",
+       "350",
+       "—",
+       "5,000 Builder Gold",
+       "20 m",
+       "3"
+      ],
+      [
+       "3",
+       "400",
+       "—",
+       "10,000 Builder Gold",
+       "40 m",
+       "3"
+      ],
+      [
+       "4",
+       "460",
+       "—",
+       "30,000 Builder Gold",
+       "2 h",
+       "4"
+      ],
+      [
+       "5",
+       "550",
+       "—",
+       "60,000 Builder Gold",
+       "6 h",
+       "5"
+      ],
+      [
+       "6",
+       "650",
+       "—",
+       "100,000 Builder Gold",
+       "1 d",
+       "6"
+      ],
+      [
+       "7",
+       "750",
+       "—",
+       "200,000 Builder Gold",
+       "1 d 12 h",
+       "7"
+      ],
+      [
+       "8",
+       "850",
+       "—",
+       "300,000 Builder Gold",
+       "2 d",
+       "8"
+      ],
+      [
+       "9",
+       "1,000",
+       "—",
+       "400,000 Builder Gold",
+       "2 d 12 h",
+       "9"
+      ],
+      [
+       "10",
+       "1,150",
+       "—",
+       "800,000 Builder Gold",
+       "3 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 300,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 600,
+       "builder_hall": 1
+      },
+      {
+       "level": 2,
+       "hitpoints": 350,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 5000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 1200,
+       "builder_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 2400,
+       "builder_hall": 3
+      },
+      {
+       "level": 4,
+       "hitpoints": 460,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 30000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 7200,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 550,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 60000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 21600,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 650,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 100000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 750,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 129600,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 850,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 300000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 1000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 400000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 216000,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 800000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 259200,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Elixir Storage",
+   "slug": "elixir-storage",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/elixir-storage.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Resource Building",
+    "Unlocked at": "Builder Hall 3"
+   },
+   "tables": [
+    {
+     "caption": "Elixir Storage stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "650",
+       "—",
+       "20,000 Builder Gold",
+       "30 m",
+       "3"
+      ],
+      [
+       "2",
+       "800",
+       "—",
+       "80,000 Builder Gold",
+       "1 h",
+       "3"
+      ],
+      [
+       "3",
+       "975",
+       "—",
+       "200,000 Builder Gold",
+       "3 h",
+       "3"
+      ],
+      [
+       "4",
+       "1,150",
+       "—",
+       "300,000 Builder Gold",
+       "6 h",
+       "4"
+      ],
+      [
+       "5",
+       "1,350",
+       "—",
+       "600,000 Builder Gold",
+       "12 h",
+       "5"
+      ],
+      [
+       "6",
+       "1,600",
+       "—",
+       "1,000,000 Builder Gold",
+       "1 d",
+       "6"
+      ],
+      [
+       "7",
+       "1,850",
+       "—",
+       "1,500,000 Builder Gold",
+       "2 d",
+       "7"
+      ],
+      [
+       "8",
+       "2,150",
+       "—",
+       "2,000,000 Builder Gold",
+       "3 d",
+       "8"
+      ],
+      [
+       "9",
+       "2,450",
+       "—",
+       "2,500,000 Builder Gold",
+       "4 d",
+       "9"
+      ],
+      [
+       "10",
+       "2,750",
+       "—",
+       "3,200,000 Builder Gold",
+       "5 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 650,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 20000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 1800,
+       "builder_hall": 3
+      },
+      {
+       "level": 2,
+       "hitpoints": 800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 80000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 3600,
+       "builder_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 975,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 10800,
+       "builder_hall": 3
+      },
+      {
+       "level": 4,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 300000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 21600,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 1350,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 600000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 43200,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 1850,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1500000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 2150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 2000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 259200,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 2450,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 2500000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 2750,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 3200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 432000,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Firecrackers",
+   "slug": "firecrackers",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/firecrackers.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "2x2",
+    "Village": "Builder Base",
+    "Category": "Defense",
+    "Damage per second": "19",
+    "Targets": "Air only",
+    "Range": "9 tiles",
+    "Unlocked at": "Builder Hall 3"
+   },
+   "tables": [
+    {
+     "caption": "Firecrackers stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "400",
+       "19 DPS",
+       "40,000 Builder Gold",
+       "15 m",
+       "3"
+      ],
+      [
+       "2",
+       "460",
+       "21 DPS",
+       "80,000 Builder Gold",
+       "2 h",
+       "3"
+      ],
+      [
+       "3",
+       "530",
+       "23 DPS",
+       "120,000 Builder Gold",
+       "4 h",
+       "3"
+      ],
+      [
+       "4",
+       "610",
+       "25 DPS",
+       "300,000 Builder Gold",
+       "12 h",
+       "4"
+      ],
+      [
+       "5",
+       "700",
+       "27 DPS",
+       "800,000 Builder Gold",
+       "1 d",
+       "5"
+      ],
+      [
+       "6",
+       "850",
+       "30 DPS",
+       "1,200,000 Builder Gold",
+       "2 d",
+       "6"
+      ],
+      [
+       "7",
+       "1,000",
+       "33 DPS",
+       "2,000,000 Builder Gold",
+       "4 d",
+       "7"
+      ],
+      [
+       "8",
+       "1,150",
+       "36 DPS",
+       "3,000,000 Builder Gold",
+       "6 d",
+       "8"
+      ],
+      [
+       "9",
+       "1,300",
+       "40 DPS",
+       "4,000,000 Builder Gold",
+       "8 d",
+       "9"
+      ],
+      [
+       "10",
+       "1,500",
+       "44 DPS",
+       "5,000,000 Builder Gold",
+       "9 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 400,
+       "dps_or_effect": "19 DPS",
+       "build_cost": {
+        "amount": 40000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 900,
+       "builder_hall": 3
+      },
+      {
+       "level": 2,
+       "hitpoints": 460,
+       "dps_or_effect": "21 DPS",
+       "build_cost": {
+        "amount": 80000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 7200,
+       "builder_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 530,
+       "dps_or_effect": "23 DPS",
+       "build_cost": {
+        "amount": 120000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 14400,
+       "builder_hall": 3
+      },
+      {
+       "level": 4,
+       "hitpoints": 610,
+       "dps_or_effect": "25 DPS",
+       "build_cost": {
+        "amount": 300000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 43200,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 700,
+       "dps_or_effect": "27 DPS",
+       "build_cost": {
+        "amount": 800000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 850,
+       "dps_or_effect": "30 DPS",
+       "build_cost": {
+        "amount": 1200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 1000,
+       "dps_or_effect": "33 DPS",
+       "build_cost": {
+        "amount": 2000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 1150,
+       "dps_or_effect": "36 DPS",
+       "build_cost": {
+        "amount": 3000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 518400,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 1300,
+       "dps_or_effect": "40 DPS",
+       "build_cost": {
+        "amount": 4000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 691200,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 1500,
+       "dps_or_effect": "44 DPS",
+       "build_cost": {
+        "amount": 5000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 777600,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gem Mine",
+   "slug": "gem-mine",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/gem-mine.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Resource Building",
+    "Unlocked at": "Builder Hall 3"
+   },
+   "tables": [
+    {
+     "caption": "Gem Mine stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "300",
+       "—",
+       "120,000 Builder Elixir",
+       "1 h",
+       "3"
+      ],
+      [
+       "2",
+       "350",
+       "—",
+       "180,000 Builder Elixir",
+       "2 h",
+       "3"
+      ],
+      [
+       "3",
+       "400",
+       "—",
+       "240,000 Builder Elixir",
+       "6 h",
+       "3"
+      ],
+      [
+       "4",
+       "460",
+       "—",
+       "450,000 Builder Elixir",
+       "8 h",
+       "4"
+      ],
+      [
+       "5",
+       "550",
+       "—",
+       "1,000,000 Builder Elixir",
+       "12 h",
+       "5"
+      ],
+      [
+       "6",
+       "650",
+       "—",
+       "1,500,000 Builder Elixir",
+       "1 d",
+       "6"
+      ],
+      [
+       "7",
+       "750",
+       "—",
+       "2,500,000 Builder Elixir",
+       "2 d",
+       "7"
+      ],
+      [
+       "8",
+       "850",
+       "—",
+       "3,500,000 Builder Elixir",
+       "4 d",
+       "8"
+      ],
+      [
+       "9",
+       "1,000",
+       "—",
+       "4,500,000 Builder Elixir",
+       "6 d",
+       "9"
+      ],
+      [
+       "10",
+       "1,150",
+       "—",
+       "5,500,000 Builder Elixir",
+       "8 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 300,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 120000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 3600,
+       "builder_hall": 3
+      },
+      {
+       "level": 2,
+       "hitpoints": 350,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 180000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 7200,
+       "builder_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 240000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 21600,
+       "builder_hall": 3
+      },
+      {
+       "level": 4,
+       "hitpoints": 460,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 450000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 28800,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 550,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1000000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 43200,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 650,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1500000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 750,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 2500000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 850,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 3500000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 1000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 4500000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 5500000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 691200,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Giant Cannon",
+   "slug": "giant-cannon",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/giant-cannon.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Defense",
+    "Damage per second": "205",
+    "Targets": "Ground only",
+    "Range": "9.5 tiles",
+    "Unlocked at": "Builder Hall 7"
+   },
+   "tables": [
+    {
+     "caption": "Giant Cannon stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "700",
+       "205 DPS",
+       "2,000,000 Builder Gold",
+       "1 d",
+       "7"
+      ],
+      [
+       "2",
+       "800",
+       "226 DPS",
+       "2,100,000 Builder Gold",
+       "2 d",
+       "7"
+      ],
+      [
+       "3",
+       "950",
+       "248 DPS",
+       "2,200,000 Builder Gold",
+       "3 d",
+       "7"
+      ],
+      [
+       "4",
+       "1,100",
+       "273 DPS",
+       "2,300,000 Builder Gold",
+       "4 d",
+       "7"
+      ],
+      [
+       "5",
+       "1,300",
+       "300 DPS",
+       "2,400,000 Builder Gold",
+       "5 d",
+       "7"
+      ],
+      [
+       "6",
+       "1,500",
+       "330 DPS",
+       "2,500,000 Builder Gold",
+       "6 d",
+       "7"
+      ],
+      [
+       "7",
+       "1,700",
+       "363 DPS",
+       "2,700,000 Builder Gold",
+       "8 d",
+       "7"
+      ],
+      [
+       "8",
+       "1,900",
+       "399 DPS",
+       "3,800,000 Builder Gold",
+       "10 d",
+       "8"
+      ],
+      [
+       "9",
+       "2,150",
+       "439 DPS",
+       "4,700,000 Builder Gold",
+       "11 d",
+       "9"
+      ],
+      [
+       "10",
+       "2,400",
+       "483 DPS",
+       "5,700,000 Builder Gold",
+       "12 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 700,
+       "dps_or_effect": "205 DPS",
+       "build_cost": {
+        "amount": 2000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 7
+      },
+      {
+       "level": 2,
+       "hitpoints": 800,
+       "dps_or_effect": "226 DPS",
+       "build_cost": {
+        "amount": 2100000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 7
+      },
+      {
+       "level": 3,
+       "hitpoints": 950,
+       "dps_or_effect": "248 DPS",
+       "build_cost": {
+        "amount": 2200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 259200,
+       "builder_hall": 7
+      },
+      {
+       "level": 4,
+       "hitpoints": 1100,
+       "dps_or_effect": "273 DPS",
+       "build_cost": {
+        "amount": 2300000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 7
+      },
+      {
+       "level": 5,
+       "hitpoints": 1300,
+       "dps_or_effect": "300 DPS",
+       "build_cost": {
+        "amount": 2400000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 432000,
+       "builder_hall": 7
+      },
+      {
+       "level": 6,
+       "hitpoints": 1500,
+       "dps_or_effect": "330 DPS",
+       "build_cost": {
+        "amount": 2500000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 518400,
+       "builder_hall": 7
+      },
+      {
+       "level": 7,
+       "hitpoints": 1700,
+       "dps_or_effect": "363 DPS",
+       "build_cost": {
+        "amount": 2700000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 691200,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 1900,
+       "dps_or_effect": "399 DPS",
+       "build_cost": {
+        "amount": 3800000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 864000,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 2150,
+       "dps_or_effect": "439 DPS",
+       "build_cost": {
+        "amount": 4700000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 950400,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 2400,
+       "dps_or_effect": "483 DPS",
+       "build_cost": {
+        "amount": 5700000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 1036800,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gold Mine",
+   "slug": "gold-mine",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/gold-mine.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Resource Building",
+    "Unlocked at": "Builder Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Gold Mine stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "300",
+       "—",
+       "1,000 Builder Elixir",
+       "10 m",
+       "1"
+      ],
+      [
+       "2",
+       "350",
+       "—",
+       "5,000 Builder Elixir",
+       "20 m",
+       "3"
+      ],
+      [
+       "3",
+       "400",
+       "—",
+       "10,000 Builder Elixir",
+       "40 m",
+       "3"
+      ],
+      [
+       "4",
+       "460",
+       "—",
+       "30,000 Builder Elixir",
+       "2 h",
+       "4"
+      ],
+      [
+       "5",
+       "550",
+       "—",
+       "60,000 Builder Elixir",
+       "6 h",
+       "5"
+      ],
+      [
+       "6",
+       "650",
+       "—",
+       "100,000 Builder Elixir",
+       "1 d",
+       "6"
+      ],
+      [
+       "7",
+       "750",
+       "—",
+       "200,000 Builder Elixir",
+       "1 d 12 h",
+       "7"
+      ],
+      [
+       "8",
+       "850",
+       "—",
+       "300,000 Builder Elixir",
+       "2 d",
+       "8"
+      ],
+      [
+       "9",
+       "1,000",
+       "—",
+       "400,000 Builder Elixir",
+       "2 d 12 h",
+       "9"
+      ],
+      [
+       "10",
+       "1,150",
+       "—",
+       "800,000 Builder Elixir",
+       "3 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 300,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 600,
+       "builder_hall": 1
+      },
+      {
+       "level": 2,
+       "hitpoints": 350,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 5000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 1200,
+       "builder_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 2400,
+       "builder_hall": 3
+      },
+      {
+       "level": 4,
+       "hitpoints": 460,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 30000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 7200,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 550,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 60000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 21600,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 650,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 100000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 750,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 200000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 129600,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 850,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 300000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 1000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 400000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 216000,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 800000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 259200,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gold Storage",
+   "slug": "gold-storage",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/gold-storage.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Resource Building",
+    "Unlocked at": "Builder Hall 3"
+   },
+   "tables": [
+    {
+     "caption": "Gold Storage stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "650",
+       "—",
+       "20,000 Builder Elixir",
+       "30 m",
+       "3"
+      ],
+      [
+       "2",
+       "800",
+       "—",
+       "80,000 Builder Elixir",
+       "1 h",
+       "3"
+      ],
+      [
+       "3",
+       "975",
+       "—",
+       "200,000 Builder Elixir",
+       "3 h",
+       "3"
+      ],
+      [
+       "4",
+       "1,150",
+       "—",
+       "300,000 Builder Elixir",
+       "6 h",
+       "4"
+      ],
+      [
+       "5",
+       "1,350",
+       "—",
+       "600,000 Builder Elixir",
+       "12 h",
+       "5"
+      ],
+      [
+       "6",
+       "1,600",
+       "—",
+       "1,000,000 Builder Elixir",
+       "1 d",
+       "6"
+      ],
+      [
+       "7",
+       "1,850",
+       "—",
+       "1,500,000 Builder Elixir",
+       "2 d",
+       "7"
+      ],
+      [
+       "8",
+       "2,150",
+       "—",
+       "2,000,000 Builder Elixir",
+       "3 d",
+       "8"
+      ],
+      [
+       "9",
+       "2,450",
+       "—",
+       "2,500,000 Builder Elixir",
+       "4 d",
+       "9"
+      ],
+      [
+       "10",
+       "2,750",
+       "—",
+       "3,200,000 Builder Elixir",
+       "5 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 650,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 20000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 1800,
+       "builder_hall": 3
+      },
+      {
+       "level": 2,
+       "hitpoints": 800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 80000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 3600,
+       "builder_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 975,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 200000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 10800,
+       "builder_hall": 3
+      },
+      {
+       "level": 4,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 300000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 21600,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 1350,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 600000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 43200,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1000000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 1850,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1500000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 2150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 2000000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 259200,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 2450,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 2500000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 2750,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 3200000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 432000,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Guard Post",
+   "slug": "guard-post",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/guard-post.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "2x2",
+    "Village": "Builder Base",
+    "Category": "Army Building",
+    "Unlocked at": "Builder Hall 4"
+   },
+   "tables": [
+    {
+     "caption": "Guard Post stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "300",
+       "—",
+       "200,000 Builder Gold",
+       "4 h",
+       "4"
+      ],
+      [
+       "2",
+       "350",
+       "—",
+       "240,000 Builder Gold",
+       "8 h",
+       "4"
+      ],
+      [
+       "3",
+       "400",
+       "—",
+       "280,000 Builder Gold",
+       "12 h",
+       "4"
+      ],
+      [
+       "4",
+       "460",
+       "—",
+       "320,000 Builder Gold",
+       "1 d",
+       "4"
+      ],
+      [
+       "5",
+       "550",
+       "—",
+       "1,000,000 Builder Gold",
+       "2 d",
+       "5"
+      ],
+      [
+       "6",
+       "650",
+       "—",
+       "1,400,000 Builder Gold",
+       "4 d",
+       "6"
+      ],
+      [
+       "7",
+       "750",
+       "—",
+       "2,300,000 Builder Gold",
+       "6 d",
+       "7"
+      ],
+      [
+       "8",
+       "850",
+       "—",
+       "3,200,000 Builder Gold",
+       "8 d",
+       "8"
+      ],
+      [
+       "9",
+       "1,000",
+       "—",
+       "4,100,000 Builder Gold",
+       "10 d",
+       "9"
+      ],
+      [
+       "10",
+       "1,150",
+       "—",
+       "5,100,000 Builder Gold",
+       "12 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 300,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 14400,
+       "builder_hall": 4
+      },
+      {
+       "level": 2,
+       "hitpoints": 350,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 240000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 28800,
+       "builder_hall": 4
+      },
+      {
+       "level": 3,
+       "hitpoints": 400,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 280000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 43200,
+       "builder_hall": 4
+      },
+      {
+       "level": 4,
+       "hitpoints": 460,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 320000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 550,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 650,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1400000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 750,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 2300000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 518400,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 850,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 3200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 691200,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 1000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 4100000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 864000,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 5100000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 1036800,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Healing Hut",
+   "slug": "healing-hut",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/healing-hut.html",
+   "facts": {
+    "Levels": "6",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Army Building",
+    "Unlocked at": "Builder Hall 6"
+   },
+   "tables": [
+    {
+     "caption": "Healing Hut stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "550",
+       "—",
+       "1,500,000 Builder Elixir",
+       "1 d 6 h",
+       "6"
+      ],
+      [
+       "2",
+       "650",
+       "—",
+       "2,000,000 Builder Elixir",
+       "2 d",
+       "6"
+      ],
+      [
+       "3",
+       "750",
+       "—",
+       "2,500,000 Builder Elixir",
+       "3 d",
+       "7"
+      ],
+      [
+       "4",
+       "850",
+       "—",
+       "3,250,000 Builder Elixir",
+       "4 d",
+       "8"
+      ],
+      [
+       "5",
+       "1,000",
+       "—",
+       "4,000,000 Builder Elixir",
+       "5 d",
+       "9"
+      ],
+      [
+       "6",
+       "1,150",
+       "—",
+       "5,000,000 Builder Elixir",
+       "6 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 550,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1500000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 108000,
+       "builder_hall": 6
+      },
+      {
+       "level": 2,
+       "hitpoints": 650,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 2000000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 3,
+       "hitpoints": 750,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 2500000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 259200,
+       "builder_hall": 7
+      },
+      {
+       "level": 4,
+       "hitpoints": 850,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 3250000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 8
+      },
+      {
+       "level": 5,
+       "hitpoints": 1000,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 4000000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 432000,
+       "builder_hall": 9
+      },
+      {
+       "level": 6,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 5000000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 518400,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hidden Tesla",
+   "slug": "hidden-tesla",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/hidden-tesla.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "2x2",
+    "Village": "Builder Base",
+    "Category": "Defense",
+    "Damage per second": "36",
+    "Targets": "Ground and air",
+    "Range": "7 tiles",
+    "Unlocked at": "Builder Hall 3"
+   },
+   "tables": [
+    {
+     "caption": "Hidden Tesla stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "300",
+       "36 DPS",
+       "50,000 Builder Gold",
+       "30 m",
+       "3"
+      ],
+      [
+       "2",
+       "350",
+       "40 DPS",
+       "100,000 Builder Gold",
+       "3 h",
+       "3"
+      ],
+      [
+       "3",
+       "400",
+       "44 DPS",
+       "150,000 Builder Gold",
+       "5 h",
+       "3"
+      ],
+      [
+       "4",
+       "460",
+       "48 DPS",
+       "280,000 Builder Gold",
+       "10 h",
+       "4"
+      ],
+      [
+       "5",
+       "550",
+       "53 DPS",
+       "700,000 Builder Gold",
+       "1 d",
+       "5"
+      ],
+      [
+       "6",
+       "650",
+       "58 DPS",
+       "1,300,000 Builder Gold",
+       "2 d",
+       "6"
+      ],
+      [
+       "7",
+       "750",
+       "64 DPS",
+       "2,100,000 Builder Gold",
+       "4 d",
+       "7"
+      ],
+      [
+       "8",
+       "850",
+       "70 DPS",
+       "3,100,000 Builder Gold",
+       "6 d",
+       "8"
+      ],
+      [
+       "9",
+       "1,000",
+       "77 DPS",
+       "4,100,000 Builder Gold",
+       "8 d",
+       "9"
+      ],
+      [
+       "10",
+       "1,150",
+       "85 DPS",
+       "5,100,000 Builder Gold",
+       "10 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 300,
+       "dps_or_effect": "36 DPS",
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 1800,
+       "builder_hall": 3
+      },
+      {
+       "level": 2,
+       "hitpoints": 350,
+       "dps_or_effect": "40 DPS",
+       "build_cost": {
+        "amount": 100000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 10800,
+       "builder_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 400,
+       "dps_or_effect": "44 DPS",
+       "build_cost": {
+        "amount": 150000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 18000,
+       "builder_hall": 3
+      },
+      {
+       "level": 4,
+       "hitpoints": 460,
+       "dps_or_effect": "48 DPS",
+       "build_cost": {
+        "amount": 280000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 36000,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 550,
+       "dps_or_effect": "53 DPS",
+       "build_cost": {
+        "amount": 700000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 650,
+       "dps_or_effect": "58 DPS",
+       "build_cost": {
+        "amount": 1300000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 750,
+       "dps_or_effect": "64 DPS",
+       "build_cost": {
+        "amount": 2100000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 850,
+       "dps_or_effect": "70 DPS",
+       "build_cost": {
+        "amount": 3100000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 518400,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 1000,
+       "dps_or_effect": "77 DPS",
+       "build_cost": {
+        "amount": 4100000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 691200,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 1150,
+       "dps_or_effect": "85 DPS",
+       "build_cost": {
+        "amount": 5100000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 864000,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lava Launcher",
+   "slug": "lava-launcher",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/lava-launcher.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Defense",
+    "Damage per second": "50",
+    "Targets": "Ground only",
+    "Range": "13 tiles",
+    "Unlocked at": "Builder Hall 9"
+   },
+   "tables": [
+    {
+     "caption": "Lava Launcher stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "500",
+       "50 DPS",
+       "3,000,000 Builder Gold",
+       "2 d",
+       "9"
+      ],
+      [
+       "2",
+       "575",
+       "55 DPS",
+       "3,100,000 Builder Gold",
+       "3 d",
+       "9"
+      ],
+      [
+       "3",
+       "660",
+       "61 DPS",
+       "3,200,000 Builder Gold",
+       "4 d",
+       "9"
+      ],
+      [
+       "4",
+       "760",
+       "67 DPS",
+       "3,400,000 Builder Gold",
+       "5 d",
+       "9"
+      ],
+      [
+       "5",
+       "875",
+       "73 DPS",
+       "3,700,000 Builder Gold",
+       "6 d",
+       "9"
+      ],
+      [
+       "6",
+       "1,050",
+       "81 DPS",
+       "4,000,000 Builder Gold",
+       "7 d",
+       "9"
+      ],
+      [
+       "7",
+       "1,250",
+       "89 DPS",
+       "4,300,000 Builder Gold",
+       "8 d",
+       "9"
+      ],
+      [
+       "8",
+       "1,450",
+       "97 DPS",
+       "4,600,000 Builder Gold",
+       "10 d",
+       "9"
+      ],
+      [
+       "9",
+       "1,650",
+       "107 DPS",
+       "4,900,000 Builder Gold",
+       "11 d",
+       "9"
+      ],
+      [
+       "10",
+       "1,850",
+       "118 DPS",
+       "5,900,000 Builder Gold",
+       "12 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 500,
+       "dps_or_effect": "50 DPS",
+       "build_cost": {
+        "amount": 3000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 9
+      },
+      {
+       "level": 2,
+       "hitpoints": 575,
+       "dps_or_effect": "55 DPS",
+       "build_cost": {
+        "amount": 3100000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 259200,
+       "builder_hall": 9
+      },
+      {
+       "level": 3,
+       "hitpoints": 660,
+       "dps_or_effect": "61 DPS",
+       "build_cost": {
+        "amount": 3200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 9
+      },
+      {
+       "level": 4,
+       "hitpoints": 760,
+       "dps_or_effect": "67 DPS",
+       "build_cost": {
+        "amount": 3400000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 432000,
+       "builder_hall": 9
+      },
+      {
+       "level": 5,
+       "hitpoints": 875,
+       "dps_or_effect": "73 DPS",
+       "build_cost": {
+        "amount": 3700000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 518400,
+       "builder_hall": 9
+      },
+      {
+       "level": 6,
+       "hitpoints": 1050,
+       "dps_or_effect": "81 DPS",
+       "build_cost": {
+        "amount": 4000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 604800,
+       "builder_hall": 9
+      },
+      {
+       "level": 7,
+       "hitpoints": 1250,
+       "dps_or_effect": "89 DPS",
+       "build_cost": {
+        "amount": 4300000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 691200,
+       "builder_hall": 9
+      },
+      {
+       "level": 8,
+       "hitpoints": 1450,
+       "dps_or_effect": "97 DPS",
+       "build_cost": {
+        "amount": 4600000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 864000,
+       "builder_hall": 9
+      },
+      {
+       "level": 9,
+       "hitpoints": 1650,
+       "dps_or_effect": "107 DPS",
+       "build_cost": {
+        "amount": 4900000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 950400,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 1850,
+       "dps_or_effect": "118 DPS",
+       "build_cost": {
+        "amount": 5900000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 1036800,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mega Tesla",
+   "slug": "mega-tesla",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/mega-tesla.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Defense",
+    "Damage per second": "380",
+    "Targets": "Ground and air",
+    "Range": "7.5 tiles",
+    "Unlocked at": "Builder Hall 8"
+   },
+   "tables": [
+    {
+     "caption": "Mega Tesla stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "700",
+       "380 DPS",
+       "3,000,000 Builder Gold",
+       "2 d",
+       "8"
+      ],
+      [
+       "2",
+       "800",
+       "418 DPS",
+       "3,100,000 Builder Gold",
+       "3 d",
+       "8"
+      ],
+      [
+       "3",
+       "950",
+       "460 DPS",
+       "3,200,000 Builder Gold",
+       "4 d",
+       "8"
+      ],
+      [
+       "4",
+       "1,100",
+       "506 DPS",
+       "3,300,000 Builder Gold",
+       "5 d",
+       "8"
+      ],
+      [
+       "5",
+       "1,300",
+       "556 DPS",
+       "3,400,000 Builder Gold",
+       "6 d",
+       "8"
+      ],
+      [
+       "6",
+       "1,500",
+       "612 DPS",
+       "3,600,000 Builder Gold",
+       "7 d",
+       "8"
+      ],
+      [
+       "7",
+       "1,700",
+       "673 DPS",
+       "3,800,000 Builder Gold",
+       "8 d",
+       "8"
+      ],
+      [
+       "8",
+       "1,900",
+       "741 DPS",
+       "4,000,000 Builder Gold",
+       "10 d",
+       "8"
+      ],
+      [
+       "9",
+       "2,150",
+       "816 DPS",
+       "4,800,000 Builder Gold",
+       "11 d",
+       "9"
+      ],
+      [
+       "10",
+       "2,400",
+       "896 DPS",
+       "5,800,000 Builder Gold",
+       "12 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 700,
+       "dps_or_effect": "380 DPS",
+       "build_cost": {
+        "amount": 3000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 8
+      },
+      {
+       "level": 2,
+       "hitpoints": 800,
+       "dps_or_effect": "418 DPS",
+       "build_cost": {
+        "amount": 3100000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 259200,
+       "builder_hall": 8
+      },
+      {
+       "level": 3,
+       "hitpoints": 950,
+       "dps_or_effect": "460 DPS",
+       "build_cost": {
+        "amount": 3200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 8
+      },
+      {
+       "level": 4,
+       "hitpoints": 1100,
+       "dps_or_effect": "506 DPS",
+       "build_cost": {
+        "amount": 3300000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 432000,
+       "builder_hall": 8
+      },
+      {
+       "level": 5,
+       "hitpoints": 1300,
+       "dps_or_effect": "556 DPS",
+       "build_cost": {
+        "amount": 3400000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 518400,
+       "builder_hall": 8
+      },
+      {
+       "level": 6,
+       "hitpoints": 1500,
+       "dps_or_effect": "612 DPS",
+       "build_cost": {
+        "amount": 3600000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 604800,
+       "builder_hall": 8
+      },
+      {
+       "level": 7,
+       "hitpoints": 1700,
+       "dps_or_effect": "673 DPS",
+       "build_cost": {
+        "amount": 3800000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 691200,
+       "builder_hall": 8
+      },
+      {
+       "level": 8,
+       "hitpoints": 1900,
+       "dps_or_effect": "741 DPS",
+       "build_cost": {
+        "amount": 4000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 864000,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 2150,
+       "dps_or_effect": "816 DPS",
+       "build_cost": {
+        "amount": 4800000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 950400,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 2400,
+       "dps_or_effect": "896 DPS",
+       "build_cost": {
+        "amount": 5800000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 1036800,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Multi Mortar",
+   "slug": "multi-mortar",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/multi-mortar.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Defense",
+    "Damage per second": "45",
+    "Targets": "Ground only",
+    "Range": "11 tiles",
+    "Unlocked at": "Builder Hall 5"
+   },
+   "tables": [
+    {
+     "caption": "Multi Mortar stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "500",
+       "45 DPS",
+       "600,000 Builder Gold",
+       "8 h",
+       "5"
+      ],
+      [
+       "2",
+       "575",
+       "45 DPS",
+       "700,000 Builder Gold",
+       "12 h",
+       "5"
+      ],
+      [
+       "3",
+       "660",
+       "50 DPS",
+       "800,000 Builder Gold",
+       "1 d",
+       "5"
+      ],
+      [
+       "4",
+       "760",
+       "55 DPS",
+       "1,000,000 Builder Gold",
+       "2 d",
+       "5"
+      ],
+      [
+       "5",
+       "875",
+       "60 DPS",
+       "1,200,000 Builder Gold",
+       "3 d",
+       "5"
+      ],
+      [
+       "6",
+       "1,050",
+       "66 DPS",
+       "1,600,000 Builder Gold",
+       "5 d",
+       "6"
+      ],
+      [
+       "7",
+       "1,250",
+       "73 DPS",
+       "2,500,000 Builder Gold",
+       "7 d",
+       "7"
+      ],
+      [
+       "8",
+       "1,450",
+       "80 DPS",
+       "3,500,000 Builder Gold",
+       "9 d",
+       "8"
+      ],
+      [
+       "9",
+       "1,650",
+       "88 DPS",
+       "4,500,000 Builder Gold",
+       "11 d",
+       "9"
+      ],
+      [
+       "10",
+       "1,850",
+       "88 DPS",
+       "5,500,000 Builder Gold",
+       "12 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 500,
+       "dps_or_effect": "45 DPS",
+       "build_cost": {
+        "amount": 600000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 28800,
+       "builder_hall": 5
+      },
+      {
+       "level": 2,
+       "hitpoints": 575,
+       "dps_or_effect": "45 DPS",
+       "build_cost": {
+        "amount": 700000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 43200,
+       "builder_hall": 5
+      },
+      {
+       "level": 3,
+       "hitpoints": 660,
+       "dps_or_effect": "50 DPS",
+       "build_cost": {
+        "amount": 800000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 5
+      },
+      {
+       "level": 4,
+       "hitpoints": 760,
+       "dps_or_effect": "55 DPS",
+       "build_cost": {
+        "amount": 1000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 5
+      },
+      {
+       "level": 5,
+       "hitpoints": 875,
+       "dps_or_effect": "60 DPS",
+       "build_cost": {
+        "amount": 1200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 259200,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 1050,
+       "dps_or_effect": "66 DPS",
+       "build_cost": {
+        "amount": 1600000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 432000,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 1250,
+       "dps_or_effect": "73 DPS",
+       "build_cost": {
+        "amount": 2500000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 604800,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 1450,
+       "dps_or_effect": "80 DPS",
+       "build_cost": {
+        "amount": 3500000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 777600,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 1650,
+       "dps_or_effect": "88 DPS",
+       "build_cost": {
+        "amount": 4500000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 950400,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 1850,
+       "dps_or_effect": "88 DPS",
+       "build_cost": {
+        "amount": 5500000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 1036800,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "O.T.T.O's Outpost",
+   "slug": "ottos-outpost",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/ottos-outpost.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "4x4",
+    "Village": "Builder Base",
+    "Category": "Other Building",
+    "Unlocked at": "Builder Hall 6"
+   },
+   "tables": [
+    {
+     "caption": "O.T.T.O's Outpost stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "650",
+       "—",
+       "0 Builder Gold",
+       "Instant",
+       "6"
+      ],
+      [
+       "2",
+       "800",
+       "—",
+       "1,000,000 Builder Gold",
+       "1 d",
+       "6"
+      ],
+      [
+       "3",
+       "975",
+       "—",
+       "1,250,000 Builder Gold",
+       "2 d",
+       "6"
+      ],
+      [
+       "4",
+       "1,150",
+       "—",
+       "1,500,000 Builder Gold",
+       "3 d",
+       "6"
+      ],
+      [
+       "5",
+       "1,350",
+       "—",
+       "1,750,000 Builder Gold",
+       "4 d",
+       "6"
+      ],
+      [
+       "6",
+       "1,600",
+       "—",
+       "2,000,000 Builder Gold",
+       "5 d",
+       "6"
+      ],
+      [
+       "7",
+       "1,850",
+       "—",
+       "3,000,000 Builder Gold",
+       "7 d",
+       "7"
+      ],
+      [
+       "8",
+       "2,150",
+       "—",
+       "4,000,000 Builder Gold",
+       "9 d",
+       "8"
+      ],
+      [
+       "9",
+       "2,450",
+       "—",
+       "5,000,000 Builder Gold",
+       "10 d",
+       "9"
+      ],
+      [
+       "10",
+       "2,750",
+       "—",
+       "6,000,000 Builder Gold",
+       "11 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 650,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 0,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 0,
+       "builder_hall": 6
+      },
+      {
+       "level": 2,
+       "hitpoints": 800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 6
+      },
+      {
+       "level": 3,
+       "hitpoints": 975,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1250000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 4,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1500000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 259200,
+       "builder_hall": 6
+      },
+      {
+       "level": 5,
+       "hitpoints": 1350,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1750000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 6
+      },
+      {
+       "level": 6,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 2000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 432000,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 1850,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 3000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 604800,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 2150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 4000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 777600,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 2450,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 5000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 864000,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 2750,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 6000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 950400,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Reinforcement Camp",
+   "slug": "reinforcement-camp",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/reinforcement-camp.html",
+   "facts": {
+    "Levels": "1",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Army Building",
+    "Unlocked at": "Builder Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Reinforcement Camp stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "300",
+       "—",
+       "1,500,000 Builder Elixir",
+       "—",
+       "1"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 300,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1500000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": null,
+       "builder_hall": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Roaster",
+   "slug": "roaster",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/roaster.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Defense",
+    "Damage per second": "15",
+    "Targets": "Ground and air",
+    "Range": "7 tiles",
+    "Unlocked at": "Builder Hall 6"
+   },
+   "tables": [
+    {
+     "caption": "Roaster stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "800",
+       "15 DPS",
+       "1,000,000 Builder Gold",
+       "1 d",
+       "6"
+      ],
+      [
+       "2",
+       "950",
+       "17 DPS",
+       "1,200,000 Builder Gold",
+       "2 d",
+       "6"
+      ],
+      [
+       "3",
+       "1,100",
+       "19 DPS",
+       "1,400,000 Builder Gold",
+       "3 d",
+       "6"
+      ],
+      [
+       "4",
+       "1,300",
+       "21 DPS",
+       "1,500,000 Builder Gold",
+       "4 d",
+       "6"
+      ],
+      [
+       "5",
+       "1,500",
+       "23 DPS",
+       "1,600,000 Builder Gold",
+       "5 d",
+       "6"
+      ],
+      [
+       "6",
+       "1,700",
+       "25 DPS",
+       "1,700,000 Builder Gold",
+       "6 d",
+       "6"
+      ],
+      [
+       "7",
+       "1,900",
+       "27 DPS",
+       "2,600,000 Builder Gold",
+       "8 d",
+       "7"
+      ],
+      [
+       "8",
+       "2,100",
+       "30 DPS",
+       "3,600,000 Builder Gold",
+       "10 d",
+       "8"
+      ],
+      [
+       "9",
+       "2,350",
+       "33 DPS",
+       "4,600,000 Builder Gold",
+       "11 d",
+       "9"
+      ],
+      [
+       "10",
+       "2,600",
+       "36 DPS",
+       "5,600,000 Builder Gold",
+       "12 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 800,
+       "dps_or_effect": "15 DPS",
+       "build_cost": {
+        "amount": 1000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 86400,
+       "builder_hall": 6
+      },
+      {
+       "level": 2,
+       "hitpoints": 950,
+       "dps_or_effect": "17 DPS",
+       "build_cost": {
+        "amount": 1200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 3,
+       "hitpoints": 1100,
+       "dps_or_effect": "19 DPS",
+       "build_cost": {
+        "amount": 1400000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 259200,
+       "builder_hall": 6
+      },
+      {
+       "level": 4,
+       "hitpoints": 1300,
+       "dps_or_effect": "21 DPS",
+       "build_cost": {
+        "amount": 1500000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 6
+      },
+      {
+       "level": 5,
+       "hitpoints": 1500,
+       "dps_or_effect": "23 DPS",
+       "build_cost": {
+        "amount": 1600000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 432000,
+       "builder_hall": 6
+      },
+      {
+       "level": 6,
+       "hitpoints": 1700,
+       "dps_or_effect": "25 DPS",
+       "build_cost": {
+        "amount": 1700000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 518400,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 1900,
+       "dps_or_effect": "27 DPS",
+       "build_cost": {
+        "amount": 2600000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 691200,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 2100,
+       "dps_or_effect": "30 DPS",
+       "build_cost": {
+        "amount": 3600000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 864000,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 2350,
+       "dps_or_effect": "33 DPS",
+       "build_cost": {
+        "amount": 4600000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 950400,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 2600,
+       "dps_or_effect": "36 DPS",
+       "build_cost": {
+        "amount": 5600000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 1036800,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Star Laboratory",
+   "slug": "star-laboratory",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/star-laboratory.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "4x4",
+    "Village": "Builder Base",
+    "Category": "Army Building",
+    "Unlocked at": "Builder Hall 1"
+   },
+   "tables": [
+    {
+     "caption": "Star Laboratory stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "650",
+       "—",
+       "1,000 Builder Elixir",
+       "Instant",
+       "1"
+      ],
+      [
+       "2",
+       "800",
+       "—",
+       "15,000 Builder Elixir",
+       "10 m",
+       "2"
+      ],
+      [
+       "3",
+       "975",
+       "—",
+       "50,000 Builder Elixir",
+       "30 m",
+       "3"
+      ],
+      [
+       "4",
+       "1,150",
+       "—",
+       "300,000 Builder Elixir",
+       "8 h",
+       "4"
+      ],
+      [
+       "5",
+       "1,350",
+       "—",
+       "700,000 Builder Elixir",
+       "12 h",
+       "5"
+      ],
+      [
+       "6",
+       "1,600",
+       "—",
+       "1,000,000 Builder Elixir",
+       "2 d",
+       "6"
+      ],
+      [
+       "7",
+       "1,850",
+       "—",
+       "2,000,000 Builder Elixir",
+       "4 d",
+       "7"
+      ],
+      [
+       "8",
+       "2,150",
+       "—",
+       "3,000,000 Builder Elixir",
+       "6 d",
+       "8"
+      ],
+      [
+       "9",
+       "2,450",
+       "—",
+       "4,000,000 Builder Elixir",
+       "8 d",
+       "9"
+      ],
+      [
+       "10",
+       "2,750",
+       "—",
+       "5,000,000 Builder Elixir",
+       "10 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 650,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 0,
+       "builder_hall": 1
+      },
+      {
+       "level": 2,
+       "hitpoints": 800,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 15000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 600,
+       "builder_hall": 2
+      },
+      {
+       "level": 3,
+       "hitpoints": 975,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 1800,
+       "builder_hall": 3
+      },
+      {
+       "level": 4,
+       "hitpoints": 1150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 300000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 28800,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 1350,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 700000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 43200,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1000000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 172800,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 1850,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 2000000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 345600,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 2150,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 3000000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 518400,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 2450,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 4000000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 691200,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 2750,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 5000000,
+        "resource": "Builder Elixir"
+       },
+       "build_time_seconds": 864000,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Wall",
+   "slug": "wall",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/wall.html",
+   "facts": {
+    "Levels": "10",
+    "Size": "1x1",
+    "Village": "Builder Base",
+    "Category": "Wall",
+    "Unlocked at": "Builder Hall 2"
+   },
+   "tables": [
+    {
+     "caption": "Wall stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "900",
+       "—",
+       "0 Builder Gold",
+       "Instant",
+       "2"
+      ],
+      [
+       "2",
+       "1,100",
+       "—",
+       "2,000 Builder Gold",
+       "Instant",
+       "3"
+      ],
+      [
+       "3",
+       "1,300",
+       "—",
+       "10,000 Builder Gold",
+       "Instant",
+       "3"
+      ],
+      [
+       "4",
+       "1,600",
+       "—",
+       "50,000 Builder Gold",
+       "Instant",
+       "4"
+      ],
+      [
+       "5",
+       "1,900",
+       "—",
+       "150,000 Builder Gold",
+       "Instant",
+       "5"
+      ],
+      [
+       "6",
+       "2,200",
+       "—",
+       "240,000 Builder Gold",
+       "Instant",
+       "6"
+      ],
+      [
+       "7",
+       "2,500",
+       "—",
+       "400,000 Builder Gold",
+       "Instant",
+       "7"
+      ],
+      [
+       "8",
+       "2,750",
+       "—",
+       "600,000 Builder Gold",
+       "Instant",
+       "8"
+      ],
+      [
+       "9",
+       "3,050",
+       "—",
+       "800,000 Builder Gold",
+       "Instant",
+       "9"
+      ],
+      [
+       "10",
+       "3,350",
+       "—",
+       "1,000,000 Builder Gold",
+       "Instant",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 900,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 0,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 0,
+       "builder_hall": 2
+      },
+      {
+       "level": 2,
+       "hitpoints": 1100,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 2000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 0,
+       "builder_hall": 3
+      },
+      {
+       "level": 3,
+       "hitpoints": 1300,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 10000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 0,
+       "builder_hall": 3
+      },
+      {
+       "level": 4,
+       "hitpoints": 1600,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 50000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 0,
+       "builder_hall": 4
+      },
+      {
+       "level": 5,
+       "hitpoints": 1900,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 150000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 0,
+       "builder_hall": 5
+      },
+      {
+       "level": 6,
+       "hitpoints": 2200,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 240000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 0,
+       "builder_hall": 6
+      },
+      {
+       "level": 7,
+       "hitpoints": 2500,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 400000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 0,
+       "builder_hall": 7
+      },
+      {
+       "level": 8,
+       "hitpoints": 2750,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 600000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 0,
+       "builder_hall": 8
+      },
+      {
+       "level": 9,
+       "hitpoints": 3050,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 800000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 0,
+       "builder_hall": 9
+      },
+      {
+       "level": 10,
+       "hitpoints": 3350,
+       "dps_or_effect": null,
+       "build_cost": {
+        "amount": 1000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 0,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "X-Bow",
+   "slug": "x-bow",
+   "url": "https://goblinsfarm.com/wiki/builder-base/buildings/x-bow.html",
+   "facts": {
+    "Levels": "5",
+    "Size": "3x3",
+    "Village": "Builder Base",
+    "Category": "Defense",
+    "Damage per second": "80",
+    "Targets": "Ground only",
+    "Range": "12 tiles",
+    "Unlocked at": "Builder Hall 10"
+   },
+   "tables": [
+    {
+     "caption": "X-Bow stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS or effect",
+      "Build cost",
+      "Build time",
+      "Builder Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,700",
+       "80 DPS",
+       "4,400,000 Builder Gold",
+       "7 d",
+       "10"
+      ],
+      [
+       "2",
+       "1,900",
+       "89 DPS",
+       "4,800,000 Builder Gold",
+       "8 d",
+       "10"
+      ],
+      [
+       "3",
+       "2,100",
+       "97 DPS",
+       "5,200,000 Builder Gold",
+       "10 d",
+       "10"
+      ],
+      [
+       "4",
+       "2,350",
+       "107 DPS",
+       "5,600,000 Builder Gold",
+       "11 d",
+       "10"
+      ],
+      [
+       "5",
+       "2,600",
+       "117 DPS",
+       "6,000,000 Builder Gold",
+       "12 d",
+       "10"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1700,
+       "dps_or_effect": "80 DPS",
+       "build_cost": {
+        "amount": 4400000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 604800,
+       "builder_hall": 10
+      },
+      {
+       "level": 2,
+       "hitpoints": 1900,
+       "dps_or_effect": "89 DPS",
+       "build_cost": {
+        "amount": 4800000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 691200,
+       "builder_hall": 10
+      },
+      {
+       "level": 3,
+       "hitpoints": 2100,
+       "dps_or_effect": "97 DPS",
+       "build_cost": {
+        "amount": 5200000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 864000,
+       "builder_hall": 10
+      },
+      {
+       "level": 4,
+       "hitpoints": 2350,
+       "dps_or_effect": "107 DPS",
+       "build_cost": {
+        "amount": 5600000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 950400,
+       "builder_hall": 10
+      },
+      {
+       "level": 5,
+       "hitpoints": 2600,
+       "dps_or_effect": "117 DPS",
+       "build_cost": {
+        "amount": 6000000,
+        "resource": "Builder Gold"
+       },
+       "build_time_seconds": 1036800,
+       "builder_hall": 10
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

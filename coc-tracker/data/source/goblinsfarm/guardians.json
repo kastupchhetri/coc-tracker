@@ -1,0 +1,482 @@
+{
+ "collection": "guardians",
+ "game_build": "19.32.5",
+ "read_on": "2026-11-27",
+ "wiki": "https://goblinsfarm.com/wiki/guardians/",
+ "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
+ "entries": [
+  {
+   "name": "Longshot",
+   "slug": "longshot",
+   "url": "https://goblinsfarm.com/wiki/guardians/longshot.html",
+   "facts": {
+    "Role": "Defends the village when it is attacked",
+    "Levels": "5",
+    "Targets": "Ground and air",
+    "Damage type": "Area splash, 1-tile radius",
+    "Range": "11 tiles",
+    "Attack speed": "1.8s",
+    "Movement speed": "12",
+    "Lives in": "Town Hall at Town Hall 18, Guardian Shrine from Town Hall 19",
+    "When defeated": "1,000 damage in a 3.5-tile radius",
+    "Ability": "Final Blow"
+   },
+   "tables": [
+    {
+     "caption": "Longshot stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "7,000",
+       "330",
+       "—",
+       "—",
+       "18"
+      ],
+      [
+       "2",
+       "8,000",
+       "360",
+       "18,000,000 Elixir",
+       "7 d",
+       "18"
+      ],
+      [
+       "3",
+       "9,000",
+       "390",
+       "22,000,000 Elixir",
+       "9 d",
+       "18"
+      ],
+      [
+       "4",
+       "10,000",
+       "420",
+       "26,000,000 Elixir",
+       "11 d",
+       "18"
+      ],
+      [
+       "5",
+       "11,000",
+       "450",
+       "28,000,000 Elixir",
+       "13 d",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 7000,
+       "dps": 330,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 18
+      },
+      {
+       "level": 2,
+       "hitpoints": 8000,
+       "dps": 360,
+       "upgrade_cost": {
+        "amount": 18000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 18
+      },
+      {
+       "level": 3,
+       "hitpoints": 9000,
+       "dps": 390,
+       "upgrade_cost": {
+        "amount": 22000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 777600,
+       "town_hall": 18
+      },
+      {
+       "level": 4,
+       "hitpoints": 10000,
+       "dps": 420,
+       "upgrade_cost": {
+        "amount": 26000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 950400,
+       "town_hall": 18
+      },
+      {
+       "level": 5,
+       "hitpoints": 11000,
+       "dps": 450,
+       "upgrade_cost": {
+        "amount": 28000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 1123200,
+       "town_hall": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Smasher",
+   "slug": "smasher",
+   "url": "https://goblinsfarm.com/wiki/guardians/smasher.html",
+   "facts": {
+    "Role": "Defends the village when it is attacked",
+    "Levels": "10",
+    "Targets": "Ground and air",
+    "Damage type": "Area splash, 2.5-tile radius",
+    "Range": "1.25 tiles",
+    "Attack speed": "1.8s",
+    "Movement speed": "20",
+    "Lives in": "Town Hall at Town Hall 18, Guardian Shrine from Town Hall 19",
+    "When defeated": "Rage aura, +60% damage, 5-tile radius; 6 tiles from level 10",
+    "When the Town Hall is destroyed": "+60% damage",
+    "Ability": "Sore Loser"
+   },
+   "tables": [
+    {
+     "caption": "Smasher stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "12,000",
+       "500",
+       "—",
+       "—",
+       "18"
+      ],
+      [
+       "2",
+       "13,000",
+       "550",
+       "13,000,000 Elixir",
+       "5 d",
+       "18"
+      ],
+      [
+       "3",
+       "14,000",
+       "600",
+       "16,000,000 Elixir",
+       "7 d",
+       "18"
+      ],
+      [
+       "4",
+       "15,000",
+       "650",
+       "19,000,000 Elixir",
+       "9 d",
+       "18"
+      ],
+      [
+       "5",
+       "16,000",
+       "700",
+       "21,500,000 Elixir",
+       "11 d",
+       "18"
+      ],
+      [
+       "6",
+       "17,000",
+       "750",
+       "24,000,000 Elixir",
+       "12 d",
+       "19"
+      ],
+      [
+       "7",
+       "18,000",
+       "800",
+       "25,000,000 Elixir",
+       "12 d 12 h",
+       "19"
+      ],
+      [
+       "8",
+       "19,000",
+       "850",
+       "26,000,000 Elixir",
+       "13 d",
+       "19"
+      ],
+      [
+       "9",
+       "20,000",
+       "900",
+       "27,000,000 Elixir",
+       "13 d 12 h",
+       "19"
+      ],
+      [
+       "10",
+       "21,000",
+       "950",
+       "28,000,000 Elixir",
+       "14 d",
+       "19"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 12000,
+       "dps": 500,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 18
+      },
+      {
+       "level": 2,
+       "hitpoints": 13000,
+       "dps": 550,
+       "upgrade_cost": {
+        "amount": 13000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 432000,
+       "town_hall": 18
+      },
+      {
+       "level": 3,
+       "hitpoints": 14000,
+       "dps": 600,
+       "upgrade_cost": {
+        "amount": 16000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 18
+      },
+      {
+       "level": 4,
+       "hitpoints": 15000,
+       "dps": 650,
+       "upgrade_cost": {
+        "amount": 19000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 777600,
+       "town_hall": 18
+      },
+      {
+       "level": 5,
+       "hitpoints": 16000,
+       "dps": 700,
+       "upgrade_cost": {
+        "amount": 21500000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 950400,
+       "town_hall": 18
+      },
+      {
+       "level": 6,
+       "hitpoints": 17000,
+       "dps": 750,
+       "upgrade_cost": {
+        "amount": 24000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 1036800,
+       "town_hall": 19
+      },
+      {
+       "level": 7,
+       "hitpoints": 18000,
+       "dps": 800,
+       "upgrade_cost": {
+        "amount": 25000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 1080000,
+       "town_hall": 19
+      },
+      {
+       "level": 8,
+       "hitpoints": 19000,
+       "dps": 850,
+       "upgrade_cost": {
+        "amount": 26000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 1123200,
+       "town_hall": 19
+      },
+      {
+       "level": 9,
+       "hitpoints": 20000,
+       "dps": 900,
+       "upgrade_cost": {
+        "amount": 27000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 1166400,
+       "town_hall": 19
+      },
+      {
+       "level": 10,
+       "hitpoints": 21000,
+       "dps": 950,
+       "upgrade_cost": {
+        "amount": 28000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 1209600,
+       "town_hall": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Logger",
+   "slug": "logger",
+   "url": "https://goblinsfarm.com/wiki/guardians/logger.html",
+   "facts": {
+    "Role": "Defends the village when it is attacked",
+    "Levels": "5",
+    "Targets": "Ground and air",
+    "Damage type": "Line, hits everything in its path",
+    "Range": "7 tiles",
+    "Attack speed": "2.5s",
+    "Movement speed": "8",
+    "Lives in": "Town Hall at Town Hall 18, Guardian Shrine from Town Hall 19",
+    "Pushes troops back": "Yes"
+   },
+   "tables": [
+    {
+     "caption": "Logger stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS",
+      "Upgrade cost",
+      "Upgrade time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "8,000",
+       "230",
+       "—",
+       "—",
+       "18"
+      ],
+      [
+       "2",
+       "9,000",
+       "260",
+       "18,000,000 Elixir",
+       "7 d",
+       "18"
+      ],
+      [
+       "3",
+       "10,000",
+       "290",
+       "22,000,000 Elixir",
+       "9 d",
+       "18"
+      ],
+      [
+       "4",
+       "11,000",
+       "320",
+       "26,000,000 Elixir",
+       "11 d",
+       "18"
+      ],
+      [
+       "5",
+       "12,000",
+       "350",
+       "28,000,000 Elixir",
+       "13 d",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 8000,
+       "dps": 230,
+       "upgrade_cost": null,
+       "upgrade_time_seconds": null,
+       "town_hall": 18
+      },
+      {
+       "level": 2,
+       "hitpoints": 9000,
+       "dps": 260,
+       "upgrade_cost": {
+        "amount": 18000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 604800,
+       "town_hall": 18
+      },
+      {
+       "level": 3,
+       "hitpoints": 10000,
+       "dps": 290,
+       "upgrade_cost": {
+        "amount": 22000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 777600,
+       "town_hall": 18
+      },
+      {
+       "level": 4,
+       "hitpoints": 11000,
+       "dps": 320,
+       "upgrade_cost": {
+        "amount": 26000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 950400,
+       "town_hall": 18
+      },
+      {
+       "level": 5,
+       "hitpoints": 12000,
+       "dps": 350,
+       "upgrade_cost": {
+        "amount": 28000000,
+        "resource": "Elixir"
+       },
+       "upgrade_time_seconds": 1123200,
+       "town_hall": 18
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

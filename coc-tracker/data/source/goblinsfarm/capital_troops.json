@@ -1,0 +1,1403 @@
+{
+ "collection": "capital_troops",
+ "game_build": "19.32.5",
+ "read_on": "2026-11-27",
+ "wiki": "https://goblinsfarm.com/wiki/clan-capital/troops/",
+ "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
+ "entries": [
+  {
+   "name": "Battle Ram",
+   "slug": "battle-ram",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/battle-ram.html",
+   "facts": {
+    "Housing space": "5",
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Targets": "Ground only",
+    "Range": "0.75 tiles",
+    "Moves": "Ground",
+    "Levelled by": "Upgrading its district Barracks"
+   },
+   "tables": [
+    {
+     "caption": "Battle Ram stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "800",
+       "625"
+      ],
+      [
+       "2",
+       "900",
+       "815"
+      ],
+      [
+       "3",
+       "1,000",
+       "1,000"
+      ],
+      [
+       "4",
+       "1,100",
+       "1,190"
+      ],
+      [
+       "5",
+       "1,200",
+       "1,375"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 800,
+       "dps": 625
+      },
+      {
+       "level": 2,
+       "hitpoints": 900,
+       "dps": 815
+      },
+      {
+       "level": 3,
+       "hitpoints": 1000,
+       "dps": 1000
+      },
+      {
+       "level": 4,
+       "hitpoints": 1100,
+       "dps": 1190
+      },
+      {
+       "level": 5,
+       "hitpoints": 1200,
+       "dps": 1375
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Flying Fortress",
+   "slug": "flying-fortress",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/flying-fortress.html",
+   "facts": {
+    "Housing space": "100",
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Targets": "Ground and air",
+    "Range": "4.5 tiles",
+    "Moves": "Air",
+    "Levelled by": "Upgrading its district Barracks"
+   },
+   "tables": [
+    {
+     "caption": "Flying Fortress stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "12,000",
+       "300"
+      ],
+      [
+       "2",
+       "13,500",
+       "325"
+      ],
+      [
+       "3",
+       "15,000",
+       "350"
+      ],
+      [
+       "4",
+       "16,500",
+       "375"
+      ],
+      [
+       "5",
+       "18,000",
+       "400"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 12000,
+       "dps": 300
+      },
+      {
+       "level": 2,
+       "hitpoints": 13500,
+       "dps": 325
+      },
+      {
+       "level": 3,
+       "hitpoints": 15000,
+       "dps": 350
+      },
+      {
+       "level": 4,
+       "hitpoints": 16500,
+       "dps": 375
+      },
+      {
+       "level": 5,
+       "hitpoints": 18000,
+       "dps": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hog Glider",
+   "slug": "hog-glider",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/hog-glider.html",
+   "facts": {
+    "Housing space": "5",
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Targets": "Ground only",
+    "Range": "Melee",
+    "Moves": "Air",
+    "Levelled by": "Upgrading its district Barracks"
+   },
+   "tables": [
+    {
+     "caption": "Hog Glider stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "650",
+       "600"
+      ],
+      [
+       "2",
+       "700",
+       "650"
+      ],
+      [
+       "3",
+       "750",
+       "700"
+      ],
+      [
+       "4",
+       "800",
+       "750"
+      ],
+      [
+       "5",
+       "850",
+       "800"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 650,
+       "dps": 600
+      },
+      {
+       "level": 2,
+       "hitpoints": 700,
+       "dps": 650
+      },
+      {
+       "level": 3,
+       "hitpoints": 750,
+       "dps": 700
+      },
+      {
+       "level": 4,
+       "hitpoints": 800,
+       "dps": 750
+      },
+      {
+       "level": 5,
+       "hitpoints": 850,
+       "dps": 800
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hog Raiders",
+   "slug": "hog-raiders",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/hog-raiders.html",
+   "facts": {
+    "Housing space": "15",
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Targets": "Ground only",
+    "Range": "0.75 tiles",
+    "Moves": "Ground",
+    "Levelled by": "Upgrading its district Barracks",
+    "Units per deploy": "2",
+    "Stats shown": "Per unit, not per squad",
+    "Deploys with": "1 x Hog Glider"
+   },
+   "tables": [
+    {
+     "caption": "Hog Raiders stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "880",
+       "130"
+      ],
+      [
+       "2",
+       "960",
+       "145"
+      ],
+      [
+       "3",
+       "1,040",
+       "160"
+      ],
+      [
+       "4",
+       "1,120",
+       "175"
+      ],
+      [
+       "5",
+       "1,200",
+       "190"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 880,
+       "dps": 130
+      },
+      {
+       "level": 2,
+       "hitpoints": 960,
+       "dps": 145
+      },
+      {
+       "level": 3,
+       "hitpoints": 1040,
+       "dps": 160
+      },
+      {
+       "level": 4,
+       "hitpoints": 1120,
+       "dps": 175
+      },
+      {
+       "level": 5,
+       "hitpoints": 1200,
+       "dps": 190
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Inferno Dragon",
+   "slug": "inferno-dragon",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/inferno-dragon.html",
+   "facts": {
+    "Housing space": "15",
+    "Levels": "4",
+    "Village": "Clan Capital",
+    "Targets": "Ground and air",
+    "Range": "3 tiles",
+    "Moves": "Air",
+    "Levelled by": "Upgrading its district Barracks"
+   },
+   "tables": [
+    {
+     "caption": "Inferno Dragon stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "1,700",
+       "65"
+      ],
+      [
+       "2",
+       "1,900",
+       "70"
+      ],
+      [
+       "3",
+       "2,100",
+       "75"
+      ],
+      [
+       "4",
+       "2,300",
+       "80"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 1700,
+       "dps": 65
+      },
+      {
+       "level": 2,
+       "hitpoints": 1900,
+       "dps": 70
+      },
+      {
+       "level": 3,
+       "hitpoints": 2100,
+       "dps": 75
+      },
+      {
+       "level": 4,
+       "hitpoints": 2300,
+       "dps": 80
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mega Sparky",
+   "slug": "mega-sparky",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/mega-sparky.html",
+   "facts": {
+    "Housing space": "100",
+    "Levels": "4",
+    "Village": "Clan Capital",
+    "Targets": "Ground only",
+    "Range": "4 tiles",
+    "Moves": "Ground",
+    "Levelled by": "Upgrading its district Barracks"
+   },
+   "tables": [
+    {
+     "caption": "Mega Sparky stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "10,000",
+       "400"
+      ],
+      [
+       "2",
+       "11,200",
+       "450"
+      ],
+      [
+       "3",
+       "12,400",
+       "500"
+      ],
+      [
+       "4",
+       "13,600",
+       "550"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 10000,
+       "dps": 400
+      },
+      {
+       "level": 2,
+       "hitpoints": 11200,
+       "dps": 450
+      },
+      {
+       "level": 3,
+       "hitpoints": 12400,
+       "dps": 500
+      },
+      {
+       "level": 4,
+       "hitpoints": 13600,
+       "dps": 550
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Minion Horde",
+   "slug": "minion-horde",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/minion-horde.html",
+   "facts": {
+    "Housing space": "10",
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Targets": "Ground and air",
+    "Range": "1.5 tiles",
+    "Moves": "Air",
+    "Levelled by": "Upgrading its district Barracks",
+    "Units per deploy": "6",
+    "Stats shown": "Per unit, not per squad"
+   },
+   "tables": [
+    {
+     "caption": "Minion Horde stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "60",
+       "56"
+      ],
+      [
+       "2",
+       "70",
+       "62"
+      ],
+      [
+       "3",
+       "80",
+       "68"
+      ],
+      [
+       "4",
+       "90",
+       "74"
+      ],
+      [
+       "5",
+       "100",
+       "80"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 60,
+       "dps": 56
+      },
+      {
+       "level": 2,
+       "hitpoints": 70,
+       "dps": 62
+      },
+      {
+       "level": 3,
+       "hitpoints": 80,
+       "dps": 68
+      },
+      {
+       "level": 4,
+       "hitpoints": 90,
+       "dps": 74
+      },
+      {
+       "level": 5,
+       "hitpoints": 100,
+       "dps": 80
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mountain Golem",
+   "slug": "mountain-golem",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/mountain-golem.html",
+   "facts": {
+    "Housing space": "160",
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Targets": "Ground only",
+    "Range": "2 tiles",
+    "Moves": "Ground",
+    "Levelled by": "Upgrading its district Barracks"
+   },
+   "tables": [
+    {
+     "caption": "Mountain Golem stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "30,000",
+       "800"
+      ],
+      [
+       "2",
+       "33,500",
+       "900"
+      ],
+      [
+       "3",
+       "37,000",
+       "1,000"
+      ],
+      [
+       "4",
+       "40,500",
+       "1,100"
+      ],
+      [
+       "5",
+       "44,000",
+       "1,200"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 30000,
+       "dps": 800
+      },
+      {
+       "level": 2,
+       "hitpoints": 33500,
+       "dps": 900
+      },
+      {
+       "level": 3,
+       "hitpoints": 37000,
+       "dps": 1000
+      },
+      {
+       "level": 4,
+       "hitpoints": 40500,
+       "dps": 1100
+      },
+      {
+       "level": 5,
+       "hitpoints": 44000,
+       "dps": 1200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Power P.E.K.K.A",
+   "slug": "power-pekka",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/power-pekka.html",
+   "facts": {
+    "Housing space": "40",
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Targets": "Ground only",
+    "Range": "0.8 tiles",
+    "Moves": "Ground",
+    "Levelled by": "Upgrading its district Barracks"
+   },
+   "tables": [
+    {
+     "caption": "Power P.E.K.K.A stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "6,800",
+       "680"
+      ],
+      [
+       "2",
+       "7,600",
+       "760"
+      ],
+      [
+       "3",
+       "8,500",
+       "840"
+      ],
+      [
+       "4",
+       "9,400",
+       "920"
+      ],
+      [
+       "5",
+       "10,300",
+       "1,000"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 6800,
+       "dps": 680
+      },
+      {
+       "level": 2,
+       "hitpoints": 7600,
+       "dps": 760
+      },
+      {
+       "level": 3,
+       "hitpoints": 8500,
+       "dps": 840
+      },
+      {
+       "level": 4,
+       "hitpoints": 9400,
+       "dps": 920
+      },
+      {
+       "level": 5,
+       "hitpoints": 10300,
+       "dps": 1000
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Raid Cart",
+   "slug": "raid-cart",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/raid-cart.html",
+   "facts": {
+    "Housing space": "30",
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Targets": "Ground only",
+    "Range": "3 tiles",
+    "Moves": "Ground",
+    "Levelled by": "Upgrading its district Barracks",
+    "Units per deploy": "1",
+    "Stats shown": "Per unit, not per squad",
+    "Deploys with": "4 x Barbarian"
+   },
+   "tables": [
+    {
+     "caption": "Raid Cart stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "2,800",
+       "240"
+      ],
+      [
+       "2",
+       "3,100",
+       "280"
+      ],
+      [
+       "3",
+       "3,400",
+       "320"
+      ],
+      [
+       "4",
+       "3,700",
+       "360"
+      ],
+      [
+       "5",
+       "4,000",
+       "400"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 2800,
+       "dps": 240
+      },
+      {
+       "level": 2,
+       "hitpoints": 3100,
+       "dps": 280
+      },
+      {
+       "level": 3,
+       "hitpoints": 3400,
+       "dps": 320
+      },
+      {
+       "level": 4,
+       "hitpoints": 3700,
+       "dps": 360
+      },
+      {
+       "level": 5,
+       "hitpoints": 4000,
+       "dps": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rocket Balloons",
+   "slug": "rocket-balloons",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/rocket-balloons.html",
+   "facts": {
+    "Housing space": "15",
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Targets": "Ground only",
+    "Range": "Melee",
+    "Moves": "Air",
+    "Levelled by": "Upgrading its district Barracks",
+    "Units per deploy": "2",
+    "Stats shown": "Per unit, not per squad"
+   },
+   "tables": [
+    {
+     "caption": "Rocket Balloons stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "720",
+       "175"
+      ],
+      [
+       "2",
+       "800",
+       "200"
+      ],
+      [
+       "3",
+       "880",
+       "225"
+      ],
+      [
+       "4",
+       "960",
+       "250"
+      ],
+      [
+       "5",
+       "1,040",
+       "275"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 720,
+       "dps": 175
+      },
+      {
+       "level": 2,
+       "hitpoints": 800,
+       "dps": 200
+      },
+      {
+       "level": 3,
+       "hitpoints": 880,
+       "dps": 225
+      },
+      {
+       "level": 4,
+       "hitpoints": 960,
+       "dps": 250
+      },
+      {
+       "level": 5,
+       "hitpoints": 1040,
+       "dps": 275
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Skeleton Barrels",
+   "slug": "skeleton-barrels",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/skeleton-barrels.html",
+   "facts": {
+    "Housing space": "15",
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Targets": "Ground only",
+    "Range": "Melee",
+    "Moves": "Air",
+    "Levelled by": "Upgrading its district Barracks",
+    "Units per deploy": "3",
+    "Stats shown": "Per unit, not per squad"
+   },
+   "tables": [
+    {
+     "caption": "Skeleton Barrels stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "700",
+       "324"
+      ],
+      [
+       "2",
+       "800",
+       "486"
+      ],
+      [
+       "3",
+       "950",
+       "594"
+      ],
+      [
+       "4",
+       "1,050",
+       "708"
+      ],
+      [
+       "5",
+       "1,200",
+       "768"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 700,
+       "dps": 324
+      },
+      {
+       "level": 2,
+       "hitpoints": 800,
+       "dps": 486
+      },
+      {
+       "level": 3,
+       "hitpoints": 950,
+       "dps": 594
+      },
+      {
+       "level": 4,
+       "hitpoints": 1050,
+       "dps": 708
+      },
+      {
+       "level": 5,
+       "hitpoints": 1200,
+       "dps": 768
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sneaky Archers",
+   "slug": "sneaky-archers",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/sneaky-archers.html",
+   "facts": {
+    "Housing space": "10",
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Targets": "Ground and air",
+    "Range": "2.75 tiles",
+    "Moves": "Ground",
+    "Levelled by": "Upgrading its district Barracks",
+    "Units per deploy": "5",
+    "Stats shown": "Per unit, not per squad"
+   },
+   "tables": [
+    {
+     "caption": "Sneaky Archers stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "100",
+       "60"
+      ],
+      [
+       "2",
+       "120",
+       "64"
+      ],
+      [
+       "3",
+       "140",
+       "68"
+      ],
+      [
+       "4",
+       "160",
+       "71"
+      ],
+      [
+       "5",
+       "180",
+       "74"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 100,
+       "dps": 60
+      },
+      {
+       "level": 2,
+       "hitpoints": 120,
+       "dps": 64
+      },
+      {
+       "level": 3,
+       "hitpoints": 140,
+       "dps": 68
+      },
+      {
+       "level": 4,
+       "hitpoints": 160,
+       "dps": 71
+      },
+      {
+       "level": 5,
+       "hitpoints": 180,
+       "dps": 74
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Super Barbarians",
+   "slug": "super-barbarians",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/super-barbarians.html",
+   "facts": {
+    "Housing space": "20",
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Targets": "Ground only",
+    "Range": "Melee",
+    "Moves": "Ground",
+    "Levelled by": "Upgrading its district Barracks",
+    "Units per deploy": "4",
+    "Stats shown": "Per unit, not per squad"
+   },
+   "tables": [
+    {
+     "caption": "Super Barbarians stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "800",
+       "120"
+      ],
+      [
+       "2",
+       "900",
+       "140"
+      ],
+      [
+       "3",
+       "1,000",
+       "160"
+      ],
+      [
+       "4",
+       "1,120",
+       "180"
+      ],
+      [
+       "5",
+       "1,240",
+       "200"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 800,
+       "dps": 120
+      },
+      {
+       "level": 2,
+       "hitpoints": 900,
+       "dps": 140
+      },
+      {
+       "level": 3,
+       "hitpoints": 1000,
+       "dps": 160
+      },
+      {
+       "level": 4,
+       "hitpoints": 1120,
+       "dps": 180
+      },
+      {
+       "level": 5,
+       "hitpoints": 1240,
+       "dps": 200
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Super Dragon",
+   "slug": "super-dragon",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/super-dragon.html",
+   "facts": {
+    "Housing space": "40",
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Targets": "Ground and air",
+    "Range": "2.25 tiles",
+    "Moves": "Air",
+    "Levelled by": "Upgrading its district Barracks"
+   },
+   "tables": [
+    {
+     "caption": "Super Dragon stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "5,800",
+       "422"
+      ],
+      [
+       "2",
+       "6,300",
+       "462"
+      ],
+      [
+       "3",
+       "6,800",
+       "502"
+      ],
+      [
+       "4",
+       "7,200",
+       "542"
+      ],
+      [
+       "5",
+       "7,600",
+       "583"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 5800,
+       "dps": 422
+      },
+      {
+       "level": 2,
+       "hitpoints": 6300,
+       "dps": 462
+      },
+      {
+       "level": 3,
+       "hitpoints": 6800,
+       "dps": 502
+      },
+      {
+       "level": 4,
+       "hitpoints": 7200,
+       "dps": 542
+      },
+      {
+       "level": 5,
+       "hitpoints": 7600,
+       "dps": 583
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Super Giants",
+   "slug": "super-giants",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/super-giants.html",
+   "facts": {
+    "Housing space": "20",
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Targets": "Ground only",
+    "Range": "0.75 tiles",
+    "Moves": "Ground",
+    "Levelled by": "Upgrading its district Barracks",
+    "Units per deploy": "2",
+    "Stats shown": "Per unit, not per squad"
+   },
+   "tables": [
+    {
+     "caption": "Super Giants stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "3,000",
+       "100"
+      ],
+      [
+       "2",
+       "3,300",
+       "110"
+      ],
+      [
+       "3",
+       "3,600",
+       "120"
+      ],
+      [
+       "4",
+       "4,000",
+       "130"
+      ],
+      [
+       "5",
+       "4,400",
+       "140"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 3000,
+       "dps": 100
+      },
+      {
+       "level": 2,
+       "hitpoints": 3300,
+       "dps": 110
+      },
+      {
+       "level": 3,
+       "hitpoints": 3600,
+       "dps": 120
+      },
+      {
+       "level": 4,
+       "hitpoints": 4000,
+       "dps": 130
+      },
+      {
+       "level": 5,
+       "hitpoints": 4400,
+       "dps": 140
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Super Miner",
+   "slug": "super-miner",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/super-miner.html",
+   "facts": {
+    "Housing space": "25",
+    "Levels": "4",
+    "Village": "Clan Capital",
+    "Targets": "Ground only",
+    "Range": "Melee",
+    "Moves": "Ground",
+    "Levelled by": "Upgrading its district Barracks"
+   },
+   "tables": [
+    {
+     "caption": "Super Miner stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "3,300",
+       "160"
+      ],
+      [
+       "2",
+       "3,500",
+       "170"
+      ],
+      [
+       "3",
+       "3,700",
+       "180"
+      ],
+      [
+       "4",
+       "3,900",
+       "190"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 3300,
+       "dps": 160
+      },
+      {
+       "level": 2,
+       "hitpoints": 3500,
+       "dps": 170
+      },
+      {
+       "level": 3,
+       "hitpoints": 3700,
+       "dps": 180
+      },
+      {
+       "level": 4,
+       "hitpoints": 3900,
+       "dps": 190
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Super Wizards",
+   "slug": "super-wizards",
+   "url": "https://goblinsfarm.com/wiki/clan-capital/troops/super-wizards.html",
+   "facts": {
+    "Housing space": "30",
+    "Levels": "5",
+    "Village": "Clan Capital",
+    "Targets": "Ground and air",
+    "Range": "2.5 tiles",
+    "Moves": "Ground",
+    "Levelled by": "Upgrading its district Barracks",
+    "Units per deploy": "3",
+    "Stats shown": "Per unit, not per squad"
+   },
+   "tables": [
+    {
+     "caption": "Super Wizards stats by level",
+     "columns": [
+      "Level",
+      "Hitpoints",
+      "DPS"
+     ],
+     "rows": [
+      [
+       "1",
+       "600",
+       "160"
+      ],
+      [
+       "2",
+       "700",
+       "180"
+      ],
+      [
+       "3",
+       "800",
+       "200"
+      ],
+      [
+       "4",
+       "900",
+       "220"
+      ],
+      [
+       "5",
+       "1,000",
+       "240"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "hitpoints": 600,
+       "dps": 160
+      },
+      {
+       "level": 2,
+       "hitpoints": 700,
+       "dps": 180
+      },
+      {
+       "level": 3,
+       "hitpoints": 800,
+       "dps": 200
+      },
+      {
+       "level": 4,
+       "hitpoints": 900,
+       "dps": 220
+      },
+      {
+       "level": 5,
+       "hitpoints": 1000,
+       "dps": 240
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

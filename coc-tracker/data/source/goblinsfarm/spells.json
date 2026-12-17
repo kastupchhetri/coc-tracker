@@ -1,0 +1,2574 @@
+{
+ "collection": "spells",
+ "game_build": "19.32.5",
+ "read_on": "2026-11-27",
+ "wiki": "https://goblinsfarm.com/wiki/spells/",
+ "attribution": "Game values are read from Supercell's own game files, reproduced as fan content under Supercell's Fan Content Policy. Goblins Farm is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it.",
+ "entries": [
+  {
+   "name": "Angry Spell",
+   "slug": "angry-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/angry-spell.html",
+   "facts": {
+    "Levels": "4",
+    "Housing space": "1",
+    "Radius": "6 tiles"
+   },
+   "tables": [
+    {
+     "caption": "Angry Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "15"
+      ],
+      [
+       "2",
+       "150,000 Dark Elixir",
+       "9 d",
+       "16"
+      ],
+      [
+       "3",
+       "250,000 Dark Elixir",
+       "12 d",
+       "17"
+      ],
+      [
+       "4",
+       "350,000 Dark Elixir",
+       "13 d",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 15
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 150000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 777600,
+       "town_hall": 16
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 250000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 1036800,
+       "town_hall": 17
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 350000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 1123200,
+       "town_hall": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Bat Spell",
+   "slug": "bat-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/bat-spell.html",
+   "facts": {
+    "Levels": "9",
+    "Housing space": "1",
+    "Radius": "2.25 tiles",
+    "Role": "Dark spell, summon"
+   },
+   "tables": [
+    {
+     "caption": "Bat Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "10"
+      ],
+      [
+       "2",
+       "13,000 Dark Elixir",
+       "18 h",
+       "10"
+      ],
+      [
+       "3",
+       "25,500 Dark Elixir",
+       "1 d 12 h",
+       "10"
+      ],
+      [
+       "4",
+       "35,000 Dark Elixir",
+       "2 d 6 h",
+       "11"
+      ],
+      [
+       "5",
+       "47,500 Dark Elixir",
+       "4 d",
+       "12"
+      ],
+      [
+       "6",
+       "140,000 Dark Elixir",
+       "7 d",
+       "15"
+      ],
+      [
+       "7",
+       "190,000 Dark Elixir",
+       "7 d 6 h",
+       "17"
+      ],
+      [
+       "8",
+       "245,000 Dark Elixir",
+       "9 d 6 h",
+       "18"
+      ],
+      [
+       "9",
+       "415,000 Dark Elixir",
+       "13 d",
+       "19"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 10
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 13000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 64800,
+       "town_hall": 10
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 25500,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 129600,
+       "town_hall": 10
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 35000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 194400,
+       "town_hall": 11
+      },
+      {
+       "level": 5,
+       "research_cost": {
+        "amount": 47500,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 345600,
+       "town_hall": 12
+      },
+      {
+       "level": 6,
+       "research_cost": {
+        "amount": 140000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 604800,
+       "town_hall": 15
+      },
+      {
+       "level": 7,
+       "research_cost": {
+        "amount": 190000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 626400,
+       "town_hall": 17
+      },
+      {
+       "level": 8,
+       "research_cost": {
+        "amount": 245000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 799200,
+       "town_hall": 18
+      },
+      {
+       "level": 9,
+       "research_cost": {
+        "amount": 415000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 1123200,
+       "town_hall": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Clone Spell",
+   "slug": "clone-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/clone-spell.html",
+   "facts": {
+    "Levels": "9",
+    "Housing space": "3",
+    "Radius": "3.5 tiles",
+    "Role": "Elixir spell, duplication"
+   },
+   "tables": [
+    {
+     "caption": "Clone Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "10"
+      ],
+      [
+       "2",
+       "1,500,000 Elixir",
+       "1 d",
+       "10"
+      ],
+      [
+       "3",
+       "2,500,000 Elixir",
+       "2 d",
+       "10"
+      ],
+      [
+       "4",
+       "3,000,000 Elixir",
+       "2 d 6 h",
+       "11"
+      ],
+      [
+       "5",
+       "4,000,000 Elixir",
+       "2 d 12 h",
+       "11"
+      ],
+      [
+       "6",
+       "5,000,000 Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "7",
+       "7,000,000 Elixir",
+       "4 d 12 h",
+       "14"
+      ],
+      [
+       "8",
+       "9,000,000 Elixir",
+       "7 d",
+       "15"
+      ],
+      [
+       "9",
+       "21,000,000 Elixir",
+       "11 d 6 h",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 10
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 1500000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 86400,
+       "town_hall": 10
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 2500000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 172800,
+       "town_hall": 10
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 3000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 194400,
+       "town_hall": 11
+      },
+      {
+       "level": 5,
+       "research_cost": {
+        "amount": 4000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 216000,
+       "town_hall": 11
+      },
+      {
+       "level": 6,
+       "research_cost": {
+        "amount": 5000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 7,
+       "research_cost": {
+        "amount": 7000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 388800,
+       "town_hall": 14
+      },
+      {
+       "level": 8,
+       "research_cost": {
+        "amount": 9000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 604800,
+       "town_hall": 15
+      },
+      {
+       "level": 9,
+       "research_cost": {
+        "amount": 21000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 972000,
+       "town_hall": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Earthquake Spell",
+   "slug": "earthquake-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/earthquake-spell.html",
+   "facts": {
+    "Levels": "8",
+    "Housing space": "1",
+    "Radius": "3.5 tiles",
+    "Role": "Dark spell, wall damage"
+   },
+   "tables": [
+    {
+     "caption": "Earthquake Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "8"
+      ],
+      [
+       "2",
+       "6,000 Dark Elixir",
+       "12 h",
+       "8"
+      ],
+      [
+       "3",
+       "12,000 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "4",
+       "25,500 Dark Elixir",
+       "3 d",
+       "10"
+      ],
+      [
+       "5",
+       "42,000 Dark Elixir",
+       "3 d 12 h",
+       "11"
+      ],
+      [
+       "6",
+       "110,000 Dark Elixir",
+       "7 d",
+       "14"
+      ],
+      [
+       "7",
+       "200,000 Dark Elixir",
+       "8 d 12 h",
+       "16"
+      ],
+      [
+       "8",
+       "305,000 Dark Elixir",
+       "12 d",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 8
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 6000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 43200,
+       "town_hall": 8
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 12000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 25500,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 259200,
+       "town_hall": 10
+      },
+      {
+       "level": 5,
+       "research_cost": {
+        "amount": 42000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 302400,
+       "town_hall": 11
+      },
+      {
+       "level": 6,
+       "research_cost": {
+        "amount": 110000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 604800,
+       "town_hall": 14
+      },
+      {
+       "level": 7,
+       "research_cost": {
+        "amount": 200000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 734400,
+       "town_hall": 16
+      },
+      {
+       "level": 8,
+       "research_cost": {
+        "amount": 305000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 1036800,
+       "town_hall": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Freeze Spell",
+   "slug": "freeze-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/freeze-spell.html",
+   "facts": {
+    "Levels": "8",
+    "Housing space": "1",
+    "Radius": "3.5 tiles",
+    "Role": "Elixir spell, control"
+   },
+   "tables": [
+    {
+     "caption": "Freeze Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "9"
+      ],
+      [
+       "2",
+       "1,200,000 Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "3",
+       "1,700,000 Elixir",
+       "1 d 12 h",
+       "10"
+      ],
+      [
+       "4",
+       "3,000,000 Elixir",
+       "2 d",
+       "10"
+      ],
+      [
+       "5",
+       "4,200,000 Elixir",
+       "2 d 12 h",
+       "10"
+      ],
+      [
+       "6",
+       "6,000,000 Elixir",
+       "3 d 12 h",
+       "11"
+      ],
+      [
+       "7",
+       "7,000,000 Elixir",
+       "5 d",
+       "12"
+      ],
+      [
+       "8",
+       "21,500,000 Elixir",
+       "11 d 18 h",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 9
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 1200000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 1700000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 129600,
+       "town_hall": 10
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 3000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 172800,
+       "town_hall": 10
+      },
+      {
+       "level": 5,
+       "research_cost": {
+        "amount": 4200000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 216000,
+       "town_hall": 10
+      },
+      {
+       "level": 6,
+       "research_cost": {
+        "amount": 6000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 302400,
+       "town_hall": 11
+      },
+      {
+       "level": 7,
+       "research_cost": {
+        "amount": 7000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 432000,
+       "town_hall": 12
+      },
+      {
+       "level": 8,
+       "research_cost": {
+        "amount": 21500000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 1015200,
+       "town_hall": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Haste Spell",
+   "slug": "haste-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/haste-spell.html",
+   "facts": {
+    "Levels": "8",
+    "Housing space": "1",
+    "Radius": "4 tiles",
+    "Role": "Dark spell, mobility"
+   },
+   "tables": [
+    {
+     "caption": "Haste Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "9"
+      ],
+      [
+       "2",
+       "8,000 Dark Elixir",
+       "1 d",
+       "9"
+      ],
+      [
+       "3",
+       "17,000 Dark Elixir",
+       "2 d",
+       "10"
+      ],
+      [
+       "4",
+       "30,000 Dark Elixir",
+       "3 d",
+       "10"
+      ],
+      [
+       "5",
+       "38,500 Dark Elixir",
+       "4 d",
+       "11"
+      ],
+      [
+       "6",
+       "165,000 Dark Elixir",
+       "7 d 12 h",
+       "17"
+      ],
+      [
+       "7",
+       "255,000 Dark Elixir",
+       "9 d 6 h",
+       "18"
+      ],
+      [
+       "8",
+       "415,000 Dark Elixir",
+       "13 d",
+       "19"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 9
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 8000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 86400,
+       "town_hall": 9
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 17000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 172800,
+       "town_hall": 10
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 30000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 259200,
+       "town_hall": 10
+      },
+      {
+       "level": 5,
+       "research_cost": {
+        "amount": 38500,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 345600,
+       "town_hall": 11
+      },
+      {
+       "level": 6,
+       "research_cost": {
+        "amount": 165000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 648000,
+       "town_hall": 17
+      },
+      {
+       "level": 7,
+       "research_cost": {
+        "amount": 255000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 799200,
+       "town_hall": 18
+      },
+      {
+       "level": 8,
+       "research_cost": {
+        "amount": 415000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 1123200,
+       "town_hall": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Healing Spell",
+   "slug": "healing-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/healing-spell.html",
+   "facts": {
+    "Levels": "13",
+    "Housing space": "2",
+    "Radius": "5 tiles",
+    "Role": "Elixir spell, sustain"
+   },
+   "tables": [
+    {
+     "caption": "Healing Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "6"
+      ],
+      [
+       "2",
+       "75,000 Elixir",
+       "3 h",
+       "4"
+      ],
+      [
+       "3",
+       "150,000 Elixir",
+       "6 h",
+       "6"
+      ],
+      [
+       "4",
+       "300,000 Elixir",
+       "12 h",
+       "7"
+      ],
+      [
+       "5",
+       "900,000 Elixir",
+       "1 d",
+       "8"
+      ],
+      [
+       "6",
+       "1,800,000 Elixir",
+       "1 d 12 h",
+       "9"
+      ],
+      [
+       "7",
+       "3,000,000 Elixir",
+       "3 d",
+       "10"
+      ],
+      [
+       "8",
+       "6,000,000 Elixir",
+       "5 d",
+       "13"
+      ],
+      [
+       "9",
+       "10,500,000 Elixir",
+       "5 d 18 h",
+       "15"
+      ],
+      [
+       "10",
+       "14,000,000 Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "11",
+       "16,000,000 Elixir",
+       "8 d 18 h",
+       "17"
+      ],
+      [
+       "12",
+       "19,500,000 Elixir",
+       "10 d 12 h",
+       "18"
+      ],
+      [
+       "13",
+       "29,500,000 Elixir",
+       "14 d 12 h",
+       "19"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 6
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 75000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 10800,
+       "town_hall": 4
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 150000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 21600,
+       "town_hall": 6
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 300000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 43200,
+       "town_hall": 7
+      },
+      {
+       "level": 5,
+       "research_cost": {
+        "amount": 900000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 86400,
+       "town_hall": 8
+      },
+      {
+       "level": 6,
+       "research_cost": {
+        "amount": 1800000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 129600,
+       "town_hall": 9
+      },
+      {
+       "level": 7,
+       "research_cost": {
+        "amount": 3000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 259200,
+       "town_hall": 10
+      },
+      {
+       "level": 8,
+       "research_cost": {
+        "amount": 6000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 432000,
+       "town_hall": 13
+      },
+      {
+       "level": 9,
+       "research_cost": {
+        "amount": 10500000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 496800,
+       "town_hall": 15
+      },
+      {
+       "level": 10,
+       "research_cost": {
+        "amount": 14000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 11,
+       "research_cost": {
+        "amount": 16000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 756000,
+       "town_hall": 17
+      },
+      {
+       "level": 12,
+       "research_cost": {
+        "amount": 19500000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 907200,
+       "town_hall": 18
+      },
+      {
+       "level": 13,
+       "research_cost": {
+        "amount": 29500000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 1252800,
+       "town_hall": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Heroic Spell",
+   "slug": "heroic-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/heroic-spell.html",
+   "facts": {
+    "Levels": "4",
+    "Housing space": "2",
+    "Radius": "5 tiles"
+   },
+   "tables": [
+    {
+     "caption": "Heroic Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "17"
+      ],
+      [
+       "2",
+       "21,000,000 Elixir",
+       "13 d",
+       "17"
+      ],
+      [
+       "3",
+       "25,500,000 Elixir",
+       "14 d",
+       "18"
+      ],
+      [
+       "4",
+       "32,000,000 Elixir",
+       "15 d 12 h",
+       "19"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 17
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 21000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 1123200,
+       "town_hall": 17
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 25500000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 1209600,
+       "town_hall": 18
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 32000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 1339200,
+       "town_hall": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ice Block Spell",
+   "slug": "ice-block-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/ice-block-spell.html",
+   "facts": {
+    "Levels": "6",
+    "Housing space": "1",
+    "Radius": "5 tiles",
+    "Role": "Spell"
+   },
+   "tables": [
+    {
+     "caption": "Ice Block Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "14"
+      ],
+      [
+       "2",
+       "120,000 Dark Elixir",
+       "7 d",
+       "14"
+      ],
+      [
+       "3",
+       "200,000 Dark Elixir",
+       "9 d 18 h",
+       "15"
+      ],
+      [
+       "4",
+       "230,000 Dark Elixir",
+       "10 d",
+       "16"
+      ],
+      [
+       "5",
+       "250,000 Dark Elixir",
+       "10 d 12 h",
+       "17"
+      ],
+      [
+       "6",
+       "290,000 Dark Elixir",
+       "11 d",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 14
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 120000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 604800,
+       "town_hall": 14
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 200000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 842400,
+       "town_hall": 15
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 230000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 864000,
+       "town_hall": 16
+      },
+      {
+       "level": 5,
+       "research_cost": {
+        "amount": 250000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 907200,
+       "town_hall": 17
+      },
+      {
+       "level": 6,
+       "research_cost": {
+        "amount": 290000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 950400,
+       "town_hall": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Invisibility Spell",
+   "slug": "invisibility-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/invisibility-spell.html",
+   "facts": {
+    "Levels": "4",
+    "Housing space": "1",
+    "Radius": "4 tiles",
+    "Role": "Elixir spell, control"
+   },
+   "tables": [
+    {
+     "caption": "Invisibility Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "11"
+      ],
+      [
+       "2",
+       "5,000,000 Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "3",
+       "6,000,000 Elixir",
+       "4 d",
+       "12"
+      ],
+      [
+       "4",
+       "7,000,000 Elixir",
+       "5 d",
+       "13"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 11
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 5000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 6000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 345600,
+       "town_hall": 12
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 7000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 432000,
+       "town_hall": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Jump Spell",
+   "slug": "jump-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/jump-spell.html",
+   "facts": {
+    "Levels": "5",
+    "Housing space": "2",
+    "Radius": "3.5 tiles",
+    "Role": "Elixir spell, mobility"
+   },
+   "tables": [
+    {
+     "caption": "Jump Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "9"
+      ],
+      [
+       "2",
+       "1,000,000 Elixir",
+       "1 d",
+       "7"
+      ],
+      [
+       "3",
+       "2,000,000 Elixir",
+       "2 d",
+       "10"
+      ],
+      [
+       "4",
+       "5,000,000 Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "5",
+       "7,500,000 Elixir",
+       "4 d 12 h",
+       "15"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 9
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 1000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 86400,
+       "town_hall": 7
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 2000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 172800,
+       "town_hall": 10
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 5000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 5,
+       "research_cost": {
+        "amount": 7500000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 388800,
+       "town_hall": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lightning Spell",
+   "slug": "lightning-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/lightning-spell.html",
+   "facts": {
+    "Levels": "14",
+    "Housing space": "1",
+    "Radius": "2 tiles",
+    "Role": "Elixir spell, direct damage"
+   },
+   "tables": [
+    {
+     "caption": "Lightning Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "5"
+      ],
+      [
+       "2",
+       "50,000 Elixir",
+       "2 h",
+       "3"
+      ],
+      [
+       "3",
+       "100,000 Elixir",
+       "4 h",
+       "4"
+      ],
+      [
+       "4",
+       "200,000 Elixir",
+       "6 h",
+       "5"
+      ],
+      [
+       "5",
+       "600,000 Elixir",
+       "1 d",
+       "8"
+      ],
+      [
+       "6",
+       "1,500,000 Elixir",
+       "1 d 12 h",
+       "9"
+      ],
+      [
+       "7",
+       "2,500,000 Elixir",
+       "3 d",
+       "10"
+      ],
+      [
+       "8",
+       "4,200,000 Elixir",
+       "3 d 12 h",
+       "11"
+      ],
+      [
+       "9",
+       "6,300,000 Elixir",
+       "5 d",
+       "12"
+      ],
+      [
+       "10",
+       "9,000,000 Elixir",
+       "5 d 12 h",
+       "15"
+      ],
+      [
+       "11",
+       "13,500,000 Elixir",
+       "7 d",
+       "16"
+      ],
+      [
+       "12",
+       "17,000,000 Elixir",
+       "9 d 6 h",
+       "17"
+      ],
+      [
+       "13",
+       "20,000,000 Elixir",
+       "11 d",
+       "18"
+      ],
+      [
+       "14",
+       "31,000,000 Elixir",
+       "15 d",
+       "19"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 5
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 50000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 7200,
+       "town_hall": 3
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 100000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 14400,
+       "town_hall": 4
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 200000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 21600,
+       "town_hall": 5
+      },
+      {
+       "level": 5,
+       "research_cost": {
+        "amount": 600000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 86400,
+       "town_hall": 8
+      },
+      {
+       "level": 6,
+       "research_cost": {
+        "amount": 1500000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 129600,
+       "town_hall": 9
+      },
+      {
+       "level": 7,
+       "research_cost": {
+        "amount": 2500000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 259200,
+       "town_hall": 10
+      },
+      {
+       "level": 8,
+       "research_cost": {
+        "amount": 4200000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 302400,
+       "town_hall": 11
+      },
+      {
+       "level": 9,
+       "research_cost": {
+        "amount": 6300000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 432000,
+       "town_hall": 12
+      },
+      {
+       "level": 10,
+       "research_cost": {
+        "amount": 9000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 475200,
+       "town_hall": 15
+      },
+      {
+       "level": 11,
+       "research_cost": {
+        "amount": 13500000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 604800,
+       "town_hall": 16
+      },
+      {
+       "level": 12,
+       "research_cost": {
+        "amount": 17000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 799200,
+       "town_hall": 17
+      },
+      {
+       "level": 13,
+       "research_cost": {
+        "amount": 20000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 950400,
+       "town_hall": 18
+      },
+      {
+       "level": 14,
+       "research_cost": {
+        "amount": 31000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 1296000,
+       "town_hall": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Overgrowth Spell",
+   "slug": "overgrowth-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/overgrowth-spell.html",
+   "facts": {
+    "Levels": "5",
+    "Housing space": "2",
+    "Radius": "6 tiles",
+    "Role": "Elixir spell, control"
+   },
+   "tables": [
+    {
+     "caption": "Overgrowth Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "12"
+      ],
+      [
+       "2",
+       "62,500 Dark Elixir",
+       "5 d",
+       "12"
+      ],
+      [
+       "3",
+       "110,000 Dark Elixir",
+       "7 d",
+       "14"
+      ],
+      [
+       "4",
+       "175,000 Dark Elixir",
+       "9 d",
+       "16"
+      ],
+      [
+       "5",
+       "295,000 Dark Elixir",
+       "11 d 6 h",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 12
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 62500,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 432000,
+       "town_hall": 12
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 110000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 604800,
+       "town_hall": 14
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 175000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 777600,
+       "town_hall": 16
+      },
+      {
+       "level": 5,
+       "research_cost": {
+        "amount": 295000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 972000,
+       "town_hall": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Poison Spell",
+   "slug": "poison-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/poison-spell.html",
+   "facts": {
+    "Levels": "13",
+    "Housing space": "1",
+    "Radius": "4 tiles",
+    "Role": "Dark spell, anti-troop"
+   },
+   "tables": [
+    {
+     "caption": "Poison Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "8"
+      ],
+      [
+       "2",
+       "5,000 Dark Elixir",
+       "6 h",
+       "8"
+      ],
+      [
+       "3",
+       "10,000 Dark Elixir",
+       "18 h",
+       "9"
+      ],
+      [
+       "4",
+       "21,500 Dark Elixir",
+       "2 d",
+       "10"
+      ],
+      [
+       "5",
+       "35,000 Dark Elixir",
+       "3 d",
+       "11"
+      ],
+      [
+       "6",
+       "55,000 Dark Elixir",
+       "4 d",
+       "12"
+      ],
+      [
+       "7",
+       "77,500 Dark Elixir",
+       "5 d",
+       "13"
+      ],
+      [
+       "8",
+       "100,000 Dark Elixir",
+       "5 d 18 h",
+       "14"
+      ],
+      [
+       "9",
+       "135,000 Dark Elixir",
+       "7 d",
+       "15"
+      ],
+      [
+       "10",
+       "175,000 Dark Elixir",
+       "7 d 6 h",
+       "16"
+      ],
+      [
+       "11",
+       "200,000 Dark Elixir",
+       "8 d",
+       "17"
+      ],
+      [
+       "12",
+       "280,000 Dark Elixir",
+       "10 d",
+       "18"
+      ],
+      [
+       "13",
+       "425,000 Dark Elixir",
+       "13 d 12 h",
+       "19"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 8
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 5000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 21600,
+       "town_hall": 8
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 10000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 64800,
+       "town_hall": 9
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 21500,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 172800,
+       "town_hall": 10
+      },
+      {
+       "level": 5,
+       "research_cost": {
+        "amount": 35000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 259200,
+       "town_hall": 11
+      },
+      {
+       "level": 6,
+       "research_cost": {
+        "amount": 55000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 345600,
+       "town_hall": 12
+      },
+      {
+       "level": 7,
+       "research_cost": {
+        "amount": 77500,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 432000,
+       "town_hall": 13
+      },
+      {
+       "level": 8,
+       "research_cost": {
+        "amount": 100000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 496800,
+       "town_hall": 14
+      },
+      {
+       "level": 9,
+       "research_cost": {
+        "amount": 135000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 604800,
+       "town_hall": 15
+      },
+      {
+       "level": 10,
+       "research_cost": {
+        "amount": 175000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 626400,
+       "town_hall": 16
+      },
+      {
+       "level": 11,
+       "research_cost": {
+        "amount": 200000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 691200,
+       "town_hall": 17
+      },
+      {
+       "level": 12,
+       "research_cost": {
+        "amount": 280000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 864000,
+       "town_hall": 18
+      },
+      {
+       "level": 13,
+       "research_cost": {
+        "amount": 425000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 1166400,
+       "town_hall": 19
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Rage Spell",
+   "slug": "rage-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/rage-spell.html",
+   "facts": {
+    "Levels": "7",
+    "Housing space": "2",
+    "Radius": "5 tiles",
+    "Role": "Elixir spell, offensive boost"
+   },
+   "tables": [
+    {
+     "caption": "Rage Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "7"
+      ],
+      [
+       "2",
+       "400,000 Elixir",
+       "6 h",
+       "5"
+      ],
+      [
+       "3",
+       "800,000 Elixir",
+       "12 h",
+       "6"
+      ],
+      [
+       "4",
+       "1,000,000 Elixir",
+       "1 d",
+       "7"
+      ],
+      [
+       "5",
+       "2,000,000 Elixir",
+       "2 d",
+       "8"
+      ],
+      [
+       "6",
+       "5,000,000 Elixir",
+       "4 d",
+       "12"
+      ],
+      [
+       "7",
+       "24,000,000 Elixir",
+       "12 d 18 h",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 7
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 400000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 21600,
+       "town_hall": 5
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 800000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 43200,
+       "town_hall": 6
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 1000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 86400,
+       "town_hall": 7
+      },
+      {
+       "level": 5,
+       "research_cost": {
+        "amount": 2000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 172800,
+       "town_hall": 8
+      },
+      {
+       "level": 6,
+       "research_cost": {
+        "amount": 5000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 345600,
+       "town_hall": 12
+      },
+      {
+       "level": 7,
+       "research_cost": {
+        "amount": 24000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 1101600,
+       "town_hall": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Recall Spell",
+   "slug": "recall-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/recall-spell.html",
+   "facts": {
+    "Levels": "7",
+    "Housing space": "2",
+    "Radius": "5 tiles",
+    "Role": "Elixir spell, utility"
+   },
+   "tables": [
+    {
+     "caption": "Recall Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "13"
+      ],
+      [
+       "2",
+       "7,500,000 Elixir",
+       "7 d",
+       "13"
+      ],
+      [
+       "3",
+       "8,000,000 Elixir",
+       "7 d 6 h",
+       "14"
+      ],
+      [
+       "4",
+       "9,000,000 Elixir",
+       "7 d 12 h",
+       "15"
+      ],
+      [
+       "5",
+       "13,000,000 Elixir",
+       "8 d",
+       "16"
+      ],
+      [
+       "6",
+       "17,000,000 Elixir",
+       "9 d 6 h",
+       "17"
+      ],
+      [
+       "7",
+       "19,500,000 Elixir",
+       "11 d",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 13
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 7500000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 604800,
+       "town_hall": 13
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 8000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 626400,
+       "town_hall": 14
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 9000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 648000,
+       "town_hall": 15
+      },
+      {
+       "level": 5,
+       "research_cost": {
+        "amount": 13000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 691200,
+       "town_hall": 16
+      },
+      {
+       "level": 6,
+       "research_cost": {
+        "amount": 17000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 799200,
+       "town_hall": 17
+      },
+      {
+       "level": 7,
+       "research_cost": {
+        "amount": 19500000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 950400,
+       "town_hall": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Revive Spell",
+   "slug": "revive-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/revive-spell.html",
+   "facts": {
+    "Levels": "5",
+    "Housing space": "2",
+    "Radius": "Melee",
+    "Role": "Elixir spell, utility"
+   },
+   "tables": [
+    {
+     "caption": "Revive Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "15"
+      ],
+      [
+       "2",
+       "18,000,000 Elixir",
+       "7 d",
+       "15"
+      ],
+      [
+       "3",
+       "18,500,000 Elixir",
+       "7 d 12 h",
+       "16"
+      ],
+      [
+       "4",
+       "19,000,000 Elixir",
+       "10 d 12 h",
+       "17"
+      ],
+      [
+       "5",
+       "24,000,000 Elixir",
+       "12 d 18 h",
+       "18"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 15
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 18000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 604800,
+       "town_hall": 15
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 18500000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 648000,
+       "town_hall": 16
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 19000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 907200,
+       "town_hall": 17
+      },
+      {
+       "level": 5,
+       "research_cost": {
+        "amount": 24000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 1101600,
+       "town_hall": 18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Skeleton Spell",
+   "slug": "skeleton-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/skeleton-spell.html",
+   "facts": {
+    "Levels": "8",
+    "Housing space": "1",
+    "Radius": "2.25 tiles",
+    "Role": "Dark spell, summon"
+   },
+   "tables": [
+    {
+     "caption": "Skeleton Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "9"
+      ],
+      [
+       "2",
+       "11,000 Dark Elixir",
+       "12 h",
+       "10"
+      ],
+      [
+       "3",
+       "17,000 Dark Elixir",
+       "1 d",
+       "10"
+      ],
+      [
+       "4",
+       "25,000 Dark Elixir",
+       "2 d",
+       "11"
+      ],
+      [
+       "5",
+       "40,000 Dark Elixir",
+       "2 d 12 h",
+       "12"
+      ],
+      [
+       "6",
+       "50,000 Dark Elixir",
+       "3 d",
+       "12"
+      ],
+      [
+       "7",
+       "75,000 Dark Elixir",
+       "4 d",
+       "13"
+      ],
+      [
+       "8",
+       "120,000 Dark Elixir",
+       "5 d 6 h",
+       "15"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 9
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 11000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 43200,
+       "town_hall": 10
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 17000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 86400,
+       "town_hall": 10
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 25000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 172800,
+       "town_hall": 11
+      },
+      {
+       "level": 5,
+       "research_cost": {
+        "amount": 40000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 216000,
+       "town_hall": 12
+      },
+      {
+       "level": 6,
+       "research_cost": {
+        "amount": 50000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 259200,
+       "town_hall": 12
+      },
+      {
+       "level": 7,
+       "research_cost": {
+        "amount": 75000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 345600,
+       "town_hall": 13
+      },
+      {
+       "level": 8,
+       "research_cost": {
+        "amount": 120000,
+        "resource": "Dark Elixir"
+       },
+       "research_time_seconds": 453600,
+       "town_hall": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Totem Spell",
+   "slug": "totem-spell",
+   "url": "https://goblinsfarm.com/wiki/spells/totem-spell.html",
+   "facts": {
+    "Levels": "5",
+    "Housing space": "1",
+    "Radius": "5 tiles",
+    "Role": "Spell"
+   },
+   "tables": [
+    {
+     "caption": "Totem Spell stats by level",
+     "columns": [
+      "Level",
+      "Research cost",
+      "Research time",
+      "Town Hall"
+     ],
+     "rows": [
+      [
+       "1",
+       "—",
+       "—",
+       "16"
+      ],
+      [
+       "2",
+       "18,500,000 Elixir",
+       "9 d 12 h",
+       "16"
+      ],
+      [
+       "3",
+       "19,000,000 Elixir",
+       "12 d",
+       "17"
+      ],
+      [
+       "4",
+       "22,000,000 Elixir",
+       "12 d 6 h",
+       "18"
+      ],
+      [
+       "5",
+       "31,000,000 Elixir",
+       "15 d",
+       "19"
+      ]
+     ],
+     "records": [
+      {
+       "level": 1,
+       "research_cost": null,
+       "research_time_seconds": null,
+       "town_hall": 16
+      },
+      {
+       "level": 2,
+       "research_cost": {
+        "amount": 18500000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 820800,
+       "town_hall": 16
+      },
+      {
+       "level": 3,
+       "research_cost": {
+        "amount": 19000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 1036800,
+       "town_hall": 17
+      },
+      {
+       "level": 4,
+       "research_cost": {
+        "amount": 22000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 1058400,
+       "town_hall": 18
+      },
+      {
+       "level": 5,
+       "research_cost": {
+        "amount": 31000000,
+        "resource": "Elixir"
+       },
+       "research_time_seconds": 1296000,
+       "town_hall": 19
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
