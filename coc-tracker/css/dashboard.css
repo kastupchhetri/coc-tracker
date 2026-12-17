@@ -1,0 +1,53 @@
+/* Dashboard-specific layout. */
+.dash-picker { padding: 16px 18px 10px; }
+.dash-picker__label { display: block; margin-bottom: 10px; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-3); }
+
+.hero {
+  display: flex; align-items: center; gap: 32px;
+  padding: 28px;
+  background:
+    radial-gradient(500px 240px at 100% 0%, rgba(255, 122, 26, 0.12), transparent 70%),
+    linear-gradient(180deg, var(--surface-2) 0%, var(--surface) 100%);
+}
+.hero__body { flex: 1; min-width: 0; }
+.hero__eyebrow { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.hero__title { font-size: clamp(28px, 4vw, 40px); font-weight: 800; }
+.hero__title span { background: var(--grad-gold); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero__sub { margin: 6px 0 20px; color: var(--text-2); }
+
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+
+.dash-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+
+.quick__tools { margin-bottom: 14px; }
+.quick__row {
+  display: flex; align-items: center; justify-content: space-between; gap: 14px;
+  padding: 10px 12px; border-radius: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.quick__row:last-child { border-bottom: 0; }
+.quick__row:hover { background: rgba(255, 255, 255, 0.025); }
+.quick__info { min-width: 0; }
+.quick__name { font-weight: 500; }
+.quick__sub { font-size: 12.5px; color: var(--text-3); }
+.quick__foot { margin-top: 12px; font-size: 13px; color: var(--text-3); text-align: center; }
+
+.is-loading .hero, .is-loading .stats { opacity: 0.55; }
+
+@media (max-width: 959px) {
+  .dash-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .hero { flex-direction: column; align-items: stretch; text-align: center; padding: 22px 18px; gap: 20px; }
+  .hero .ring { margin: 0 auto; }
+  .hero__eyebrow { justify-content: center; }
+  .stats { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .stat { flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: wrap; }
+  .stat__value { font-size: 32px; }
+  .stat__hint { width: 100%; margin-top: -4px; }
+  .quick__row { flex-direction: column; align-items: stretch; }
+  .seg { display: grid; grid-template-columns: repeat(3, 1fr); }
+  .legend { justify-content: center; }
+  .card { padding: 16px; }
+}

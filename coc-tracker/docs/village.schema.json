@@ -1,0 +1,539 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CoC Upgrade Tracker village (coc-tracker.village v1)",
+  "description": "Custom format of this app. NOT the official Clash of Clans API format. The app's own validator is authoritative; this file documents the shape and supports external tooling. Unknown keys are ignored with a warning (keys starting with $ or _ are ignored silently).",
+  "type": "object",
+  "required": [
+    "format",
+    "formatVersion",
+    "townHall"
+  ],
+  "properties": {
+    "format": {
+      "const": "coc-tracker.village"
+    },
+    "formatVersion": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1
+    },
+    "exportedAt": {
+      "type": "string"
+    },
+    "source": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    },
+    "sample": {
+      "type": "boolean",
+      "description": "true marks placeholder data; the app labels it as sample data"
+    },
+    "player": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "tag": {
+          "type": "string"
+        },
+        "experienceLevel": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 999
+        },
+        "clanName": {
+          "type": "string",
+          "maxLength": 60
+        }
+      }
+    },
+    "townHall": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Must be listed in data/townhalls.json (currently 1-19)."
+    },
+    "buildings": {
+      "type": "array",
+      "description": "Buildings. Use `levels` for several copies of one building.",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 999
+          },
+          "levels": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 200,
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999
+            }
+          }
+        },
+        "oneOf": [
+          {
+            "required": [
+              "level"
+            ],
+            "not": {
+              "required": [
+                "levels"
+              ]
+            }
+          },
+          {
+            "required": [
+              "levels"
+            ],
+            "not": {
+              "required": [
+                "level"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "traps": {
+      "type": "array",
+      "description": "Traps.",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 999
+          },
+          "levels": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 200,
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999
+            }
+          }
+        },
+        "oneOf": [
+          {
+            "required": [
+              "level"
+            ],
+            "not": {
+              "required": [
+                "levels"
+              ]
+            }
+          },
+          {
+            "required": [
+              "levels"
+            ],
+            "not": {
+              "required": [
+                "level"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "heroes": {
+      "type": "array",
+      "description": "Heroes.",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 999
+          },
+          "levels": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 200,
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999
+            }
+          }
+        },
+        "oneOf": [
+          {
+            "required": [
+              "level"
+            ],
+            "not": {
+              "required": [
+                "levels"
+              ]
+            }
+          },
+          {
+            "required": [
+              "levels"
+            ],
+            "not": {
+              "required": [
+                "level"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "troops": {
+      "type": "array",
+      "description": "Troops.",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 999
+          },
+          "levels": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 200,
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999
+            }
+          }
+        },
+        "oneOf": [
+          {
+            "required": [
+              "level"
+            ],
+            "not": {
+              "required": [
+                "levels"
+              ]
+            }
+          },
+          {
+            "required": [
+              "levels"
+            ],
+            "not": {
+              "required": [
+                "level"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "spells": {
+      "type": "array",
+      "description": "Spells.",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 999
+          },
+          "levels": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 200,
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999
+            }
+          }
+        },
+        "oneOf": [
+          {
+            "required": [
+              "level"
+            ],
+            "not": {
+              "required": [
+                "levels"
+              ]
+            }
+          },
+          {
+            "required": [
+              "levels"
+            ],
+            "not": {
+              "required": [
+                "level"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "pets": {
+      "type": "array",
+      "description": "Hero pets. `hero` optional.",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 999
+          },
+          "levels": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 200,
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999
+            }
+          },
+          "hero": {
+            "type": "string",
+            "minLength": 1,
+            "description": "id of an entry in `heroes`"
+          }
+        },
+        "oneOf": [
+          {
+            "required": [
+              "level"
+            ],
+            "not": {
+              "required": [
+                "levels"
+              ]
+            }
+          },
+          {
+            "required": [
+              "levels"
+            ],
+            "not": {
+              "required": [
+                "level"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "siegeMachines": {
+      "type": "array",
+      "description": "Siege machines.",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 999
+          },
+          "levels": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 200,
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999
+            }
+          }
+        },
+        "oneOf": [
+          {
+            "required": [
+              "level"
+            ],
+            "not": {
+              "required": [
+                "levels"
+              ]
+            }
+          },
+          {
+            "required": [
+              "levels"
+            ],
+            "not": {
+              "required": [
+                "level"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "equipment": {
+      "type": "array",
+      "description": "Hero equipment. `hero` optional.",
+      "items": {
+        "type": "object",
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "name": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "level": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 999
+          },
+          "levels": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 200,
+            "items": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 999
+            }
+          },
+          "hero": {
+            "type": "string",
+            "minLength": 1,
+            "description": "id of an entry in `heroes`"
+          }
+        },
+        "oneOf": [
+          {
+            "required": [
+              "level"
+            ],
+            "not": {
+              "required": [
+                "levels"
+              ]
+            }
+          },
+          {
+            "required": [
+              "levels"
+            ],
+            "not": {
+              "required": [
+                "level"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

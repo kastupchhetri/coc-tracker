@@ -1,0 +1,12 @@
+{
+  "name": "coc-upgrade-tracker",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Unofficial Clash of Clans upgrade tracker. No build step: serve this folder with any static server.",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node tests/run.mjs",
+    "check-data": "node tools/check-data.mjs"
+  }
+}

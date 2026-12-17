@@ -1,0 +1,95 @@
+{
+  "format": "coc-tracker.village",
+  "formatVersion": 1,
+  "exportedAt": "2026-12-15T00:00:00Z",
+  "source": {
+    "name": "Hand-written sample",
+    "note": "PLACEHOLDER DATA for trying the importer. Not a real village and not real game data. Custom format, not the official Clash of Clans API format."
+  },
+  "sample": true,
+  "player": {
+    "name": "Sample Player",
+    "tag": "#SAMPLE1",
+    "experienceLevel": 100,
+    "clanName": "Sample Clan"
+  },
+  "townHall": 19,
+  "buildings": [
+    {
+      "id": "sample-building-a",
+      "name": "Sample Building A",
+      "level": 3
+    },
+    {
+      "id": "sample-building-b",
+      "name": "Sample Building B",
+      "levels": [
+        5,
+        5,
+        4
+      ]
+    }
+  ],
+  "traps": [
+    {
+      "id": "sample-trap-a",
+      "name": "Sample Trap A",
+      "level": 2
+    }
+  ],
+  "heroes": [
+    {
+      "id": "sample-hero-a",
+      "name": "Sample Hero A",
+      "level": 2
+    }
+  ],
+  "troops": [
+    {
+      "id": "sample-troop-a",
+      "name": "Sample Troop A",
+      "level": 4
+    },
+    {
+      "id": "sample-troop-b",
+      "name": "Sample Troop B",
+      "level": 2
+    }
+  ],
+  "spells": [
+    {
+      "id": "sample-spell-a",
+      "name": "Sample Spell A",
+      "level": 3
+    }
+  ],
+  "pets": [
+    {
+      "id": "sample-pet-a",
+      "name": "Sample Pet A",
+      "level": 1,
+      "hero": "sample-hero-a"
+    }
+  ],
+  "siegeMachines": [
+    {
+      "id": "sample-siege-a",
+      "name": "Sample Siege A",
+      "level": 2
+    }
+  ],
+  "equipment": [
+    {
+      "id": "sample-equipment-a",
+      "name": "Sample Equipment A",
+      "level": 5,
+      "hero": "sample-hero-a"
+    },
+    {
+      "id": "sample-equipment-b",
+      "name": "Sample Equipment B",
+      "level": 1,
+      "hero": "sample-hero-a"
+    }
+  ]
+}

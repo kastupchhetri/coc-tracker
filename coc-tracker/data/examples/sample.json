@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "townHall": 1,
+  "sample": true,
+  "name": "Sample dataset (placeholder)",
+  "source": "PLACEHOLDER NAMES FOR UI TESTING ONLY. This is NOT real Clash of Clans data.",
+  "categories": [
+    {
+      "id": "sample-a",
+      "label": "Sample Category A"
+    },
+    {
+      "id": "sample-b",
+      "label": "Sample Category B"
+    },
+    {
+      "id": "sample-c",
+      "label": "Sample Category C"
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "a01",
+      "name": "Placeholder A-01",
+      "category": "sample-a",
+      "item": "sample-building-a",
+      "level": 1
+    },
+    {
+      "id": "a02",
+      "name": "Placeholder A-02",
+      "category": "sample-a",
+      "item": "sample-building-a",
+      "level": 2
+    },
+    {
+      "id": "a03",
+      "name": "Placeholder A-03",
+      "category": "sample-a",
+      "item": "sample-building-a",
+      "level": 3
+    },
+    {
+      "id": "a04",
+      "name": "Placeholder A-04",
+      "category": "sample-a",
+      "item": "sample-building-a",
+      "level": 4
+    },
+    {
+      "id": "a05",
+      "name": "Placeholder A-05",
+      "category": "sample-a",
+      "item": "sample-building-a",
+      "level": 5
+    },
+    {
+      "id": "a06",
+      "name": "Placeholder A-06",
+      "category": "sample-a",
+      "item": "sample-building-a",
+      "level": 6
+    },
+    {
+      "id": "b01",
+      "name": "Placeholder B-01",
+      "category": "sample-b",
+      "item": "sample-hero-a",
+      "level": 1
+    },
+    {
+      "id": "b02",
+      "name": "Placeholder B-02",
+      "category": "sample-b",
+      "item": "sample-hero-a",
+      "level": 2
+    },
+    {
+      "id": "b03",
+      "name": "Placeholder B-03",
+      "category": "sample-b",
+      "item": "sample-hero-a",
+      "level": 3
+    },
+    {
+      "id": "b04",
+      "name": "Placeholder B-04",
+      "category": "sample-b",
+      "item": "sample-hero-a",
+      "level": 4
+    },
+    {
+      "id": "b05",
+      "name": "Placeholder B-05",
+      "category": "sample-b",
+      "type": "spell"
+    },
+    {
+      "id": "c01",
+      "name": "Placeholder C-01",
+      "category": "sample-c",
+      "type": "troop"
+    },
+    {
+      "id": "c02",
+      "name": "Placeholder C-02",
+      "category": "sample-c",
+      "type": "troop"
+    },
+    {
+      "id": "c03",
+      "name": "Placeholder C-03",
+      "category": "sample-c",
+      "type": "troop"
+    },
+    {
+      "id": "c04",
+      "name": "Placeholder C-04",
+      "category": "sample-c",
+      "type": "trap"
+    },
+    {
+      "id": "c05",
+      "name": "Placeholder C-05",
+      "category": "sample-c",
+      "type": "trap"
+    },
+    {
+      "id": "c06",
+      "name": "Placeholder C-06",
+      "category": "sample-c",
+      "type": "pet"
+    },
+    {
+      "id": "c07",
+      "name": "Placeholder C-07",
+      "category": "sample-c",
+      "type": "siege"
+    },
+    {
+      "id": "d01",
+      "name": "Placeholder D-01",
+      "category": "sample-a",
+      "item": "sample-building-b",
+      "level": 5,
+      "instance": 1
+    },
+    {
+      "id": "d02",
+      "name": "Placeholder D-02",
+      "category": "sample-a",
+      "item": "sample-building-b",
+      "level": 5,
+      "instance": 2
+    },
+    {
+      "id": "d03",
+      "name": "Placeholder D-03",
+      "category": "sample-a",
+      "item": "sample-building-b",
+      "level": 5,
+      "instance": 3
+    }
+  ],
+  "maxLevels": [
+    {
+      "id": "sample-building-a",
+      "name": "Sample Building A",
+      "type": "building",
+      "maxLevel": 6
+    },
+    {
+      "id": "sample-hero-a",
+      "name": "Sample Hero A",
+      "type": "hero",
+      "maxLevel": 4
+    },
+    {
+      "id": "sample-building-b",
+      "name": "Sample Building B",
+      "type": "building",
+      "maxLevel": 6
+    }
+  ]
+}
